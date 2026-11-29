@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T10:25:49.586Z",
+  "generated_at": "2026-11-29T02:32:47.539Z",
   "repo": "rebase-network/who-is-hiring",
   "issue_number": 1372,
   "raw_source": {
@@ -118,6 +118,7 @@
     "created_at": "2026-11-28T10:25:28Z",
     "updated_at": "2026-11-28T10:25:28Z",
     "closed_at": null,
+    "rss_updated_at": "2026-11-28T10:25:28.000Z",
     "summary": "AI内容生成专员（会视频剪辑就行）\n岗位性质：全职 \n办公方式：远程办公 \n薪资范围：5-20K\n一、岗位职责\n1、使用主流剪辑工具，独立完成短视频的剪辑、包装与成片输出；\n2、熟练运用AI工具完成视频所需图片素材的生成，对人物细节、画面质感把控到位；\n3、具备较强的提示词（Prompt）编写能力，能精准表达画面需求，高效产出符合要求的素材；\n4、配合团队完成内容创意与成片交付，保障产出效率与质量。\n二、任职要求\n1、熟练使用剪映等剪辑工具，能独立完成视频剪辑；\n2、有相关剪辑或视频作品，提供30秒以内的成片样片；\n3、会使用AI进行生图，人物细节表现力好；\n4、提示词使用能力较好，能够通过文字精准控制生成效果；\n5、责任心强、自驱力好，具备良好的沟通协作能力，适应远程办公节奏。",
     "author": "machengzhao"
   },
@@ -612,20 +613,5 @@
     "decision_value_score": 62,
     "credibility_score": 9
   },
-  "extraction_trace": {
-    "number": 1372,
-    "confidence_score": 86,
-    "low_confidence": false,
-    "confidence_reasons": [
-      "missing-location"
-    ],
-    "deterministic_conflicts": [],
-    "route": "llm-fallback",
-    "llm_result": "fallback",
-    "llm_attempted": true,
-    "llm_applied": false,
-    "llm_error": "llm-request-failed:fetch failed-batch-1/1",
-    "fallback_reason": "llm-request-failed:fetch failed-batch-1/1",
-    "merged_fields": []
-  }
+  "extraction_trace": null
 }
