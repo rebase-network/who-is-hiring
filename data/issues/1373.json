@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T02:32:47.539Z",
+  "generated_at": "2026-11-29T02:34:21.868Z",
   "repo": "rebase-network/who-is-hiring",
   "issue_number": 1373,
   "raw_source": {
@@ -118,6 +118,7 @@
     "created_at": "2026-11-29T02:32:29Z",
     "updated_at": "2026-11-29T02:32:29Z",
     "closed_at": null,
+    "rss_updated_at": "2026-11-29T02:32:29.000Z",
     "summary": "岗位职责：\n1. 负责AI审PRD的评测与迭代：建立评测集、分析误判、调整审查规则与提示词\n2. 维护审查规则库与业务模块包，组织各模块负责人确认基准\n3. 设计并运营健康看板，让指标对应具体问题与处理动作\n4. 负责AI协同平台日常运营：收集反馈、整理需求、编写版本说明与培训资料\n5. 用AI工具做原型与小功能，配合工程师上线",
     "author": "fous6699"
   },
@@ -334,20 +335,5 @@
     "decision_value_score": 77,
     "credibility_score": 5
   },
-  "extraction_trace": {
-    "number": 1373,
-    "confidence_score": 82,
-    "low_confidence": false,
-    "confidence_reasons": [
-      "missing-company"
-    ],
-    "deterministic_conflicts": [],
-    "route": "llm-fallback",
-    "llm_result": "fallback",
-    "llm_attempted": true,
-    "llm_applied": false,
-    "llm_error": "llm-request-failed:fetch failed-batch-1/1",
-    "fallback_reason": "llm-request-failed:fetch failed-batch-1/1",
-    "merged_fields": []
-  }
+  "extraction_trace": null
 }
