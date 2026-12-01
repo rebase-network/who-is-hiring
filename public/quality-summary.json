@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-30T02:36:52.129Z",
+  "generated_at": "2026-12-01T12:39:59.786Z",
   "totals": {
-    "all_jobs": 1253,
-    "open_jobs": 944,
-    "average_score_open": 85.51,
+    "all_jobs": 1254,
+    "open_jobs": 945,
+    "average_score_open": 85.49,
     "average_decision_value_open": 65.1,
     "average_credibility_open": 8.27,
     "low_score_open": 42,
@@ -12,14 +12,14 @@
   "grade_distribution_open": {
     "A": 441,
     "B": 285,
-    "C": 120,
+    "C": 121,
     "D": 56,
     "F": 42
   },
   "missing_field_counts_open": {
     "employment_type": 210,
     "salary": 175,
-    "company": 124,
+    "company": 125,
     "responsibilities": 102,
     "work_mode": 79,
     "location": 64,
@@ -28,7 +28,7 @@
     "title": 1
   },
   "weak_field_counts_open": {
-    "salary": 659,
+    "salary": 660,
     "contact": 297,
     "responsibilities": 80,
     "requirements": 40,
@@ -36,7 +36,7 @@
     "work_mode": 1
   },
   "risk_flag_counts_open": {
-    "company-missing": 124,
+    "company-missing": 125,
     "offplatform-contact-only-no-company": 38,
     "high-salary-low-detail": 18,
     "contact-missing": 11
@@ -448,18 +448,21 @@
   "extraction_observability": {
     "low_confidence_threshold": 70,
     "total_issues": 1,
-    "low_confidence_issues": 0,
+    "low_confidence_issues": 1,
     "llm_enriched_issues": 0,
     "llm_fallback_issues": 1,
     "per_issue": [
       {
-        "number": 1382,
-        "confidence_score": 82,
-        "low_confidence": false,
+        "number": 1383,
+        "confidence_score": 64,
+        "low_confidence": true,
         "confidence_reasons": [
-          "missing-company"
+          "missing-company",
+          "conflicting-salary-signals"
         ],
-        "deterministic_conflicts": [],
+        "deterministic_conflicts": [
+          "salary-multi-currency:HKD,USD"
+        ],
         "route": "llm-fallback",
         "llm_result": "fallback",
         "llm_attempted": true,
@@ -472,8 +475,8 @@
   },
   "low_score_label_loop": {
     "mode": "label-and-comment",
-    "issue_number": 1382,
-    "decision_reason": "score-above-threshold",
+    "issue_number": 1383,
+    "decision_reason": "observe-band",
     "reminder_band": null,
     "should_ensure_label": false,
     "should_add_label": false,
