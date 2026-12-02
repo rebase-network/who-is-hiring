@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-01T12:39:59.786Z",
+  "generated_at": "2026-12-02T02:34:23.253Z",
   "totals": {
-    "all_jobs": 1254,
-    "open_jobs": 945,
+    "all_jobs": 1255,
+    "open_jobs": 946,
     "average_score_open": 85.49,
-    "average_decision_value_open": 65.1,
-    "average_credibility_open": 8.27,
+    "average_decision_value_open": 65.11,
+    "average_credibility_open": 8.26,
     "low_score_open": 42,
     "comment_supplemented_open": 20
   },
   "grade_distribution_open": {
     "A": 441,
     "B": 285,
-    "C": 121,
+    "C": 122,
     "D": 56,
     "F": 42
   },
   "missing_field_counts_open": {
     "employment_type": 210,
     "salary": 175,
-    "company": 125,
+    "company": 126,
     "responsibilities": 102,
     "work_mode": 79,
     "location": 64,
@@ -30,13 +30,13 @@
   "weak_field_counts_open": {
     "salary": 660,
     "contact": 297,
-    "responsibilities": 80,
+    "responsibilities": 81,
     "requirements": 40,
     "location": 1,
     "work_mode": 1
   },
   "risk_flag_counts_open": {
-    "company-missing": 125,
+    "company-missing": 126,
     "offplatform-contact-only-no-company": 38,
     "high-salary-low-detail": 18,
     "contact-missing": 11
@@ -448,21 +448,18 @@
   "extraction_observability": {
     "low_confidence_threshold": 70,
     "total_issues": 1,
-    "low_confidence_issues": 1,
+    "low_confidence_issues": 0,
     "llm_enriched_issues": 0,
     "llm_fallback_issues": 1,
     "per_issue": [
       {
-        "number": 1383,
-        "confidence_score": 64,
-        "low_confidence": true,
+        "number": 1388,
+        "confidence_score": 82,
+        "low_confidence": false,
         "confidence_reasons": [
-          "missing-company",
-          "conflicting-salary-signals"
+          "missing-company"
         ],
-        "deterministic_conflicts": [
-          "salary-multi-currency:HKD,USD"
-        ],
+        "deterministic_conflicts": [],
         "route": "llm-fallback",
         "llm_result": "fallback",
         "llm_attempted": true,
@@ -475,7 +472,7 @@
   },
   "low_score_label_loop": {
     "mode": "label-and-comment",
-    "issue_number": 1383,
+    "issue_number": 1388,
     "decision_reason": "observe-band",
     "reminder_band": null,
     "should_ensure_label": false,
