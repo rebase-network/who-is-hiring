@@ -1,8 +1,124 @@
 {
-  "generated_at": "46904689469",
+  "generated_at": "46927564567",
   "repo": "rebase-network/who-is-hiring",
-  "count": 946,
+  "count": 947,
   "jobs": [
+    {
+      "id": 6749595241,
+      "number": 1390,
+      "url": "https://github.com/rebase-network/who-is-hiring/issues/1390",
+      "title": "[Remote] Engineering specialist roles: electronics quality, metallurgy, aviation and Fusion CAM | US$40–120/hr",
+      "company": null,
+      "location": "d pay",
+      "salary": "$40–60/hour",
+      "salary_min": 40,
+      "salary_max": 60,
+      "salary_currency": "USD",
+      "salary_period": "hour",
+      "remote": true,
+      "work_mode": "Remote",
+      "timezone": null,
+      "employment_type": "兼职",
+      "responsibilities": null,
+      "requirements": null,
+      "contact_channels": [
+        "Anton at Merlis · anton@merlis.co",
+        "Please mention the role and briefly describe your relevant hands-on experience.",
+        "email:anton@merlis.co",
+        "https://jobs.micro1.ai/post/397c7dd8-62cd-4068-a572-7addcd8a5fb2?referralCode=1868f473-e543-4800-bdff-497d6794f337&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
+        "https://jobs.micro1.ai/post/acdf36e4-73a7-48a6-86e6-68a8d26d8cfe?referralCode=1868f473-e543-4800-bdff-497d6794f337&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
+        "https://jobs.micro1.ai/post/520ccd84-b67d-45cd-b1e4-3fcadf357f73?referralCode=1868f473-e543-4800-bdff-497d6794f337&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
+        "https://jobs.micro1.ai/post/daac54d5-b42f-4cc5-ae82-5a0da117e3e4?referralCode=1868f473-e543-4800-bdff-497d6794f337&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+      ],
+      "completeness_score": 58,
+      "completeness_grade": "F",
+      "missing_fields": [
+        "company",
+        "responsibilities",
+        "requirements"
+      ],
+      "weak_fields": [
+        "salary"
+      ],
+      "risk_flags": [
+        "company-missing",
+        "high-salary-low-detail"
+      ],
+      "score_breakdown": {
+        "title": {
+          "earned": 10,
+          "max": 10,
+          "source": "title"
+        },
+        "company": {
+          "earned": 0,
+          "max": 14,
+          "source": "none"
+        },
+        "location": {
+          "earned": 9,
+          "max": 9,
+          "source": "derived"
+        },
+        "salary": {
+          "earned": 12,
+          "max": 14,
+          "source": "derived"
+        },
+        "responsibilities": {
+          "earned": 0,
+          "max": 11,
+          "source": "none"
+        },
+        "requirements": {
+          "earned": 0,
+          "max": 9,
+          "source": "none"
+        },
+        "work_mode": {
+          "earned": 5,
+          "max": 5,
+          "source": "derived"
+        },
+        "employment_type": {
+          "earned": 4,
+          "max": 4,
+          "source": "derived"
+        },
+        "contact_channels": {
+          "earned": 15,
+          "max": 15,
+          "source": "body"
+        },
+        "credibility": {
+          "earned": 3,
+          "max": 9,
+          "source": null
+        }
+      },
+      "field_sources": {
+        "title": "title",
+        "company": "none",
+        "location": "derived",
+        "salary": "derived",
+        "work_mode": "derived",
+        "employment_type": "derived",
+        "responsibilities": "none",
+        "requirements": "none",
+        "contact_channels": "body"
+      },
+      "comment_supplemented_fields": [],
+      "decision_value_score": 55,
+      "credibility_score": 3,
+      "state": "open",
+      "labels": [],
+      "created_at": "2026-12-02T16:25:10Z",
+      "updated_at": "2026-12-02T16:25:10Z",
+      "closed_at": null,
+      "rss_updated_at": "2026-12-02T16:25:10.000Z",
+      "summary": "## Team and project",
+      "author": "anton-lw"
+    },
     {
       "id": 6735537889,
       "number": 1388,

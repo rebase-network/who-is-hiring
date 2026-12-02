@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:37:30.973Z",
+  "generated_at": "2026-12-02T16:39:39.272Z",
   "repo": "rebase-network/who-is-hiring",
   "issue_number": 1389,
   "raw_source": {
@@ -115,6 +115,7 @@
     "created_at": "2026-12-02T13:52:46Z",
     "updated_at": "2026-12-02T14:37:05Z",
     "closed_at": "2026-12-02T14:37:05Z",
+    "rss_updated_at": "2026-12-02T14:37:05.000Z",
     "summary": "## 公司/团队介绍\nUE科技专注于数字资产交易系统与 Web3 基础设施研发，团队核心成员均来自一线互联网与数字资产交易平台，业务覆盖现货、合约及钱包清结算系统。",
     "author": "jokerssmith89-pixel"
   },
@@ -313,22 +314,5 @@
     "decision_value_score": 73,
     "credibility_score": 9
   },
-  "extraction_trace": {
-    "number": 1389,
-    "confidence_score": 82,
-    "low_confidence": false,
-    "confidence_reasons": [
-      "conflicting-salary-signals"
-    ],
-    "deterministic_conflicts": [
-      "salary-multi-currency:CNY,USDT,USD"
-    ],
-    "route": "llm-fallback",
-    "llm_result": "fallback",
-    "llm_attempted": true,
-    "llm_applied": false,
-    "llm_error": "llm-request-failed:fetch failed-batch-1/1",
-    "fallback_reason": "llm-request-failed:fetch failed-batch-1/1",
-    "merged_fields": []
-  }
+  "extraction_trace": null
 }
