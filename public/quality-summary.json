@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T18:19:58.338Z",
+  "generated_at": "2026-12-02T18:24:22.124Z",
   "totals": {
     "all_jobs": 1257,
     "open_jobs": 947,
@@ -474,11 +474,11 @@
   "low_score_label_loop": {
     "mode": "label-and-comment",
     "issue_number": 1390,
-    "decision_reason": "score-recovered-remove-label",
+    "decision_reason": "score-above-threshold",
     "reminder_band": null,
     "should_ensure_label": false,
     "should_add_label": false,
-    "should_remove_label": true,
+    "should_remove_label": false,
     "should_schedule_reminder": false,
     "posted_reminder": false,
     "threshold": 60,

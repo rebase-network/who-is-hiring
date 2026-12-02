@@ -1,6 +1,6 @@
 # Quality Summary
 
-Generated: 2026-12-02T18:19:58.338Z
+Generated: 2026-12-02T18:24:22.124Z
 Open jobs: 947
 Average completeness score: 85.49
 Average decision value score: 65.12
@@ -50,11 +50,11 @@ Comment-supplemented open jobs: 20
 ## Low-score Label Loop
 - Mode: label-and-comment
 - Event issue: 1390
-- Decision: score-recovered-remove-label
+- Decision: score-above-threshold
 - Reminder band: n/a
 - Ensure label: false
 - Add label: false
-- Remove label: true
+- Remove label: false
 - Schedule reminder: false
 - Posted reminder: false
 - Threshold: 60
