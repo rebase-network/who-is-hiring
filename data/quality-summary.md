@@ -1,25 +1,25 @@
 # Quality Summary
 
-Generated: 2026-12-02T16:39:41.782Z
+Generated: 2026-12-02T18:19:58.338Z
 Open jobs: 947
-Average completeness score: 85.46
-Average decision value score: 65.1
+Average completeness score: 85.49
+Average decision value score: 65.12
 Average credibility score: 8.26
-Low-score open jobs (< threshold): 43
+Low-score open jobs (< threshold): 42
 Comment-supplemented open jobs: 20
 
 ## Grade Distribution (open jobs)
-- A: 441
+- A: 442
 - B: 285
 - C: 122
 - D: 56
-- F: 43
+- F: 42
 
 ## Missing Field Counts (open jobs)
 - employment_type: 210
 - salary: 175
-- company: 127
-- responsibilities: 103
+- company: 126
+- responsibilities: 102
 - work_mode: 79
 - location: 64
 - requirements: 50
@@ -27,7 +27,7 @@ Comment-supplemented open jobs: 20
 - title: 1
 
 ## Weak Field Counts (open jobs)
-- salary: 661
+- salary: 660
 - contact: 297
 - responsibilities: 81
 - requirements: 40
@@ -35,26 +35,26 @@ Comment-supplemented open jobs: 20
 - work_mode: 1
 
 ## Risk Flag Counts (open jobs)
-- company-missing: 127
+- company-missing: 126
 - offplatform-contact-only-no-company: 38
-- high-salary-low-detail: 19
+- high-salary-low-detail: 18
 - contact-missing: 11
 
 ## Extraction Observability
 - Low-confidence threshold: 70
 - Total issues: 1
-- Low-confidence issues: 1
+- Low-confidence issues: 0
 - LLM-enriched issues: 0
 - LLM-fallback issues: 1
 
 ## Low-score Label Loop
 - Mode: label-and-comment
 - Event issue: 1390
-- Decision: moderate-band-label-missing
-- Reminder band: moderate
-- Ensure label: true
-- Add label: true
-- Remove label: false
+- Decision: score-recovered-remove-label
+- Reminder band: n/a
+- Ensure label: false
+- Add label: false
+- Remove label: true
 - Schedule reminder: false
 - Posted reminder: false
 - Threshold: 60

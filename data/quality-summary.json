@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-02T16:39:41.782Z",
+  "generated_at": "2026-12-02T18:19:58.338Z",
   "totals": {
     "all_jobs": 1257,
     "open_jobs": 947,
-    "average_score_open": 85.46,
-    "average_decision_value_open": 65.1,
+    "average_score_open": 85.49,
+    "average_decision_value_open": 65.12,
     "average_credibility_open": 8.26,
-    "low_score_open": 43,
+    "low_score_open": 42,
     "comment_supplemented_open": 20
   },
   "grade_distribution_open": {
-    "A": 441,
+    "A": 442,
     "B": 285,
     "C": 122,
     "D": 56,
-    "F": 43
+    "F": 42
   },
   "missing_field_counts_open": {
     "employment_type": 210,
     "salary": 175,
-    "company": 127,
-    "responsibilities": 103,
+    "company": 126,
+    "responsibilities": 102,
     "work_mode": 79,
     "location": 64,
     "requirements": 50,
@@ -28,7 +28,7 @@
     "title": 1
   },
   "weak_field_counts_open": {
-    "salary": 661,
+    "salary": 660,
     "contact": 297,
     "responsibilities": 81,
     "requirements": 40,
@@ -36,31 +36,12 @@
     "work_mode": 1
   },
   "risk_flag_counts_open": {
-    "company-missing": 127,
+    "company-missing": 126,
     "offplatform-contact-only-no-company": 38,
-    "high-salary-low-detail": 19,
+    "high-salary-low-detail": 18,
     "contact-missing": 11
   },
   "low_score_examples": [
-    {
-      "number": 1390,
-      "title": "[Remote] Engineering specialist roles: electronics quality, metallurgy, aviation and Fusion CAM | US$40–120/hr",
-      "score": 58,
-      "grade": "F",
-      "missing_fields": [
-        "company",
-        "responsibilities",
-        "requirements"
-      ],
-      "weak_fields": [
-        "salary"
-      ],
-      "risk_flags": [
-        "company-missing",
-        "high-salary-low-detail"
-      ],
-      "labels": []
-    },
     {
       "number": 1340,
       "title": "【中国大陆招聘】Android系统测试工程师｜性能/功耗/稳定性｜Framework/Kernel｜5年+",
@@ -444,22 +425,38 @@
         "offplatform-contact-only-no-company"
       ],
       "labels": []
+    },
+    {
+      "number": 977,
+      "title": "[远程] L2 Infra 公司诚聘后端工程师_薪资可谈",
+      "score": 43,
+      "grade": "F",
+      "missing_fields": [
+        "salary",
+        "responsibilities",
+        "requirements",
+        "employment_type",
+        "contact"
+      ],
+      "weak_fields": [],
+      "risk_flags": [
+        "contact-missing"
+      ],
+      "labels": []
     }
   ],
   "extraction_observability": {
     "low_confidence_threshold": 70,
     "total_issues": 1,
-    "low_confidence_issues": 1,
+    "low_confidence_issues": 0,
     "llm_enriched_issues": 0,
     "llm_fallback_issues": 1,
     "per_issue": [
       {
         "number": 1390,
-        "confidence_score": 56,
-        "low_confidence": true,
+        "confidence_score": 84,
+        "low_confidence": false,
         "confidence_reasons": [
-          "missing-company",
-          "missing-responsibilities",
           "missing-requirements",
           "weak-summary-signal"
         ],
@@ -477,11 +474,11 @@
   "low_score_label_loop": {
     "mode": "label-and-comment",
     "issue_number": 1390,
-    "decision_reason": "moderate-band-label-missing",
-    "reminder_band": "moderate",
-    "should_ensure_label": true,
-    "should_add_label": true,
-    "should_remove_label": false,
+    "decision_reason": "score-recovered-remove-label",
+    "reminder_band": null,
+    "should_ensure_label": false,
+    "should_add_label": false,
+    "should_remove_label": true,
     "should_schedule_reminder": false,
     "posted_reminder": false,
     "threshold": 60,
