@@ -1,6 +1,6 @@
 # Quality Summary
 
-Generated: 2026-12-03T05:45:15.659Z
+Generated: 2026-12-03T05:46:53.969Z
 Open jobs: 947
 Average completeness score: 85.46
 Average decision value score: 65.1
@@ -50,12 +50,12 @@ Comment-supplemented open jobs: 20
 ## Low-score Label Loop
 - Mode: label-and-comment
 - Event issue: 1391
-- Decision: moderate-band-label-missing
+- Decision: moderate-band-reminder
 - Reminder band: moderate
 - Ensure label: true
-- Add label: true
+- Add label: false
 - Remove label: false
-- Schedule reminder: false
-- Posted reminder: false
+- Schedule reminder: true
+- Posted reminder: true
 - Threshold: 60
 - Cooldown hours: 72
