@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T01:03:26.315Z",
+  "generated_at": "2026-12-03T05:45:12.613Z",
   "repo": "rebase-network/who-is-hiring",
   "issue_number": 1390,
   "raw_source": {
@@ -134,6 +134,7 @@
     "created_at": "2026-12-02T16:25:10Z",
     "updated_at": "2026-12-03T01:03:04Z",
     "closed_at": "2026-12-03T01:03:04Z",
+    "rss_updated_at": "2026-12-03T01:03:04.000Z",
     "summary": "## 公司/团队介绍",
     "author": "anton-lw"
   },
@@ -668,21 +669,5 @@
     "decision_value_score": 68,
     "credibility_score": 9
   },
-  "extraction_trace": {
-    "number": 1390,
-    "confidence_score": 84,
-    "low_confidence": false,
-    "confidence_reasons": [
-      "missing-requirements",
-      "weak-summary-signal"
-    ],
-    "deterministic_conflicts": [],
-    "route": "llm-fallback",
-    "llm_result": "fallback",
-    "llm_attempted": true,
-    "llm_applied": false,
-    "llm_error": "llm-request-failed:fetch failed-batch-1/1",
-    "fallback_reason": "llm-request-failed:fetch failed-batch-1/1",
-    "merged_fields": []
-  }
+  "extraction_trace": null
 }

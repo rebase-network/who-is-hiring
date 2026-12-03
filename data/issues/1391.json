@@ -1,0 +1,305 @@
+{
+  "generated_at": "2026-12-03T05:45:12.613Z",
+  "repo": "rebase-network/who-is-hiring",
+  "issue_number": 1391,
+  "raw_source": {
+    "number": 1391,
+    "url": "https://github.com/rebase-network/who-is-hiring/issues/1391",
+    "title": "[Remote] Web3/Quant 公司诚聘 资深安全工程师（Senior Security Engineer） 薪水 RMB/USD",
+    "body": "公司/团队介绍\n将人工智能深度融入去中心化交易协议，为机构与零售用户提供现货、高杠杆永续/交割合约及美式/欧式期权等结构化产品。团队远程优先，办公室覆盖香港、新加坡、加拿大、欧盟及北美，成员兼具投行、高频做市、量化对冲、FAANG 及区块链底层研发背景，依托全球低延迟交易设施与 AI 风控引擎，实现 7×24 小时跨时区流动性供给与 Delta 中性对冲。\n\n薪资福利待遇\nbase $6K/月-10K/月+年终奖，优秀可谈。\n\n地点\n工作地点：Remote\n联系方式：justinxu268@gmail.com\n\n工作性质\n是否全职：是\n是否远程：是\n时区要求：（GMT+8优先，可覆盖核心工作时间，可适应国际分布式团队协作）\n\n岗位要求、职责\nPosition: 资深安全工程师（Senior Security Engineer）\nJob Type: Full-Time, Remote\n岗位职责（Responsibilities）\n负责公司整体安全体系建设，覆盖员工账号、研发流程、云基础设施、生产服务及用户数据安全。\n负责云身份、CI/CD、代码托管、密钥管理及发布链路的安全建设与持续优化。\n负责 AI Agent 安全边界设计，防范提示词注入、工具越权及数据泄露等安全风险。\n负责 Web3 资金与交易安全，与钱包、交易及后端团队协作，保障私钥管理、交易签名、资金授权及链上执行安全。\n独立开展安全排查、代码修复、自动化安全检测及安全事件应急响应。\n任职要求（Requirements）\n熟悉 AWS/GCP、Linux、Kubernetes 等云基础设施及相关安全技术。\n熟悉 CI/CD、代码托管、云身份管理、密钥管理及软件发布链路安全。\n熟悉 LLM、Agent Tool Calling、MCP 等技术，了解提示词注入、工具权限控制及代码执行沙箱机制。\n熟悉 EVM 或 Solana 等主流区块链，具备私钥管理、交易签名、资金授权或链上执行安全相关经验。\n具备 Go、Java、Python、TypeScript 或 Rust 至少一门语言的开发能力。\n具备 Web3、Crypto、交易所或钱包安全相关经验，能够独立开展安全排查、代码修复、自动化检测及应急响应。\n\n工作环境\n弹性工作，非常扁平，典型工程师文化氛围，稳定性高。",
+    "comments": [],
+    "labels": [],
+    "state": "open",
+    "created_at": "2026-12-03T05:44:50Z",
+    "updated_at": "2026-12-03T05:44:50Z",
+    "closed_at": null,
+    "author": "JTX-8"
+  },
+  "normalized": {
+    "id": 6761738206,
+    "number": 1391,
+    "url": "https://github.com/rebase-network/who-is-hiring/issues/1391",
+    "title": "[Remote] Web3/Quant 公司诚聘 资深安全工程师（Senior Security Engineer） 薪水 RMB/USD",
+    "company": null,
+    "location": "Remote",
+    "salary": "RMB/USD",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": "USD",
+    "salary_period": null,
+    "remote": true,
+    "work_mode": "远程",
+    "timezone": "流动性供给与 Delta 中性对冲。",
+    "employment_type": "全职 Full-Time, Remote",
+    "responsibilities": null,
+    "requirements": "熟悉 AWS/GCP、Linux、Kubernetes 等云基础设施及相关安全技术。\n熟悉 CI/CD、代码托管、云身份管理、密钥管理及软件发布链路安全。\n熟悉 LLM、Agent Tool Calling、MCP 等技术，了解提示词注入、工具权限控制及代码执行沙箱机制。\n熟悉 EVM 或 Solana 等主流区块链，具备私钥管理、交易签名、资金授权或链上执行安全相关经验。\n具备 Go、Java、Python、TypeScript 或 Rust 至少一门语言的开发能力。\n具备 Web3、Crypto、交易所或钱包安全相关经验，能够独立开展安全排查、代码修复、自动化检测及应急响应。",
+    "contact_channels": [
+      "justinxu268@gmail.com",
+      "email:justinxu268@gmail.com"
+    ],
+    "completeness_score": 61,
+    "completeness_grade": "D",
+    "missing_fields": [
+      "company",
+      "responsibilities"
+    ],
+    "weak_fields": [
+      "salary"
+    ],
+    "risk_flags": [
+      "company-missing"
+    ],
+    "score_breakdown": {
+      "title": {
+        "earned": 10,
+        "max": 10,
+        "source": "title"
+      },
+      "company": {
+        "earned": 0,
+        "max": 14,
+        "source": "none"
+      },
+      "location": {
+        "earned": 9,
+        "max": 9,
+        "source": "body"
+      },
+      "salary": {
+        "earned": 4,
+        "max": 14,
+        "source": "derived"
+      },
+      "responsibilities": {
+        "earned": 0,
+        "max": 11,
+        "source": "none"
+      },
+      "requirements": {
+        "earned": 9,
+        "max": 9,
+        "source": "derived"
+      },
+      "work_mode": {
+        "earned": 5,
+        "max": 5,
+        "source": "body"
+      },
+      "employment_type": {
+        "earned": 4,
+        "max": 4,
+        "source": "body"
+      },
+      "contact_channels": {
+        "earned": 15,
+        "max": 15,
+        "source": "body"
+      },
+      "credibility": {
+        "earned": 5,
+        "max": 9,
+        "source": null
+      }
+    },
+    "field_sources": {
+      "title": "title",
+      "company": "none",
+      "location": "body",
+      "salary": "derived",
+      "work_mode": "body",
+      "employment_type": "body",
+      "responsibilities": "none",
+      "requirements": "derived",
+      "contact_channels": "body"
+    },
+    "comment_supplemented_fields": [],
+    "decision_value_score": 56,
+    "credibility_score": 5,
+    "state": "open",
+    "labels": [],
+    "created_at": "2026-12-03T05:44:50Z",
+    "updated_at": "2026-12-03T05:44:50Z",
+    "closed_at": null,
+    "summary": "公司/团队介绍\n将人工智能深度融入去中心化交易协议，为机构与零售用户提供现货、高杠杆永续/交割合约及美式/欧式期权等结构化产品。团队远程优先，办公室覆盖香港、新加坡、加拿大、欧盟及北美，成员兼具投行、高频做市、量化对冲、FAANG 及区块链底层研发背景，依托全球低延迟交易设施与 AI 风控引擎，实现 7×24 小时跨时区流动性供给与 Delta 中性对冲。",
+    "author": "JTX-8"
+  },
+  "rich": {
+    "id": 6761738206,
+    "number": 1391,
+    "url": "https://github.com/rebase-network/who-is-hiring/issues/1391",
+    "title": "[Remote] Web3/Quant 公司诚聘 资深安全工程师（Senior Security Engineer） 薪水 RMB/USD",
+    "state": "open",
+    "labels": [],
+    "created_at": "2026-12-03T05:44:50Z",
+    "updated_at": "2026-12-03T05:44:50Z",
+    "closed_at": null,
+    "author": "JTX-8",
+    "company": null,
+    "location": "Remote",
+    "salary": "RMB/USD",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": "USD",
+    "salary_period": null,
+    "remote": true,
+    "work_mode": "远程",
+    "timezone": "流动性供给与 Delta 中性对冲。",
+    "employment_type": "全职 Full-Time, Remote",
+    "summary": "公司/团队介绍\n将人工智能深度融入去中心化交易协议，为机构与零售用户提供现货、高杠杆永续/交割合约及美式/欧式期权等结构化产品。团队远程优先，办公室覆盖香港、新加坡、加拿大、欧盟及北美，成员兼具投行、高频做市、量化对冲、FAANG 及区块链底层研发背景，依托全球低延迟交易设施与 AI 风控引擎，实现 7×24 小时跨时区流动性供给与 Delta 中性对冲。",
+    "responsibilities": [],
+    "requirements": [
+      "熟悉 AWS/GCP、Linux、Kubernetes 等云基础设施及相关安全技术。\n熟悉 CI/CD、代码托管、云身份管理、密钥管理及软件发布链路安全。\n熟悉 LLM、Agent Tool Calling、MCP 等技术，了解提示词注入、工具权限控制及代码执行沙箱机制。\n熟悉 EVM 或 Solana 等主流区块链，具备私钥管理、交易签名、资金授权或链上执行安全相关经验。\n具备 Go、Java、Python、TypeScript 或 Rust 至少一门语言的开发能力。\n具备 Web3、Crypto、交易所或钱包安全相关经验，能够独立开展安全排查、代码修复、自动化检测及应急响应。"
+    ],
+    "compensation_notes": [
+      "RMB/USD"
+    ],
+    "contact_details": [
+      "justinxu268@gmail.com",
+      "email:justinxu268@gmail.com"
+    ],
+    "sections": [
+      {
+        "title": "General",
+        "paragraphs": [
+          "公司/团队介绍",
+          "将人工智能深度融入去中心化交易协议，为机构与零售用户提供现货、高杠杆永续/交割合约及美式/欧式期权等结构化产品。团队远程优先，办公室覆盖香港、新加坡、加拿大、欧盟及北美，成员兼具投行、高频做市、量化对冲、FAANG 及区块链底层研发背景，依托全球低延迟交易设施与 AI 风控引擎，实现 7×24 小时跨时区流动性供给与 Delta 中性对冲。",
+          "薪资福利待遇",
+          "base $6K/月-10K/月+年终奖，优秀可谈。",
+          "地点",
+          "工作地点：Remote",
+          "联系方式：justinxu268@gmail.com",
+          "工作性质",
+          "是否全职：是",
+          "是否远程：是",
+          "时区要求：（GMT+8优先，可覆盖核心工作时间，可适应国际分布式团队协作）",
+          "岗位要求、职责",
+          "Position: 资深安全工程师（Senior Security Engineer）",
+          "Job Type: Full-Time, Remote",
+          "岗位职责（Responsibilities）",
+          "负责公司整体安全体系建设，覆盖员工账号、研发流程、云基础设施、生产服务及用户数据安全。",
+          "负责云身份、CI/CD、代码托管、密钥管理及发布链路的安全建设与持续优化。",
+          "负责 AI Agent 安全边界设计，防范提示词注入、工具越权及数据泄露等安全风险。",
+          "负责 Web3 资金与交易安全，与钱包、交易及后端团队协作，保障私钥管理、交易签名、资金授权及链上执行安全。",
+          "独立开展安全排查、代码修复、自动化安全检测及安全事件应急响应。",
+          "任职要求（Requirements）",
+          "熟悉 AWS/GCP、Linux、Kubernetes 等云基础设施及相关安全技术。",
+          "熟悉 CI/CD、代码托管、云身份管理、密钥管理及软件发布链路安全。",
+          "熟悉 LLM、Agent Tool Calling、MCP 等技术，了解提示词注入、工具权限控制及代码执行沙箱机制。",
+          "熟悉 EVM 或 Solana 等主流区块链，具备私钥管理、交易签名、资金授权或链上执行安全相关经验。",
+          "具备 Go、Java、Python、TypeScript 或 Rust 至少一门语言的开发能力。",
+          "具备 Web3、Crypto、交易所或钱包安全相关经验，能够独立开展安全排查、代码修复、自动化检测及应急响应。",
+          "工作环境",
+          "弹性工作，非常扁平，典型工程师文化氛围，稳定性高。"
+        ],
+        "bullets": []
+      }
+    ],
+    "narrative": [
+      "公司/团队介绍 将人工智能深度融入去中心化交易协议，为机构与零售用户提供现货、高杠杆永续/交割合约及美式/欧式期权等结构化产品。团队远程优先，办公室覆盖香港、新加坡、加拿大、欧盟及北美，成员兼具投行、高频做市、量化对冲、FAANG 及区块链底层研发背景，依托全球低延迟交易设施与 AI 风控引擎，实现 7×24 小时跨时区流动性供给与 Delta 中性对冲。",
+      "薪资福利待遇 base $6K/月-10K/月+年终奖，优秀可谈。",
+      "地点 工作地点：Remote 联系方式：justinxu268@gmail.com",
+      "工作性质 是否全职：是 是否远程：是 时区要求：（GMT+8优先，可覆盖核心工作时间，可适应国际分布式团队协作）",
+      "岗位要求、职责 Position: 资深安全工程师（Senior Security Engineer） Job Type: Full-Time, Remote 岗位职责（Responsibilities） 负责公司整体安全体系建设，覆盖员工账号、研发流程、云基础设施、生产服务及用户数据安全。 负责云身份、CI/CD、代码托管、密钥管理及发布链路的安全建设与持续优化。 负责 AI Agent 安全边界设计，防范提示词注入、工具越权及数据泄露等安全风险。 负责 Web3 资金与交易安全，与钱包、交易及后端团队协作，保障私钥管理、交易签名、资金授权及链上执行安全。 独立开展安全排查、代码修复、自动化安全检测及安全事件应急响应。 任职要求（Requirements） 熟悉 AWS/GCP、Linux、Kubernetes 等云基础设施及相关安全技术。 熟悉 CI/CD、代码托管、云身份管理、密钥管理及软件发布链路安全。 熟悉 LLM、Agent Tool Calling、MCP 等技术，了解提示词注入、工具权限控制及代码执行沙箱机制。 熟悉 EVM 或 Solana 等主流区块链，具备私钥管理、交易签名、资金授权或链上执行安全相关经验。 具备 Go、Java、Python、TypeScript 或 Rust 至少一门语言的开发能力。 具备 Web3、Crypto、交易所或钱包安全相关经验，能够独立开展安全排查、代码修复、自动化检测及应急响应。",
+      "工作环境 弹性工作，非常扁平，典型工程师文化氛围，稳定性高。"
+    ],
+    "raw_body": "公司/团队介绍\n将人工智能深度融入去中心化交易协议，为机构与零售用户提供现货、高杠杆永续/交割合约及美式/欧式期权等结构化产品。团队远程优先，办公室覆盖香港、新加坡、加拿大、欧盟及北美，成员兼具投行、高频做市、量化对冲、FAANG 及区块链底层研发背景，依托全球低延迟交易设施与 AI 风控引擎，实现 7×24 小时跨时区流动性供给与 Delta 中性对冲。\n\n薪资福利待遇\nbase $6K/月-10K/月+年终奖，优秀可谈。\n\n地点\n工作地点：Remote\n联系方式：justinxu268@gmail.com\n\n工作性质\n是否全职：是\n是否远程：是\n时区要求：（GMT+8优先，可覆盖核心工作时间，可适应国际分布式团队协作）\n\n岗位要求、职责\nPosition: 资深安全工程师（Senior Security Engineer）\nJob Type: Full-Time, Remote\n岗位职责（Responsibilities）\n负责公司整体安全体系建设，覆盖员工账号、研发流程、云基础设施、生产服务及用户数据安全。\n负责云身份、CI/CD、代码托管、密钥管理及发布链路的安全建设与持续优化。\n负责 AI Agent 安全边界设计，防范提示词注入、工具越权及数据泄露等安全风险。\n负责 Web3 资金与交易安全，与钱包、交易及后端团队协作，保障私钥管理、交易签名、资金授权及链上执行安全。\n独立开展安全排查、代码修复、自动化安全检测及安全事件应急响应。\n任职要求（Requirements）\n熟悉 AWS/GCP、Linux、Kubernetes 等云基础设施及相关安全技术。\n熟悉 CI/CD、代码托管、云身份管理、密钥管理及软件发布链路安全。\n熟悉 LLM、Agent Tool Calling、MCP 等技术，了解提示词注入、工具权限控制及代码执行沙箱机制。\n熟悉 EVM 或 Solana 等主流区块链，具备私钥管理、交易签名、资金授权或链上执行安全相关经验。\n具备 Go、Java、Python、TypeScript 或 Rust 至少一门语言的开发能力。\n具备 Web3、Crypto、交易所或钱包安全相关经验，能够独立开展安全排查、代码修复、自动化检测及应急响应。\n\n工作环境\n弹性工作，非常扁平，典型工程师文化氛围，稳定性高。",
+    "completeness_score": 61,
+    "completeness_grade": "D",
+    "missing_fields": [
+      "company",
+      "responsibilities"
+    ],
+    "weak_fields": [
+      "salary"
+    ],
+    "risk_flags": [
+      "company-missing"
+    ],
+    "score_breakdown": {
+      "title": {
+        "earned": 10,
+        "max": 10,
+        "source": "title"
+      },
+      "company": {
+        "earned": 0,
+        "max": 14,
+        "source": "none"
+      },
+      "location": {
+        "earned": 9,
+        "max": 9,
+        "source": "body"
+      },
+      "salary": {
+        "earned": 4,
+        "max": 14,
+        "source": "derived"
+      },
+      "responsibilities": {
+        "earned": 0,
+        "max": 11,
+        "source": "none"
+      },
+      "requirements": {
+        "earned": 9,
+        "max": 9,
+        "source": "derived"
+      },
+      "work_mode": {
+        "earned": 5,
+        "max": 5,
+        "source": "body"
+      },
+      "employment_type": {
+        "earned": 4,
+        "max": 4,
+        "source": "body"
+      },
+      "contact_channels": {
+        "earned": 15,
+        "max": 15,
+        "source": "body"
+      },
+      "credibility": {
+        "earned": 5,
+        "max": 9,
+        "source": null
+      }
+    },
+    "field_sources": {
+      "title": "title",
+      "company": "none",
+      "location": "body",
+      "salary": "derived",
+      "work_mode": "body",
+      "employment_type": "body",
+      "responsibilities": "none",
+      "requirements": "derived",
+      "contact_channels": "body"
+    },
+    "comment_supplemented_fields": [],
+    "decision_value_score": 56,
+    "credibility_score": 5
+  },
+  "extraction_trace": {
+    "number": 1391,
+    "confidence_score": 54,
+    "low_confidence": true,
+    "confidence_reasons": [
+      "missing-company",
+      "missing-responsibilities",
+      "conflicting-salary-signals"
+    ],
+    "deterministic_conflicts": [
+      "salary-multi-currency:CNY,USD"
+    ],
+    "route": "llm-fallback",
+    "llm_result": "fallback",
+    "llm_attempted": true,
+    "llm_applied": false,
+    "llm_error": "llm-request-failed:fetch failed-batch-1/1",
+    "fallback_reason": "llm-request-failed:fetch failed-batch-1/1",
+    "merged_fields": []
+  }
+}
