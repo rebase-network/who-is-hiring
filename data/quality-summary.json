@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-03T08:28:29.390Z",
+  "generated_at": "2026-12-03T10:28:16.476Z",
   "totals": {
-    "all_jobs": 1259,
-    "open_jobs": 947,
-    "average_score_open": 85.48,
+    "all_jobs": 1260,
+    "open_jobs": 948,
+    "average_score_open": 85.47,
     "average_decision_value_open": 65.1,
     "average_credibility_open": 8.26,
     "low_score_open": 42,
@@ -11,24 +11,24 @@
   },
   "grade_distribution_open": {
     "A": 441,
-    "B": 285,
+    "B": 286,
     "C": 123,
     "D": 56,
     "F": 42
   },
   "missing_field_counts_open": {
-    "employment_type": 210,
+    "employment_type": 211,
     "salary": 176,
     "company": 126,
     "responsibilities": 102,
     "work_mode": 79,
-    "location": 64,
+    "location": 65,
     "requirements": 49,
     "contact": 11,
     "title": 1
   },
   "weak_field_counts_open": {
-    "salary": 660,
+    "salary": 661,
     "contact": 297,
     "responsibilities": 82,
     "requirements": 40,
@@ -453,11 +453,11 @@
     "llm_fallback_issues": 1,
     "per_issue": [
       {
-        "number": 1393,
-        "confidence_score": 88,
+        "number": 1394,
+        "confidence_score": 86,
         "low_confidence": false,
         "confidence_reasons": [
-          "missing-salary"
+          "missing-location"
         ],
         "deterministic_conflicts": [],
         "route": "llm-fallback",
@@ -472,8 +472,8 @@
   },
   "low_score_label_loop": {
     "mode": "label-and-comment",
-    "issue_number": 1393,
-    "decision_reason": "observe-band",
+    "issue_number": 1394,
+    "decision_reason": "score-above-threshold",
     "reminder_band": null,
     "should_ensure_label": false,
     "should_add_label": false,

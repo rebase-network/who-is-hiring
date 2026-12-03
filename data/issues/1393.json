@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T08:28:27.723Z",
+  "generated_at": "2026-12-03T10:28:14.891Z",
   "repo": "rebase-network/who-is-hiring",
   "issue_number": 1393,
   "raw_source": {
@@ -119,6 +119,7 @@
     "created_at": "2026-12-03T08:28:03Z",
     "updated_at": "2026-12-03T08:28:03Z",
     "closed_at": null,
+    "rss_updated_at": "2026-12-03T08:28:03.000Z",
     "summary": "注：最近发现有很多骗子来发布职位，给申请人造成了严重损失。为了保证申请人的安全，我们希望招聘方发布职位的时候提供必要的证明自己真实项目和身份的信息，比如公司网址，带有公司域名作为后缀的邮箱等。如果公司和职位描述比较模糊，只留了 telegram 和其它邮箱，**或者我们怀疑有诈骗倾向的**，我们会直接关闭职位，不做过多的解释。",
     "author": "Taylor97111"
   },
@@ -329,20 +330,5 @@
     "decision_value_score": 56,
     "credibility_score": 9
   },
-  "extraction_trace": {
-    "number": 1393,
-    "confidence_score": 88,
-    "low_confidence": false,
-    "confidence_reasons": [
-      "missing-salary"
-    ],
-    "deterministic_conflicts": [],
-    "route": "llm-fallback",
-    "llm_result": "fallback",
-    "llm_attempted": true,
-    "llm_applied": false,
-    "llm_error": "llm-request-failed:fetch failed-batch-1/1",
-    "fallback_reason": "llm-request-failed:fetch failed-batch-1/1",
-    "merged_fields": []
-  }
+  "extraction_trace": null
 }
