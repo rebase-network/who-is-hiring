@@ -1,5 +1,5 @@
 {
-  "generated_at": "47045034185",
+  "generated_at": "47045124358",
   "repo": "rebase-network/who-is-hiring",
   "count": 947,
   "jobs": [
@@ -7,14 +7,14 @@
       "id": 6761738206,
       "number": 1391,
       "url": "https://github.com/rebase-network/who-is-hiring/issues/1391",
-      "title": "[Remote] Web3/Quant 公司诚聘 资深安全工程师（Senior Security Engineer） 薪水 RMB/USD",
+      "title": "[Remote] Web3/Quant 公司诚聘 资深安全工程师（Senior Security Engineer） 薪水 $6-10K/m+ RMB/USD",
       "company": null,
       "location": "Remote",
-      "salary": "RMB/USD",
-      "salary_min": null,
-      "salary_max": null,
+      "salary": "$6-10K/m+ RMB/USD",
+      "salary_min": 6,
+      "salary_max": 10000,
       "salary_currency": "USD",
-      "salary_period": null,
+      "salary_period": "month",
       "remote": true,
       "work_mode": "远程",
       "timezone": "流动性供给与 Delta 中性对冲。",
@@ -25,15 +25,13 @@
         "justinxu268@gmail.com",
         "email:justinxu268@gmail.com"
       ],
-      "completeness_score": 61,
-      "completeness_grade": "D",
+      "completeness_score": 71,
+      "completeness_grade": "C",
       "missing_fields": [
         "company",
         "responsibilities"
       ],
-      "weak_fields": [
-        "salary"
-      ],
+      "weak_fields": [],
       "risk_flags": [
         "company-missing"
       ],
@@ -54,7 +52,7 @@
           "source": "body"
         },
         "salary": {
-          "earned": 4,
+          "earned": 14,
           "max": 14,
           "source": "derived"
         },
@@ -101,16 +99,16 @@
         "contact_channels": "body"
       },
       "comment_supplemented_fields": [],
-      "decision_value_score": 56,
+      "decision_value_score": 66,
       "credibility_score": 5,
       "state": "open",
       "labels": [
         "needs-info"
       ],
       "created_at": "2026-12-03T05:44:50Z",
-      "updated_at": "2026-12-03T05:46:26Z",
+      "updated_at": "2026-12-03T05:47:11Z",
       "closed_at": null,
-      "rss_updated_at": "2026-12-03T05:44:50.000Z",
+      "rss_updated_at": "2026-12-03T05:47:11.000Z",
       "summary": "公司/团队介绍\n将人工智能深度融入去中心化交易协议，为机构与零售用户提供现货、高杠杆永续/交割合约及美式/欧式期权等结构化产品。团队远程优先，办公室覆盖香港、新加坡、加拿大、欧盟及北美，成员兼具投行、高频做市、量化对冲、FAANG 及区块链底层研发背景，依托全球低延迟交易设施与 AI 风控引擎，实现 7×24 小时跨时区流动性供给与 Delta 中性对冲。",
       "author": "JTX-8"
     },
