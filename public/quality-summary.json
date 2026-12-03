@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-03T05:52:36.372Z",
+  "generated_at": "2026-12-03T08:28:29.390Z",
   "totals": {
-    "all_jobs": 1258,
-    "open_jobs": 946,
-    "average_score_open": 85.49,
-    "average_decision_value_open": 65.11,
+    "all_jobs": 1259,
+    "open_jobs": 947,
+    "average_score_open": 85.48,
+    "average_decision_value_open": 65.1,
     "average_credibility_open": 8.26,
     "low_score_open": 42,
     "comment_supplemented_open": 20
@@ -12,13 +12,13 @@
   "grade_distribution_open": {
     "A": 441,
     "B": 285,
-    "C": 122,
+    "C": 123,
     "D": 56,
     "F": 42
   },
   "missing_field_counts_open": {
     "employment_type": 210,
-    "salary": 175,
+    "salary": 176,
     "company": 126,
     "responsibilities": 102,
     "work_mode": 79,
@@ -30,7 +30,7 @@
   "weak_field_counts_open": {
     "salary": 660,
     "contact": 297,
-    "responsibilities": 81,
+    "responsibilities": 82,
     "requirements": 40,
     "location": 1,
     "work_mode": 1
@@ -448,22 +448,18 @@
   "extraction_observability": {
     "low_confidence_threshold": 70,
     "total_issues": 1,
-    "low_confidence_issues": 1,
+    "low_confidence_issues": 0,
     "llm_enriched_issues": 0,
     "llm_fallback_issues": 1,
     "per_issue": [
       {
-        "number": 1391,
-        "confidence_score": 54,
-        "low_confidence": true,
+        "number": 1393,
+        "confidence_score": 88,
+        "low_confidence": false,
         "confidence_reasons": [
-          "missing-company",
-          "missing-responsibilities",
-          "conflicting-salary-signals"
+          "missing-salary"
         ],
-        "deterministic_conflicts": [
-          "salary-multi-currency:USD,CNY"
-        ],
+        "deterministic_conflicts": [],
         "route": "llm-fallback",
         "llm_result": "fallback",
         "llm_attempted": true,
@@ -476,8 +472,8 @@
   },
   "low_score_label_loop": {
     "mode": "label-and-comment",
-    "issue_number": 1391,
-    "decision_reason": "issue-closed",
+    "issue_number": 1393,
+    "decision_reason": "observe-band",
     "reminder_band": null,
     "should_ensure_label": false,
     "should_add_label": false,

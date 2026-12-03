@@ -1,0 +1,348 @@
+{
+  "generated_at": "2026-12-03T08:28:27.723Z",
+  "repo": "rebase-network/who-is-hiring",
+  "issue_number": 1393,
+  "raw_source": {
+    "number": 1393,
+    "url": "https://github.com/rebase-network/who-is-hiring/issues/1393",
+    "title": "[Remote] TOP15交易所诚聘 测试开发工程师",
+    "body": "注：最近发现有很多骗子来发布职位，给申请人造成了严重损失。为了保证申请人的安全，我们希望招聘方发布职位的时候提供必要的证明自己真实项目和身份的信息，比如公司网址，带有公司域名作为后缀的邮箱等。如果公司和职位描述比较模糊，只留了 telegram 和其它邮箱，**或者我们怀疑有诈骗倾向的**，我们会直接关闭职位，不做过多的解释。\n\n---\n\n## 公司/团队介绍\n全球前TOP15交易所，互联网金融平台，类似富途牛牛、老虎证券，同花顺，目前所有用户都是海外市场，欧美、拉美、东南亚都有涉及\n\n## 薪资福利待遇\n年包100W以内，15-16薪（1-2个月季度奖金+2个月年终奖）\n\n## 地点\n\n- 工作地点：远程\n- 联系方式：Wechat：tyk97111 、TG：@TaylorTu 、邮箱：taylor_tu2022@163.com\n\n## 工作性质\n\n- 是否全职：是\n- 是否远程：是\n- 时区要求：（GMT+8优先，可覆盖核心工作时间，可适应国际分布式团队协作）\n  \n## 岗位要求、职责\n测试开发工程师（AI建设导向）\n一句话定位：\n 以业务质量和测试效率提升为目标，主导测试工具平台建设，并与研发团队共同推进 AI 原生工程体系落地。\n 【岗位职责】\n测试效率平台建设\n规划并开发支撑业务测试的工具平台（接口自动化框架、Mock 服务、数据构造工具、用例管理平台等），降低业务测试团队门槛，提升版本交付效率。\n推动现有工具与流程的 AI 化升级（如 AI 用例生成、智能数据构造、缺陷智能分析），用 AI 替代重复性工程工作，释放测试人力聚焦核心业务。\n建立测试资产（用例、脚本、数据）标准化复用体系，推动测试工程能力持续沉淀。\n\nAI 原生工程体系共建\n与研发团队协作，在 CI/CD 流水线中引入 AI 质量卡点（如自动化测试推荐、覆盖率智能分析、AI 辅助代码审查），构建 AI 原生的研发质量保障体系。\n推动测试能力左移，在开发阶段提前介入质量防线，减少问题后置修复成本。\n跟踪 AI 测试前沿技术，结合业务场景快速验证并落地。\n\n指标驱动的工具迭代\n以线上逃逸率、提测通过率、用反缺陷率等核心质量指标为导向，识别测试效率瓶颈，针对性建设工具能力。\n持续跟踪工具使用数据与业务反馈，确保平台建设真正有效果，不做无人用的工具。\n\n\n  【任职要求】\n平台建设经验\n有测试平台或质量工具从 0-1 建设的完整经历，能独立主导从方案设计到落地全流程。\n具备服务化、模块化工程思维，理解质量度量体系、测试资产管理等工程核心理念，有落地案例者优先。\n结果导向，以工具实际使用率和质量指标改善为成功标准。\n\n技术基础\n3-8 年测试开发经验，熟悉 Python / Java / Go 至少一门，能结合 AI 编程工具高效完成工具开发。\n熟悉主流 CI/CD 工具链（GitLab CI、Jenkins 等）及测试框架（Pytest、TestNG），有工程集成经验。\n了解微服务、分布式架构及其测试要点；熟悉 Docker / K8s 基础，能快速搭建工具服务。\n\nAI 工具运用与学习能力（重要加分）\n能熟练使用 AI 编程工具（Cursor、Claude Code 等）辅助开发，工程交付效率高，不依赖手工编码量。\n对 AI 在测试领域（用例生成、智能分析、LLM 接口评测）有实践认知，具备 AI 原生工具设计思路。\n学习能力强，能主动跟进 AI 工程前沿技术并快速评估落地可行性。\n\n协作推动力\n能将业务测试痛点转化为工具能力需求，善于与测试、研发多方协同推动落地。\n沟通清晰，推动力强，确保工具平台持续产生业务价值。\n\n## 工作环境\n",
+    "comments": [],
+    "labels": [],
+    "state": "open",
+    "created_at": "2026-12-03T08:28:03Z",
+    "updated_at": "2026-12-03T08:28:03Z",
+    "closed_at": null,
+    "author": "Taylor97111"
+  },
+  "normalized": {
+    "id": 6764154636,
+    "number": 1393,
+    "url": "https://github.com/rebase-network/who-is-hiring/issues/1393",
+    "title": "[Remote] TOP15交易所诚聘 测试开发工程师",
+    "company": "TOP15交易所",
+    "location": "远程",
+    "salary": null,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "remote": true,
+    "work_mode": "远程",
+    "timezone": "要求：（GMT+8优先，可覆盖核心工作时间，可适应国际分布式团队协作）",
+    "employment_type": "全职",
+    "responsibilities": "测试开发工程师（AI建设导向）",
+    "requirements": "有测试平台或质量工具从 0-1 建设的完整经历，能独立主导从方案设计到落地全流程。\n具备服务化、模块化工程思维，理解质量度量体系、测试资产管理等工程核心理念，有落地案例者优先。\n熟悉主流 CI/CD 工具链（GitLab CI、Jenkins 等）及测试框架（Pytest、TestNG），有工程集成经验。\n了解微服务、分布式架构及其测试要点；熟悉 Docker / K8s 基础，能快速搭建工具服务。",
+    "contact_channels": [
+      "Wechat：tyk97111 、TG：@TaylorTu 、邮箱：taylor_tu2022@163.com",
+      "email:taylor_tu2022@163.com",
+      "telegram:@TaylorTu",
+      "wechat:tyk97111"
+    ],
+    "completeness_score": 79,
+    "completeness_grade": "C",
+    "missing_fields": [
+      "salary"
+    ],
+    "weak_fields": [
+      "responsibilities"
+    ],
+    "risk_flags": [],
+    "score_breakdown": {
+      "title": {
+        "earned": 10,
+        "max": 10,
+        "source": "title"
+      },
+      "company": {
+        "earned": 14,
+        "max": 14,
+        "source": "derived"
+      },
+      "location": {
+        "earned": 9,
+        "max": 9,
+        "source": "body"
+      },
+      "salary": {
+        "earned": 0,
+        "max": 14,
+        "source": "none"
+      },
+      "responsibilities": {
+        "earned": 4,
+        "max": 11,
+        "source": "body"
+      },
+      "requirements": {
+        "earned": 9,
+        "max": 9,
+        "source": "derived"
+      },
+      "work_mode": {
+        "earned": 5,
+        "max": 5,
+        "source": "body"
+      },
+      "employment_type": {
+        "earned": 4,
+        "max": 4,
+        "source": "body"
+      },
+      "contact_channels": {
+        "earned": 15,
+        "max": 15,
+        "source": "body"
+      },
+      "credibility": {
+        "earned": 9,
+        "max": 9,
+        "source": null
+      }
+    },
+    "field_sources": {
+      "title": "title",
+      "company": "derived",
+      "location": "body",
+      "salary": "none",
+      "work_mode": "body",
+      "employment_type": "body",
+      "responsibilities": "body",
+      "requirements": "derived",
+      "contact_channels": "body"
+    },
+    "comment_supplemented_fields": [],
+    "decision_value_score": 56,
+    "credibility_score": 9,
+    "state": "open",
+    "labels": [],
+    "created_at": "2026-12-03T08:28:03Z",
+    "updated_at": "2026-12-03T08:28:03Z",
+    "closed_at": null,
+    "summary": "注：最近发现有很多骗子来发布职位，给申请人造成了严重损失。为了保证申请人的安全，我们希望招聘方发布职位的时候提供必要的证明自己真实项目和身份的信息，比如公司网址，带有公司域名作为后缀的邮箱等。如果公司和职位描述比较模糊，只留了 telegram 和其它邮箱，**或者我们怀疑有诈骗倾向的**，我们会直接关闭职位，不做过多的解释。",
+    "author": "Taylor97111"
+  },
+  "rich": {
+    "id": 6764154636,
+    "number": 1393,
+    "url": "https://github.com/rebase-network/who-is-hiring/issues/1393",
+    "title": "[Remote] TOP15交易所诚聘 测试开发工程师",
+    "state": "open",
+    "labels": [],
+    "created_at": "2026-12-03T08:28:03Z",
+    "updated_at": "2026-12-03T08:28:03Z",
+    "closed_at": null,
+    "author": "Taylor97111",
+    "company": "TOP15交易所",
+    "location": "远程",
+    "salary": null,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "remote": true,
+    "work_mode": "远程",
+    "timezone": "要求：（GMT+8优先，可覆盖核心工作时间，可适应国际分布式团队协作）",
+    "employment_type": "全职",
+    "summary": "注：最近发现有很多骗子来发布职位，给申请人造成了严重损失。为了保证申请人的安全，我们希望招聘方发布职位的时候提供必要的证明自己真实项目和身份的信息，比如公司网址，带有公司域名作为后缀的邮箱等。如果公司和职位描述比较模糊，只留了 telegram 和其它邮箱，**或者我们怀疑有诈骗倾向的**，我们会直接关闭职位，不做过多的解释。",
+    "responsibilities": [
+      "测试开发工程师（AI建设导向）"
+    ],
+    "requirements": [
+      "有测试平台或质量工具从 0-1 建设的完整经历，能独立主导从方案设计到落地全流程。\n具备服务化、模块化工程思维，理解质量度量体系、测试资产管理等工程核心理念，有落地案例者优先。\n熟悉主流 CI/CD 工具链（GitLab CI、Jenkins 等）及测试框架（Pytest、TestNG），有工程集成经验。\n了解微服务、分布式架构及其测试要点；熟悉 Docker / K8s 基础，能快速搭建工具服务。"
+    ],
+    "compensation_notes": [
+      "年包100W以内，15-16薪（1-2个月季度奖金+2个月年终奖）"
+    ],
+    "contact_details": [
+      "Wechat：tyk97111 、TG：@TaylorTu 、邮箱：taylor_tu2022@163.com",
+      "email:taylor_tu2022@163.com",
+      "telegram:@TaylorTu",
+      "wechat:tyk97111"
+    ],
+    "sections": [
+      {
+        "title": "General",
+        "paragraphs": [
+          "注：最近发现有很多骗子来发布职位，给申请人造成了严重损失。为了保证申请人的安全，我们希望招聘方发布职位的时候提供必要的证明自己真实项目和身份的信息，比如公司网址，带有公司域名作为后缀的邮箱等。如果公司和职位描述比较模糊，只留了 telegram 和其它邮箱，**或者我们怀疑有诈骗倾向的**，我们会直接关闭职位，不做过多的解释。",
+          "---"
+        ],
+        "bullets": []
+      },
+      {
+        "title": "公司/团队介绍",
+        "paragraphs": [
+          "全球前TOP15交易所，互联网金融平台，类似富途牛牛、老虎证券，同花顺，目前所有用户都是海外市场，欧美、拉美、东南亚都有涉及"
+        ],
+        "bullets": []
+      },
+      {
+        "title": "薪资福利待遇",
+        "paragraphs": [
+          "年包100W以内，15-16薪（1-2个月季度奖金+2个月年终奖）"
+        ],
+        "bullets": []
+      },
+      {
+        "title": "地点",
+        "paragraphs": [],
+        "bullets": [
+          "工作地点：远程",
+          "联系方式：Wechat：tyk97111 、TG：@TaylorTu 、邮箱：taylor_tu2022@163.com"
+        ]
+      },
+      {
+        "title": "工作性质",
+        "paragraphs": [
+          "## 岗位要求、职责",
+          "测试开发工程师（AI建设导向）",
+          "一句话定位：",
+          "以业务质量和测试效率提升为目标，主导测试工具平台建设，并与研发团队共同推进 AI 原生工程体系落地。",
+          "【岗位职责】",
+          "测试效率平台建设",
+          "规划并开发支撑业务测试的工具平台（接口自动化框架、Mock 服务、数据构造工具、用例管理平台等），降低业务测试团队门槛，提升版本交付效率。",
+          "推动现有工具与流程的 AI 化升级（如 AI 用例生成、智能数据构造、缺陷智能分析），用 AI 替代重复性工程工作，释放测试人力聚焦核心业务。",
+          "建立测试资产（用例、脚本、数据）标准化复用体系，推动测试工程能力持续沉淀。",
+          "AI 原生工程体系共建",
+          "与研发团队协作，在 CI/CD 流水线中引入 AI 质量卡点（如自动化测试推荐、覆盖率智能分析、AI 辅助代码审查），构建 AI 原生的研发质量保障体系。",
+          "推动测试能力左移，在开发阶段提前介入质量防线，减少问题后置修复成本。",
+          "跟踪 AI 测试前沿技术，结合业务场景快速验证并落地。",
+          "指标驱动的工具迭代",
+          "以线上逃逸率、提测通过率、用反缺陷率等核心质量指标为导向，识别测试效率瓶颈，针对性建设工具能力。",
+          "持续跟踪工具使用数据与业务反馈，确保平台建设真正有效果，不做无人用的工具。",
+          "【任职要求】",
+          "平台建设经验",
+          "有测试平台或质量工具从 0-1 建设的完整经历，能独立主导从方案设计到落地全流程。",
+          "具备服务化、模块化工程思维，理解质量度量体系、测试资产管理等工程核心理念，有落地案例者优先。",
+          "结果导向，以工具实际使用率和质量指标改善为成功标准。",
+          "技术基础",
+          "3-8 年测试开发经验，熟悉 Python / Java / Go 至少一门，能结合 AI 编程工具高效完成工具开发。",
+          "熟悉主流 CI/CD 工具链（GitLab CI、Jenkins 等）及测试框架（Pytest、TestNG），有工程集成经验。",
+          "了解微服务、分布式架构及其测试要点；熟悉 Docker / K8s 基础，能快速搭建工具服务。",
+          "AI 工具运用与学习能力（重要加分）",
+          "能熟练使用 AI 编程工具（Cursor、Claude Code 等）辅助开发，工程交付效率高，不依赖手工编码量。",
+          "对 AI 在测试领域（用例生成、智能分析、LLM 接口评测）有实践认知，具备 AI 原生工具设计思路。",
+          "学习能力强，能主动跟进 AI 工程前沿技术并快速评估落地可行性。",
+          "协作推动力",
+          "能将业务测试痛点转化为工具能力需求，善于与测试、研发多方协同推动落地。",
+          "沟通清晰，推动力强，确保工具平台持续产生业务价值。"
+        ],
+        "bullets": [
+          "是否全职：是",
+          "是否远程：是",
+          "时区要求：（GMT+8优先，可覆盖核心工作时间，可适应国际分布式团队协作）"
+        ]
+      }
+    ],
+    "narrative": [
+      "注：最近发现有很多骗子来发布职位，给申请人造成了严重损失。为了保证申请人的安全，我们希望招聘方发布职位的时候提供必要的证明自己真实项目和身份的信息，比如公司网址，带有公司域名作为后缀的邮箱等。如果公司和职位描述比较模糊，只留了 telegram 和其它邮箱，**或者我们怀疑有诈骗倾向的**，我们会直接关闭职位，不做过多的解释。",
+      "---",
+      "## 公司/团队介绍 全球前TOP15交易所，互联网金融平台，类似富途牛牛、老虎证券，同花顺，目前所有用户都是海外市场，欧美、拉美、东南亚都有涉及",
+      "## 薪资福利待遇 年包100W以内，15-16薪（1-2个月季度奖金+2个月年终奖）",
+      "## 地点",
+      "- 工作地点：远程 - 联系方式：Wechat：tyk97111 、TG：@TaylorTu 、邮箱：taylor_tu2022@163.com",
+      "## 工作性质",
+      "- 是否全职：是 - 是否远程：是 - 时区要求：（GMT+8优先，可覆盖核心工作时间，可适应国际分布式团队协作）",
+      "## 岗位要求、职责 测试开发工程师（AI建设导向） 一句话定位： 以业务质量和测试效率提升为目标，主导测试工具平台建设，并与研发团队共同推进 AI 原生工程体系落地。 【岗位职责】 测试效率平台建设 规划并开发支撑业务测试的工具平台（接口自动化框架、Mock 服务、数据构造工具、用例管理平台等），降低业务测试团队门槛，提升版本交付效率。 推动现有工具与流程的 AI 化升级（如 AI 用例生成、智能数据构造、缺陷智能分析），用 AI 替代重复性工程工作，释放测试人力聚焦核心业务。 建立测试资产（用例、脚本、数据）标准化复用体系，推动测试工程能力持续沉淀。",
+      "AI 原生工程体系共建 与研发团队协作，在 CI/CD 流水线中引入 AI 质量卡点（如自动化测试推荐、覆盖率智能分析、AI 辅助代码审查），构建 AI 原生的研发质量保障体系。 推动测试能力左移，在开发阶段提前介入质量防线，减少问题后置修复成本。 跟踪 AI 测试前沿技术，结合业务场景快速验证并落地。",
+      "指标驱动的工具迭代 以线上逃逸率、提测通过率、用反缺陷率等核心质量指标为导向，识别测试效率瓶颈，针对性建设工具能力。 持续跟踪工具使用数据与业务反馈，确保平台建设真正有效果，不做无人用的工具。",
+      "【任职要求】 平台建设经验 有测试平台或质量工具从 0-1 建设的完整经历，能独立主导从方案设计到落地全流程。 具备服务化、模块化工程思维，理解质量度量体系、测试资产管理等工程核心理念，有落地案例者优先。 结果导向，以工具实际使用率和质量指标改善为成功标准。",
+      "技术基础 3-8 年测试开发经验，熟悉 Python / Java / Go 至少一门，能结合 AI 编程工具高效完成工具开发。 熟悉主流 CI/CD 工具链（GitLab CI、Jenkins 等）及测试框架（Pytest、TestNG），有工程集成经验。 了解微服务、分布式架构及其测试要点；熟悉 Docker / K8s 基础，能快速搭建工具服务。",
+      "AI 工具运用与学习能力（重要加分） 能熟练使用 AI 编程工具（Cursor、Claude Code 等）辅助开发，工程交付效率高，不依赖手工编码量。 对 AI 在测试领域（用例生成、智能分析、LLM 接口评测）有实践认知，具备 AI 原生工具设计思路。 学习能力强，能主动跟进 AI 工程前沿技术并快速评估落地可行性。",
+      "协作推动力 能将业务测试痛点转化为工具能力需求，善于与测试、研发多方协同推动落地。 沟通清晰，推动力强，确保工具平台持续产生业务价值。",
+      "## 工作环境"
+    ],
+    "raw_body": "注：最近发现有很多骗子来发布职位，给申请人造成了严重损失。为了保证申请人的安全，我们希望招聘方发布职位的时候提供必要的证明自己真实项目和身份的信息，比如公司网址，带有公司域名作为后缀的邮箱等。如果公司和职位描述比较模糊，只留了 telegram 和其它邮箱，**或者我们怀疑有诈骗倾向的**，我们会直接关闭职位，不做过多的解释。\n\n---\n\n## 公司/团队介绍\n全球前TOP15交易所，互联网金融平台，类似富途牛牛、老虎证券，同花顺，目前所有用户都是海外市场，欧美、拉美、东南亚都有涉及\n\n## 薪资福利待遇\n年包100W以内，15-16薪（1-2个月季度奖金+2个月年终奖）\n\n## 地点\n\n- 工作地点：远程\n- 联系方式：Wechat：tyk97111 、TG：@TaylorTu 、邮箱：taylor_tu2022@163.com\n\n## 工作性质\n\n- 是否全职：是\n- 是否远程：是\n- 时区要求：（GMT+8优先，可覆盖核心工作时间，可适应国际分布式团队协作）\n  \n## 岗位要求、职责\n测试开发工程师（AI建设导向）\n一句话定位：\n 以业务质量和测试效率提升为目标，主导测试工具平台建设，并与研发团队共同推进 AI 原生工程体系落地。\n 【岗位职责】\n测试效率平台建设\n规划并开发支撑业务测试的工具平台（接口自动化框架、Mock 服务、数据构造工具、用例管理平台等），降低业务测试团队门槛，提升版本交付效率。\n推动现有工具与流程的 AI 化升级（如 AI 用例生成、智能数据构造、缺陷智能分析），用 AI 替代重复性工程工作，释放测试人力聚焦核心业务。\n建立测试资产（用例、脚本、数据）标准化复用体系，推动测试工程能力持续沉淀。\n\nAI 原生工程体系共建\n与研发团队协作，在 CI/CD 流水线中引入 AI 质量卡点（如自动化测试推荐、覆盖率智能分析、AI 辅助代码审查），构建 AI 原生的研发质量保障体系。\n推动测试能力左移，在开发阶段提前介入质量防线，减少问题后置修复成本。\n跟踪 AI 测试前沿技术，结合业务场景快速验证并落地。\n\n指标驱动的工具迭代\n以线上逃逸率、提测通过率、用反缺陷率等核心质量指标为导向，识别测试效率瓶颈，针对性建设工具能力。\n持续跟踪工具使用数据与业务反馈，确保平台建设真正有效果，不做无人用的工具。\n\n\n  【任职要求】\n平台建设经验\n有测试平台或质量工具从 0-1 建设的完整经历，能独立主导从方案设计到落地全流程。\n具备服务化、模块化工程思维，理解质量度量体系、测试资产管理等工程核心理念，有落地案例者优先。\n结果导向，以工具实际使用率和质量指标改善为成功标准。\n\n技术基础\n3-8 年测试开发经验，熟悉 Python / Java / Go 至少一门，能结合 AI 编程工具高效完成工具开发。\n熟悉主流 CI/CD 工具链（GitLab CI、Jenkins 等）及测试框架（Pytest、TestNG），有工程集成经验。\n了解微服务、分布式架构及其测试要点；熟悉 Docker / K8s 基础，能快速搭建工具服务。\n\nAI 工具运用与学习能力（重要加分）\n能熟练使用 AI 编程工具（Cursor、Claude Code 等）辅助开发，工程交付效率高，不依赖手工编码量。\n对 AI 在测试领域（用例生成、智能分析、LLM 接口评测）有实践认知，具备 AI 原生工具设计思路。\n学习能力强，能主动跟进 AI 工程前沿技术并快速评估落地可行性。\n\n协作推动力\n能将业务测试痛点转化为工具能力需求，善于与测试、研发多方协同推动落地。\n沟通清晰，推动力强，确保工具平台持续产生业务价值。\n\n## 工作环境\n",
+    "completeness_score": 79,
+    "completeness_grade": "C",
+    "missing_fields": [
+      "salary"
+    ],
+    "weak_fields": [
+      "responsibilities"
+    ],
+    "risk_flags": [],
+    "score_breakdown": {
+      "title": {
+        "earned": 10,
+        "max": 10,
+        "source": "title"
+      },
+      "company": {
+        "earned": 14,
+        "max": 14,
+        "source": "derived"
+      },
+      "location": {
+        "earned": 9,
+        "max": 9,
+        "source": "body"
+      },
+      "salary": {
+        "earned": 0,
+        "max": 14,
+        "source": "none"
+      },
+      "responsibilities": {
+        "earned": 4,
+        "max": 11,
+        "source": "body"
+      },
+      "requirements": {
+        "earned": 9,
+        "max": 9,
+        "source": "derived"
+      },
+      "work_mode": {
+        "earned": 5,
+        "max": 5,
+        "source": "body"
+      },
+      "employment_type": {
+        "earned": 4,
+        "max": 4,
+        "source": "body"
+      },
+      "contact_channels": {
+        "earned": 15,
+        "max": 15,
+        "source": "body"
+      },
+      "credibility": {
+        "earned": 9,
+        "max": 9,
+        "source": null
+      }
+    },
+    "field_sources": {
+      "title": "title",
+      "company": "derived",
+      "location": "body",
+      "salary": "none",
+      "work_mode": "body",
+      "employment_type": "body",
+      "responsibilities": "body",
+      "requirements": "derived",
+      "contact_channels": "body"
+    },
+    "comment_supplemented_fields": [],
+    "decision_value_score": 56,
+    "credibility_score": 9
+  },
+  "extraction_trace": {
+    "number": 1393,
+    "confidence_score": 88,
+    "low_confidence": false,
+    "confidence_reasons": [
+      "missing-salary"
+    ],
+    "deterministic_conflicts": [],
+    "route": "llm-fallback",
+    "llm_result": "fallback",
+    "llm_attempted": true,
+    "llm_applied": false,
+    "llm_error": "llm-request-failed:fetch failed-batch-1/1",
+    "fallback_reason": "llm-request-failed:fetch failed-batch-1/1",
+    "merged_fields": []
+  }
+}
