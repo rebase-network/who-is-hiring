@@ -1,8 +1,114 @@
 {
-  "generated_at": "47255876755",
+  "generated_at": "47256346429",
   "repo": "rebase-network/who-is-hiring",
-  "count": 1262,
+  "count": 1263,
   "jobs": [
+    {
+      "id": 6783573676,
+      "number": 1396,
+      "url": "https://github.com/rebase-network/who-is-hiring/issues/1396",
+      "title": "[深圳] FinTax 招聘｜税务、商务拓展（香港 新加坡等地）、实施、产品经理",
+      "company": "FinTax",
+      "location": "包括北美、新加坡、欧洲、拉丁美洲及迪拜。",
+      "salary": null,
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": null,
+      "salary_period": null,
+      "remote": false,
+      "work_mode": "线下办公",
+      "timezone": null,
+      "employment_type": "contract",
+      "responsibilities": null,
+      "requirements": null,
+      "contact_channels": [
+        "email:lucy.tan@fintax.tech",
+        "https://www.fintax.tech/"
+      ],
+      "completeness_score": 66,
+      "completeness_grade": "D",
+      "missing_fields": [
+        "salary",
+        "responsibilities",
+        "requirements"
+      ],
+      "weak_fields": [],
+      "risk_flags": [],
+      "score_breakdown": {
+        "title": {
+          "earned": 10,
+          "max": 10,
+          "source": "title"
+        },
+        "company": {
+          "earned": 14,
+          "max": 14,
+          "source": "derived"
+        },
+        "location": {
+          "earned": 9,
+          "max": 9,
+          "source": "derived"
+        },
+        "salary": {
+          "earned": 0,
+          "max": 14,
+          "source": "none"
+        },
+        "responsibilities": {
+          "earned": 0,
+          "max": 11,
+          "source": "none"
+        },
+        "requirements": {
+          "earned": 0,
+          "max": 9,
+          "source": "none"
+        },
+        "work_mode": {
+          "earned": 5,
+          "max": 5,
+          "source": "derived"
+        },
+        "employment_type": {
+          "earned": 4,
+          "max": 4,
+          "source": "derived"
+        },
+        "contact_channels": {
+          "earned": 15,
+          "max": 15,
+          "source": "body"
+        },
+        "credibility": {
+          "earned": 9,
+          "max": 9,
+          "source": null
+        }
+      },
+      "field_sources": {
+        "title": "title",
+        "company": "derived",
+        "location": "derived",
+        "salary": "none",
+        "work_mode": "derived",
+        "employment_type": "derived",
+        "responsibilities": "none",
+        "requirements": "none",
+        "contact_channels": "body"
+      },
+      "comment_supplemented_fields": [],
+      "decision_value_score": 43,
+      "credibility_score": 9,
+      "state": "open",
+      "labels": [],
+      "created_at": "2026-12-04T03:03:59Z",
+      "updated_at": "2026-12-04T03:03:59Z",
+      "closed_at": null,
+      "rss_updated_at": "2026-12-04T03:03:59.000Z",
+      "summary": "关于 FinTax\nFinTax 专注于加密资产财务、税务及合规解决方案，为企业客户提供软件与咨询服务。\n官网：https://www.fintax.tech/",
+      "author": "tanlanhui002-del"
+    },
     {
       "id": 6783526772,
       "number": 1395,
