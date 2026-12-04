@@ -1,7 +1,7 @@
 {
-  "generated_at": "47256537781",
+  "generated_at": "47261012933",
   "repo": "rebase-network/who-is-hiring",
-  "count": 1263,
+  "count": 1264,
   "jobs": [
     {
       "id": 6783573676,
@@ -980,6 +980,113 @@
       "closed_at": null,
       "rss_updated_at": "2026-12-02T02:33:55.000Z",
       "summary": "岗位职责：\n1. 核心功能开发与技术攻坚\n2. 处理线上疑难问题并负责维护\n3. 优化系统瓶颈模块性能\n4. 技术创新与调研\n5. 技术方案评审",
+      "author": "fous6699"
+    },
+    {
+      "id": 6735534092,
+      "number": 1387,
+      "url": "https://github.com/rebase-network/who-is-hiring/issues/1387",
+      "title": "[泰国] 前端主管 薪水 4200-9900 USD",
+      "company": null,
+      "location": "泰国，不可远程",
+      "salary": "4200-9900 USD / 月",
+      "salary_min": 4200,
+      "salary_max": 9900,
+      "salary_currency": "USD",
+      "salary_period": "month",
+      "remote": false,
+      "work_mode": "否，需现场办公（泰国）",
+      "timezone": null,
+      "employment_type": "全职",
+      "responsibilities": "负责前端团队技术管理与技术攻关\n负责前端架构升级、重构方案设计与落地，编写核心代码\n评审各项目前端方案（移动站、PC站、PWA等）\n提升团队技术能力：code review、design review、技术分享、共享库建设\n探索前端新技术，评估并管理项目前端开发工作",
+      "requirements": "计算机相关专业，统招本科以上\n8年以上Web前端经验，3年以上前端管理经验\n精通HTML/CSS/JavaScript，精通至少1种框架（Vue、React、Angular、Flutter等）\n精通移动端Web开发，熟悉Node.js或其他服务端语言\n积极有激情，团队意识强\n经验要求：8年以上Web前端（含3年以上前端管理）",
+      "contact_channels": [
+        "telegram @Lucky_V168",
+        "email:fous6699@gmail.com",
+        "telegram:@Lucky_V168"
+      ],
+      "completeness_score": 82,
+      "completeness_grade": "B",
+      "missing_fields": [
+        "company"
+      ],
+      "weak_fields": [],
+      "risk_flags": [
+        "company-missing"
+      ],
+      "score_breakdown": {
+        "title": {
+          "earned": 10,
+          "max": 10,
+          "source": "title"
+        },
+        "company": {
+          "earned": 0,
+          "max": 14,
+          "source": "none"
+        },
+        "location": {
+          "earned": 9,
+          "max": 9,
+          "source": "body"
+        },
+        "salary": {
+          "earned": 14,
+          "max": 14,
+          "source": "body"
+        },
+        "responsibilities": {
+          "earned": 11,
+          "max": 11,
+          "source": "body"
+        },
+        "requirements": {
+          "earned": 9,
+          "max": 9,
+          "source": "body"
+        },
+        "work_mode": {
+          "earned": 5,
+          "max": 5,
+          "source": "body"
+        },
+        "employment_type": {
+          "earned": 4,
+          "max": 4,
+          "source": "body"
+        },
+        "contact_channels": {
+          "earned": 15,
+          "max": 15,
+          "source": "body"
+        },
+        "credibility": {
+          "earned": 5,
+          "max": 9,
+          "source": null
+        }
+      },
+      "field_sources": {
+        "title": "title",
+        "company": "none",
+        "location": "body",
+        "salary": "body",
+        "work_mode": "body",
+        "employment_type": "body",
+        "responsibilities": "body",
+        "requirements": "body",
+        "contact_channels": "body"
+      },
+      "comment_supplemented_fields": [],
+      "decision_value_score": 77,
+      "credibility_score": 5,
+      "state": "closed",
+      "labels": [],
+      "created_at": "2026-12-02T02:33:36Z",
+      "updated_at": "2026-12-04T03:41:08Z",
+      "closed_at": "2026-12-04T03:41:08Z",
+      "rss_updated_at": "2026-12-04T03:41:08.000Z",
+      "summary": "岗位职责：\n1. 负责前端团队技术管理与技术攻关\n2. 负责前端架构升级、重构方案设计与落地，编写核心代码\n3. 评审各项目前端方案（移动站、PC站、PWA等）\n4. 提升团队技术能力：code review、design review、技术分享、共享库建设\n5. 探索前端新技术，评估并管理项目前端开发工作",
       "author": "fous6699"
     },
     {

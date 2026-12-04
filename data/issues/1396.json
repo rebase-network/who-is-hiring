@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T03:05:47.865Z",
+  "generated_at": "2026-12-04T03:41:28.700Z",
   "repo": "rebase-network/who-is-hiring",
   "issue_number": 1396,
   "raw_source": {
@@ -121,6 +121,7 @@
     "created_at": "2026-12-04T03:03:59Z",
     "updated_at": "2026-12-04T03:05:29Z",
     "closed_at": null,
+    "rss_updated_at": "2026-12-04T03:03:59.000Z",
     "summary": "关于 FinTax\nFinTax 专注于加密资产财务、税务及合规解决方案，为企业客户提供软件与咨询服务。\n官网：https://www.fintax.tech/",
     "author": "tanlanhui002-del"
   },
@@ -276,22 +277,5 @@
     "decision_value_score": 43,
     "credibility_score": 9
   },
-  "extraction_trace": {
-    "number": 1396,
-    "confidence_score": 70,
-    "low_confidence": false,
-    "confidence_reasons": [
-      "missing-salary",
-      "missing-responsibilities",
-      "missing-requirements"
-    ],
-    "deterministic_conflicts": [],
-    "route": "llm-fallback",
-    "llm_result": "fallback",
-    "llm_attempted": true,
-    "llm_applied": false,
-    "llm_error": "llm-request-failed:fetch failed-batch-1/1",
-    "fallback_reason": "llm-request-failed:fetch failed-batch-1/1",
-    "merged_fields": []
-  }
+  "extraction_trace": null
 }
