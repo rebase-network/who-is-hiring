@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T01:11:04.236Z",
+  "generated_at": "2026-12-04T03:00:42.593Z",
   "totals": {
-    "all_jobs": 1261,
-    "open_jobs": 949,
+    "all_jobs": 1262,
+    "open_jobs": 950,
     "average_score_open": 85.47,
     "average_decision_value_open": 65.11,
     "average_credibility_open": 8.26,
@@ -11,14 +11,14 @@
   },
   "grade_distribution_open": {
     "A": 441,
-    "B": 287,
+    "B": 288,
     "C": 123,
     "D": 56,
     "F": 42
   },
   "missing_field_counts_open": {
     "employment_type": 211,
-    "salary": 176,
+    "salary": 177,
     "company": 127,
     "responsibilities": 102,
     "work_mode": 79,
@@ -448,21 +448,19 @@
   "extraction_observability": {
     "low_confidence_threshold": 70,
     "total_issues": 1,
-    "low_confidence_issues": 1,
+    "low_confidence_issues": 0,
     "llm_enriched_issues": 0,
     "llm_fallback_issues": 1,
     "per_issue": [
       {
-        "number": 1392,
-        "confidence_score": 64,
-        "low_confidence": true,
+        "number": 1395,
+        "confidence_score": 80,
+        "low_confidence": false,
         "confidence_reasons": [
-          "missing-company",
-          "conflicting-salary-signals"
+          "missing-salary",
+          "weak-summary-signal"
         ],
-        "deterministic_conflicts": [
-          "salary-multi-currency:USD,CNY"
-        ],
+        "deterministic_conflicts": [],
         "route": "llm-fallback",
         "llm_result": "fallback",
         "llm_attempted": true,
@@ -475,7 +473,7 @@
   },
   "low_score_label_loop": {
     "mode": "label-and-comment",
-    "issue_number": 1392,
+    "issue_number": 1395,
     "decision_reason": "score-above-threshold",
     "reminder_band": null,
     "should_ensure_label": false,

@@ -1,8 +1,112 @@
 {
-  "generated_at": "47240852877",
+  "generated_at": "47255876755",
   "repo": "rebase-network/who-is-hiring",
-  "count": 1261,
+  "count": 1262,
   "jobs": [
+    {
+      "id": 6783526772,
+      "number": 1395,
+      "url": "https://github.com/rebase-network/who-is-hiring/issues/1395",
+      "title": "[深圳·全职·线下] FinTax 招聘实施经理 / 项目经理（财税系统）",
+      "company": "FinTax",
+      "location": "深圳，线下办公",
+      "salary": null,
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": null,
+      "salary_period": null,
+      "remote": false,
+      "work_mode": "线下",
+      "timezone": null,
+      "employment_type": "全职",
+      "responsibilities": "同时负责多个客户项目，主导项目启动、规划和推进，协调客户与公司内部的产品、研发、咨询团队，确保项目按计划上线；\n制定并维护项目计划，定期向客户和公司同步进展，及时识别并处理风险；\n深入理解客户业务和财务流程，管理项目范围与需求优先级，确保交付内容与双方约定一致；\n对交付质量负责，组织测试和验收，确保客户顺利上线并完成正式确认；\n合理安排资源，推动方案标准化和复用，持续提升交付效率；\n与客户财务、税务、合规负责人建立长期信任，跟进客户业务变化，协同商务团队提供后续方案；\n亲自产出项目方案、项目计划、会议纪要、状态报告和验收文件，保证内容清晰准确、按时交付；\n指导项目成员，将项目经验沉淀为可复用的方法、模板和清单；\n参与项目前期的范围界定和工期评估。",
+      "requirements": "本科及以上学历，本科为会计、财务、税务、信息管理或相关专业；\n5 年以上相关经验，具备四大、头部 IT 咨询机构或头部 ToB 软件公司的项目经理 / 实施经理经历，独立负责过完整项目交付；\n优先考虑埃森哲、IBM、四大、凯捷、SAP、Oracle、Salesforce、ServiceNow、用友、金蝶、汉得、赛意等背景；\n能主导项目计划、资源协调、进度管理、风险识别与处理，有跨团队协调和推动项目上线的实际成果；\n财务会计基础扎实，能与客户财务负责人、审计师讨论核算口径和流程；有财税、ERP、审计、对账、合规类系统实施经验者优先；\n英文流利，能独立主持英文会议、撰写英文项目文件，直接与海外客户管理层沟通；\n具备良好的商业意识和原则性，在维护客户关系的同时守住项目边界；\n做事主动，愿意亲自动手，能适应快节奏的创业环境；\n能按项目需要出差到客户现场。\n投递方式\nlucy.tan@fintax.tech\n请将简历发送至上述邮箱，邮件主题：\n实施经理－姓名－当前城市\n欢迎附上一个由你独立负责的完整交付案例，简要说明项目范围、本人职责、上线成果及英文工作场景。",
+      "contact_channels": [
+        "email:lucy.tan@fintax.tech",
+        "https://www.fintax.tech/"
+      ],
+      "completeness_score": 86,
+      "completeness_grade": "B",
+      "missing_fields": [
+        "salary"
+      ],
+      "weak_fields": [],
+      "risk_flags": [],
+      "score_breakdown": {
+        "title": {
+          "earned": 10,
+          "max": 10,
+          "source": "title"
+        },
+        "company": {
+          "earned": 14,
+          "max": 14,
+          "source": "derived"
+        },
+        "location": {
+          "earned": 9,
+          "max": 9,
+          "source": "body"
+        },
+        "salary": {
+          "earned": 0,
+          "max": 14,
+          "source": "none"
+        },
+        "responsibilities": {
+          "earned": 11,
+          "max": 11,
+          "source": "body"
+        },
+        "requirements": {
+          "earned": 9,
+          "max": 9,
+          "source": "body"
+        },
+        "work_mode": {
+          "earned": 5,
+          "max": 5,
+          "source": "derived"
+        },
+        "employment_type": {
+          "earned": 4,
+          "max": 4,
+          "source": "body"
+        },
+        "contact_channels": {
+          "earned": 15,
+          "max": 15,
+          "source": "body"
+        },
+        "credibility": {
+          "earned": 9,
+          "max": 9,
+          "source": null
+        }
+      },
+      "field_sources": {
+        "title": "title",
+        "company": "derived",
+        "location": "body",
+        "salary": "none",
+        "work_mode": "derived",
+        "employment_type": "body",
+        "responsibilities": "body",
+        "requirements": "body",
+        "contact_channels": "body"
+      },
+      "comment_supplemented_fields": [],
+      "decision_value_score": 63,
+      "credibility_score": 9,
+      "state": "open",
+      "labels": [],
+      "created_at": "2026-12-04T03:00:18Z",
+      "updated_at": "2026-12-04T03:00:18Z",
+      "closed_at": null,
+      "rss_updated_at": "2026-12-04T03:00:18.000Z",
+      "summary": "公司介绍",
+      "author": "tanlanhui002-del"
+    },
     {
       "id": 6766297960,
       "number": 1394,
