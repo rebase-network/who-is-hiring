@@ -1,7 +1,7 @@
 {
-  "generated_at": "47086298637",
+  "generated_at": "47240490486",
   "repo": "rebase-network/who-is-hiring",
-  "count": 1260,
+  "count": 1261,
   "jobs": [
     {
       "id": 6766297960,
@@ -218,6 +218,112 @@
       "rss_updated_at": "2026-12-03T08:28:03.000Z",
       "summary": "注：最近发现有很多骗子来发布职位，给申请人造成了严重损失。为了保证申请人的安全，我们希望招聘方发布职位的时候提供必要的证明自己真实项目和身份的信息，比如公司网址，带有公司域名作为后缀的邮箱等。如果公司和职位描述比较模糊，只留了 telegram 和其它邮箱，**或者我们怀疑有诈骗倾向的**，我们会直接关闭职位，不做过多的解释。",
       "author": "Taylor97111"
+    },
+    {
+      "id": 6761825951,
+      "number": 1392,
+      "url": "https://github.com/rebase-network/who-is-hiring/issues/1392",
+      "title": "[Remote] Web3/Quant 公司诚聘 资深安全工程师（Senior Security Engineer） ；做市系统后端开发工程师 – Go 阿里/字节/腾讯等大厂转方向也可（交易 / 对冲 / 撮合引擎）薪水 base$6-10K/m+ RMB/USD",
+      "company": null,
+      "location": "Remote",
+      "salary": "base$6-10K/m+ RMB/USD",
+      "salary_min": 6,
+      "salary_max": 10000,
+      "salary_currency": "USD",
+      "salary_period": "month",
+      "remote": true,
+      "work_mode": "是&否",
+      "timezone": "流动性供给与 Delta 中性对冲。",
+      "employment_type": "全职 Full-Time, Remote Full-Time，Onsite – HK（提供科才签证）",
+      "responsibilities": "负责做市交易系统的研发与优化，涵盖做市摆盘算法、敞口管理、自动对冲及多源行情接入。\n负责合约核心定价链路的开发与维护，包括指数价、标记价、资金费率，以及系统配置、监控告警和线上问题排查。\n负责交易系统稳定性及风险控制，保障核心交易模块在高并发场景下的可靠运行。",
+      "requirements": "熟练掌握 Go 语言，具备高并发、低延迟后端系统开发经验。\n具备交易所、量化交易或做市系统研发经验，理解订单簿、盘口深度、合约定价及对冲机制。\n熟悉 Redis、Kafka、MongoDB / MySQL、gRPC 等技术，有生产环境问题排查及交易系统维护经验者优先。\n工作环境\n弹性工作，非常扁平，典型工程师文化氛围，稳定性高。\n熟悉 AWS/GCP、Linux、Kubernetes 等云基础设施及相关安全技术。\n熟悉 CI/CD、代码托管、云身份管理、密钥管理及软件发布链路安全。\n熟悉 LLM、Agent Tool Calling、MCP 等技术，了解提示词注入、工具权限控制及代码执行沙箱机制。\n熟悉 EVM 或 Solana 等主流区块链，具备私钥管理、交易签名、资金授权或链上执行安全相关经验。\n具备 Go、Java、Python、TypeScript 或 Rust 至少一门语言的开发能力。\n具备 Web3、Crypto、交易所或钱包安全相关经验，能够独立开展安全排查、代码修复、自动化检测及应急响应。",
+      "contact_channels": [
+        "justinxu268@gmail.com",
+        "email:justinxu268@gmail.com"
+      ],
+      "completeness_score": 82,
+      "completeness_grade": "B",
+      "missing_fields": [
+        "company"
+      ],
+      "weak_fields": [],
+      "risk_flags": [
+        "company-missing"
+      ],
+      "score_breakdown": {
+        "title": {
+          "earned": 10,
+          "max": 10,
+          "source": "title"
+        },
+        "company": {
+          "earned": 0,
+          "max": 14,
+          "source": "none"
+        },
+        "location": {
+          "earned": 9,
+          "max": 9,
+          "source": "body"
+        },
+        "salary": {
+          "earned": 14,
+          "max": 14,
+          "source": "derived"
+        },
+        "responsibilities": {
+          "earned": 11,
+          "max": 11,
+          "source": "body"
+        },
+        "requirements": {
+          "earned": 9,
+          "max": 9,
+          "source": "body"
+        },
+        "work_mode": {
+          "earned": 5,
+          "max": 5,
+          "source": "body"
+        },
+        "employment_type": {
+          "earned": 4,
+          "max": 4,
+          "source": "body"
+        },
+        "contact_channels": {
+          "earned": 15,
+          "max": 15,
+          "source": "body"
+        },
+        "credibility": {
+          "earned": 5,
+          "max": 9,
+          "source": null
+        }
+      },
+      "field_sources": {
+        "title": "title",
+        "company": "none",
+        "location": "body",
+        "salary": "derived",
+        "work_mode": "body",
+        "employment_type": "body",
+        "responsibilities": "body",
+        "requirements": "body",
+        "contact_channels": "body"
+      },
+      "comment_supplemented_fields": [],
+      "decision_value_score": 77,
+      "credibility_score": 5,
+      "state": "open",
+      "labels": [],
+      "created_at": "2026-12-03T05:51:51Z",
+      "updated_at": "2026-12-04T00:53:25Z",
+      "closed_at": null,
+      "rss_updated_at": "2026-12-04T00:53:25.000Z",
+      "summary": "公司/团队介绍\n将人工智能深度融入去中心化交易协议，为机构与零售用户提供现货、高杠杆永续/交割合约及美式/欧式期权等结构化产品。团队远程优先，办公室覆盖香港、新加坡、加拿大、欧盟及北美，成员兼具投行、高频做市、量化对冲、FAANG 及区块链底层研发背景，依托全球低延迟交易设施与 AI 风控引擎，实现 7×24 小时跨时区流动性供给与 Delta 中性对冲。",
+      "author": "JTX-8"
     },
     {
       "id": 6761738206,
