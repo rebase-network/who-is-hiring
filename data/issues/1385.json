@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T01:20:43.021Z",
+  "generated_at": "2026-12-05T15:38:01.968Z",
   "repo": "rebase-network/who-is-hiring",
   "issue_number": 1385,
   "raw_source": {
@@ -118,6 +118,7 @@
     "created_at": "2026-12-02T02:33:01Z",
     "updated_at": "2026-12-05T01:18:39Z",
     "closed_at": "2026-12-05T01:18:39Z",
+    "rss_updated_at": "2026-12-05T01:18:39.000Z",
     "summary": "岗位职责：\n1. 负责前端团队技术管理与技术攻关\n2. 负责前端架构升级、重构方案设计与落地，编写核心代码\n3. 评审各项目前端方案（移动站、PC站、PWA等）\n4. 提升团队技术能力：code review、design review、技术分享、共享库建设\n5. 探索前端新技术，评估并管理所有项目前端开发工作",
     "author": "fous6699"
   },
@@ -334,20 +335,5 @@
     "decision_value_score": 77,
     "credibility_score": 5
   },
-  "extraction_trace": {
-    "number": 1385,
-    "confidence_score": 82,
-    "low_confidence": false,
-    "confidence_reasons": [
-      "missing-company"
-    ],
-    "deterministic_conflicts": [],
-    "route": "llm-fallback",
-    "llm_result": "fallback",
-    "llm_attempted": true,
-    "llm_applied": false,
-    "llm_error": "llm-request-failed:fetch failed-batch-1/1",
-    "fallback_reason": "llm-request-failed:fetch failed-batch-1/1",
-    "merged_fields": []
-  }
+  "extraction_trace": null
 }
