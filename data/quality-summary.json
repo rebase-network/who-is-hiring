@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T03:41:30.104Z",
+  "generated_at": "2026-12-05T01:20:44.301Z",
   "totals": {
-    "all_jobs": 1264,
+    "all_jobs": 1265,
     "open_jobs": 951,
     "average_score_open": 85.45,
     "average_decision_value_open": 65.08,
@@ -453,7 +453,7 @@
     "llm_fallback_issues": 1,
     "per_issue": [
       {
-        "number": 1387,
+        "number": 1385,
         "confidence_score": 82,
         "low_confidence": false,
         "confidence_reasons": [
@@ -472,7 +472,7 @@
   },
   "low_score_label_loop": {
     "mode": "label-and-comment",
-    "issue_number": 1387,
+    "issue_number": 1385,
     "decision_reason": "issue-closed",
     "reminder_band": null,
     "should_ensure_label": false,
