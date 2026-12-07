@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-05T15:38:02.669Z",
+  "generated_at": "2026-12-07T02:48:36.962Z",
   "totals": {
-    "all_jobs": 1265,
-    "open_jobs": 951,
-    "average_score_open": 85.45,
-    "average_decision_value_open": 65.08,
+    "all_jobs": 1266,
+    "open_jobs": 952,
+    "average_score_open": 85.44,
+    "average_decision_value_open": 65.09,
     "average_credibility_open": 8.26,
     "low_score_open": 42,
     "comment_supplemented_open": 20
@@ -12,14 +12,14 @@
   "grade_distribution_open": {
     "A": 441,
     "B": 288,
-    "C": 123,
+    "C": 124,
     "D": 57,
     "F": 42
   },
   "missing_field_counts_open": {
     "employment_type": 211,
     "salary": 178,
-    "company": 127,
+    "company": 128,
     "responsibilities": 103,
     "work_mode": 79,
     "location": 65,
@@ -29,15 +29,15 @@
   },
   "weak_field_counts_open": {
     "salary": 661,
-    "contact": 297,
-    "responsibilities": 82,
+    "contact": 298,
+    "responsibilities": 83,
     "requirements": 40,
     "location": 1,
     "work_mode": 1
   },
   "risk_flag_counts_open": {
-    "company-missing": 127,
-    "offplatform-contact-only-no-company": 38,
+    "company-missing": 128,
+    "offplatform-contact-only-no-company": 39,
     "high-salary-low-detail": 18,
     "contact-missing": 11
   },
@@ -447,16 +447,37 @@
   ],
   "extraction_observability": {
     "low_confidence_threshold": 70,
-    "total_issues": 0,
-    "low_confidence_issues": 0,
+    "total_issues": 1,
+    "low_confidence_issues": 1,
     "llm_enriched_issues": 0,
-    "llm_fallback_issues": 0,
-    "per_issue": []
+    "llm_fallback_issues": 1,
+    "per_issue": [
+      {
+        "number": 1398,
+        "confidence_score": 60,
+        "low_confidence": true,
+        "confidence_reasons": [
+          "missing-company",
+          "conflicting-location-signals",
+          "weak-summary-signal"
+        ],
+        "deterministic_conflicts": [
+          "location-multiple-labeled-values"
+        ],
+        "route": "llm-fallback",
+        "llm_result": "fallback",
+        "llm_attempted": true,
+        "llm_applied": false,
+        "llm_error": "llm-request-failed:fetch failed-batch-1/1",
+        "fallback_reason": "llm-request-failed:fetch failed-batch-1/1",
+        "merged_fields": []
+      }
+    ]
   },
   "low_score_label_loop": {
     "mode": "label-and-comment",
-    "issue_number": 1397,
-    "decision_reason": "issue-not-found-in-cleaned",
+    "issue_number": 1398,
+    "decision_reason": "observe-band",
     "reminder_band": null,
     "should_ensure_label": false,
     "should_add_label": false,

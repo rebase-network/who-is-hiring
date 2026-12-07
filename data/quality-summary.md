@@ -1,9 +1,9 @@
 # Quality Summary
 
-Generated: 2026-12-05T15:38:02.669Z
-Open jobs: 951
-Average completeness score: 85.45
-Average decision value score: 65.08
+Generated: 2026-12-07T02:48:36.962Z
+Open jobs: 952
+Average completeness score: 85.44
+Average decision value score: 65.09
 Average credibility score: 8.26
 Low-score open jobs (< threshold): 42
 Comment-supplemented open jobs: 20
@@ -11,14 +11,14 @@ Comment-supplemented open jobs: 20
 ## Grade Distribution (open jobs)
 - A: 441
 - B: 288
-- C: 123
+- C: 124
 - D: 57
 - F: 42
 
 ## Missing Field Counts (open jobs)
 - employment_type: 211
 - salary: 178
-- company: 127
+- company: 128
 - responsibilities: 103
 - work_mode: 79
 - location: 65
@@ -28,29 +28,29 @@ Comment-supplemented open jobs: 20
 
 ## Weak Field Counts (open jobs)
 - salary: 661
-- contact: 297
-- responsibilities: 82
+- contact: 298
+- responsibilities: 83
 - requirements: 40
 - location: 1
 - work_mode: 1
 
 ## Risk Flag Counts (open jobs)
-- company-missing: 127
-- offplatform-contact-only-no-company: 38
+- company-missing: 128
+- offplatform-contact-only-no-company: 39
 - high-salary-low-detail: 18
 - contact-missing: 11
 
 ## Extraction Observability
 - Low-confidence threshold: 70
-- Total issues: 0
-- Low-confidence issues: 0
+- Total issues: 1
+- Low-confidence issues: 1
 - LLM-enriched issues: 0
-- LLM-fallback issues: 0
+- LLM-fallback issues: 1
 
 ## Low-score Label Loop
 - Mode: label-and-comment
-- Event issue: 1397
-- Decision: issue-not-found-in-cleaned
+- Event issue: 1398
+- Decision: observe-band
 - Reminder band: n/a
 - Ensure label: false
 - Add label: false
