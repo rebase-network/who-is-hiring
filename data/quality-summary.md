@@ -1,6 +1,6 @@
 # Quality Summary
 
-Generated: 2026-12-07T05:39:39.793Z
+Generated: 2026-12-07T06:56:13.088Z
 Open jobs: 952
 Average completeness score: 85.44
 Average decision value score: 65.09
