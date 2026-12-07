@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T03:25:29.857Z",
+  "generated_at": "2026-12-07T05:39:38.693Z",
   "repo": "rebase-network/who-is-hiring",
   "issue_number": 1398,
   "raw_source": {
@@ -121,6 +121,7 @@
     "created_at": "2026-12-07T02:48:13Z",
     "updated_at": "2026-12-07T03:25:00Z",
     "closed_at": "2026-12-07T03:25:00Z",
+    "rss_updated_at": "2026-12-07T03:25:00.000Z",
     "summary": "---",
     "author": "digital123s"
   },
@@ -328,24 +329,5 @@
     "decision_value_score": 72,
     "credibility_score": 2
   },
-  "extraction_trace": {
-    "number": 1398,
-    "confidence_score": 60,
-    "low_confidence": true,
-    "confidence_reasons": [
-      "missing-company",
-      "conflicting-location-signals",
-      "weak-summary-signal"
-    ],
-    "deterministic_conflicts": [
-      "location-multiple-labeled-values"
-    ],
-    "route": "llm-fallback",
-    "llm_result": "fallback",
-    "llm_attempted": true,
-    "llm_applied": false,
-    "llm_error": "llm-request-failed:fetch failed-batch-1/1",
-    "fallback_reason": "llm-request-failed:fetch failed-batch-1/1",
-    "merged_fields": []
-  }
+  "extraction_trace": null
 }
