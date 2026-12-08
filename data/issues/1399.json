@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T06:56:11.718Z",
+  "generated_at": "2026-12-08T07:50:36.447Z",
   "repo": "rebase-network/who-is-hiring",
   "issue_number": 1399,
   "raw_source": {
@@ -120,6 +120,7 @@
     "created_at": "2026-12-07T05:39:13Z",
     "updated_at": "2026-12-07T06:55:52Z",
     "closed_at": null,
+    "rss_updated_at": "2026-12-07T06:55:52.000Z",
     "summary": "公司/团队介绍\n面向全球市场的中心化数字资产交易平台，提供现货、衍生品、财富管理及 DeFi 投资等金融服务，重点覆盖亚洲市场。",
     "author": "digital123s"
   },
@@ -297,23 +298,5 @@
     "decision_value_score": 74,
     "credibility_score": 5
   },
-  "extraction_trace": {
-    "number": 1399,
-    "confidence_score": 68,
-    "low_confidence": true,
-    "confidence_reasons": [
-      "missing-company",
-      "conflicting-location-signals"
-    ],
-    "deterministic_conflicts": [
-      "location-multiple-labeled-values"
-    ],
-    "route": "llm-fallback",
-    "llm_result": "fallback",
-    "llm_attempted": true,
-    "llm_applied": false,
-    "llm_error": "llm-request-failed:fetch failed-batch-1/1",
-    "fallback_reason": "llm-request-failed:fetch failed-batch-1/1",
-    "merged_fields": []
-  }
+  "extraction_trace": null
 }
