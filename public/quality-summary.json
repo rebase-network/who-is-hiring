@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-09T11:08:05.255Z",
+  "generated_at": "2026-12-09T16:51:33.507Z",
   "totals": {
-    "all_jobs": 1271,
-    "open_jobs": 955,
-    "average_score_open": 85.43,
-    "average_decision_value_open": 65.09,
-    "average_credibility_open": 8.26,
-    "low_score_open": 43,
+    "all_jobs": 1272,
+    "open_jobs": 956,
+    "average_score_open": 85.37,
+    "average_decision_value_open": 65.06,
+    "average_credibility_open": 8.25,
+    "low_score_open": 44,
     "comment_supplemented_open": 20
   },
   "grade_distribution_open": {
@@ -14,21 +14,21 @@
     "B": 289,
     "C": 124,
     "D": 57,
-    "F": 43
+    "F": 44
   },
   "missing_field_counts_open": {
-    "employment_type": 212,
+    "employment_type": 213,
     "salary": 179,
-    "company": 129,
-    "responsibilities": 103,
+    "company": 130,
+    "responsibilities": 104,
     "work_mode": 79,
-    "location": 66,
+    "location": 67,
     "requirements": 50,
-    "contact": 11,
+    "contact": 12,
     "title": 1
   },
   "weak_field_counts_open": {
-    "salary": 663,
+    "salary": 664,
     "contact": 297,
     "responsibilities": 83,
     "requirements": 40,
@@ -36,12 +36,33 @@
     "work_mode": 1
   },
   "risk_flag_counts_open": {
-    "company-missing": 129,
+    "company-missing": 130,
     "offplatform-contact-only-no-company": 38,
     "high-salary-low-detail": 18,
-    "contact-missing": 11
+    "contact-missing": 12
   },
   "low_score_examples": [
+    {
+      "number": 1404,
+      "title": "AI 视频创作与剪辑师（远程）",
+      "score": 37,
+      "grade": "F",
+      "missing_fields": [
+        "company",
+        "location",
+        "responsibilities",
+        "employment_type",
+        "contact"
+      ],
+      "weak_fields": [
+        "salary"
+      ],
+      "risk_flags": [
+        "company-missing",
+        "contact-missing"
+      ],
+      "labels": []
+    },
     {
       "number": 1402,
       "title": "【全球远程远程办公居家办公 区块链交易所】产品经理 交易/衍生品/合约 薪资不封顶  -大所大厂-  薪资不封顶",
@@ -420,48 +441,26 @@
       "labels": [
         "needs-info"
       ]
-    },
-    {
-      "number": 1050,
-      "title": "Looking For React.js + Blockchain Developers To Build Web3 Gaming Site",
-      "score": 39,
-      "grade": "F",
-      "missing_fields": [
-        "company",
-        "location",
-        "salary",
-        "work_mode",
-        "employment_type"
-      ],
-      "weak_fields": [
-        "responsibilities",
-        "requirements",
-        "contact"
-      ],
-      "risk_flags": [
-        "company-missing",
-        "offplatform-contact-only-no-company"
-      ],
-      "labels": []
     }
   ],
   "extraction_observability": {
     "low_confidence_threshold": 70,
     "total_issues": 1,
-    "low_confidence_issues": 0,
+    "low_confidence_issues": 1,
     "llm_enriched_issues": 0,
     "llm_fallback_issues": 1,
     "per_issue": [
       {
-        "number": 1403,
-        "confidence_score": 86,
-        "low_confidence": false,
+        "number": 1404,
+        "confidence_score": 46,
+        "low_confidence": true,
         "confidence_reasons": [
-          "conflicting-location-signals"
+          "missing-company",
+          "missing-location",
+          "missing-responsibilities",
+          "missing-contact"
         ],
-        "deterministic_conflicts": [
-          "location-multiple-labeled-values"
-        ],
+        "deterministic_conflicts": [],
         "route": "llm-fallback",
         "llm_result": "fallback",
         "llm_attempted": true,
@@ -474,11 +473,11 @@
   },
   "low_score_label_loop": {
     "mode": "label-and-comment",
-    "issue_number": 1403,
-    "decision_reason": "issue-closed",
-    "reminder_band": null,
-    "should_ensure_label": false,
-    "should_add_label": false,
+    "issue_number": 1404,
+    "decision_reason": "contact-missing-hard-rule",
+    "reminder_band": "strong",
+    "should_ensure_label": true,
+    "should_add_label": true,
     "should_remove_label": false,
     "should_schedule_reminder": false,
     "posted_reminder": false,
