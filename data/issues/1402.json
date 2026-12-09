@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T05:59:48.992Z",
+  "generated_at": "2026-12-09T11:06:45.634Z",
   "repo": "rebase-network/who-is-hiring",
   "issue_number": 1402,
   "raw_source": {
@@ -121,6 +121,7 @@
     "created_at": "2026-12-09T05:59:30Z",
     "updated_at": "2026-12-09T05:59:30Z",
     "closed_at": null,
+    "rss_updated_at": "2026-12-09T05:59:30.000Z",
     "summary": "【交易产品经理】\n岗位职责：\n1、负责核心交易产品的规划设计和迭代，覆盖衍生品/保证金交易/合约类产品/CFD/事件合约等方向\n2、负责交易底层链路设计，包括账户/资产/订单/成交/持仓/资金费用/清结算对账/异常处理等模块\n3、参与创新型交易产品从 0 到 1 的研究与落地，负责产品规则/交易流程/报价机制/结算规则及后台能力设计 \n4、协同上下游团队推动复杂交易产品需求完整闭环，在重点项目中承担产品牵头角色，负责目标拆解、优先级管理、跨团队协同和交付推进",
     "author": "machengzhao"
   },
@@ -299,21 +300,5 @@
     "decision_value_score": 54,
     "credibility_score": 5
   },
-  "extraction_trace": {
-    "number": 1402,
-    "confidence_score": 68,
-    "low_confidence": true,
-    "confidence_reasons": [
-      "missing-company",
-      "missing-location"
-    ],
-    "deterministic_conflicts": [],
-    "route": "llm-fallback",
-    "llm_result": "fallback",
-    "llm_attempted": true,
-    "llm_applied": false,
-    "llm_error": "llm-request-failed:fetch failed-batch-1/1",
-    "fallback_reason": "llm-request-failed:fetch failed-batch-1/1",
-    "merged_fields": []
-  }
+  "extraction_trace": null
 }

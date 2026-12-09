@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-09T05:59:51.586Z",
+  "generated_at": "2026-12-09T11:06:46.861Z",
   "totals": {
-    "all_jobs": 1270,
-    "open_jobs": 955,
+    "all_jobs": 1271,
+    "open_jobs": 956,
     "average_score_open": 85.43,
     "average_decision_value_open": 65.09,
     "average_credibility_open": 8.26,
@@ -10,7 +10,7 @@
     "comment_supplemented_open": 20
   },
   "grade_distribution_open": {
-    "A": 442,
+    "A": 443,
     "B": 289,
     "C": 124,
     "D": 57,
@@ -28,9 +28,9 @@
     "title": 1
   },
   "weak_field_counts_open": {
-    "salary": 663,
+    "salary": 664,
     "contact": 297,
-    "responsibilities": 83,
+    "responsibilities": 84,
     "requirements": 40,
     "location": 1,
     "work_mode": 1
@@ -448,19 +448,20 @@
   "extraction_observability": {
     "low_confidence_threshold": 70,
     "total_issues": 1,
-    "low_confidence_issues": 1,
+    "low_confidence_issues": 0,
     "llm_enriched_issues": 0,
     "llm_fallback_issues": 1,
     "per_issue": [
       {
-        "number": 1402,
-        "confidence_score": 68,
-        "low_confidence": true,
+        "number": 1403,
+        "confidence_score": 86,
+        "low_confidence": false,
         "confidence_reasons": [
-          "missing-company",
-          "missing-location"
+          "conflicting-location-signals"
         ],
-        "deterministic_conflicts": [],
+        "deterministic_conflicts": [
+          "location-multiple-labeled-values"
+        ],
         "route": "llm-fallback",
         "llm_result": "fallback",
         "llm_attempted": true,
@@ -473,11 +474,11 @@
   },
   "low_score_label_loop": {
     "mode": "label-and-comment",
-    "issue_number": 1402,
-    "decision_reason": "moderate-band-label-missing",
-    "reminder_band": "moderate",
-    "should_ensure_label": true,
-    "should_add_label": true,
+    "issue_number": 1403,
+    "decision_reason": "score-above-threshold",
+    "reminder_band": null,
+    "should_ensure_label": false,
+    "should_add_label": false,
     "should_remove_label": false,
     "should_schedule_reminder": false,
     "posted_reminder": false,
