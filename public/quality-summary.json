@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-09T16:51:33.507Z",
+  "generated_at": "2026-12-10T10:07:31.230Z",
   "totals": {
-    "all_jobs": 1272,
-    "open_jobs": 956,
-    "average_score_open": 85.37,
+    "all_jobs": 1273,
+    "open_jobs": 957,
+    "average_score_open": 85.38,
     "average_decision_value_open": 65.06,
     "average_credibility_open": 8.25,
     "low_score_open": 44,
     "comment_supplemented_open": 20
   },
   "grade_distribution_open": {
-    "A": 442,
+    "A": 443,
     "B": 289,
     "C": 124,
     "D": 57,
@@ -28,8 +28,8 @@
     "title": 1
   },
   "weak_field_counts_open": {
-    "salary": 664,
-    "contact": 297,
+    "salary": 665,
+    "contact": 298,
     "responsibilities": 83,
     "requirements": 40,
     "location": 1,
@@ -446,20 +446,15 @@
   "extraction_observability": {
     "low_confidence_threshold": 70,
     "total_issues": 1,
-    "low_confidence_issues": 1,
+    "low_confidence_issues": 0,
     "llm_enriched_issues": 0,
     "llm_fallback_issues": 1,
     "per_issue": [
       {
-        "number": 1404,
-        "confidence_score": 46,
-        "low_confidence": true,
-        "confidence_reasons": [
-          "missing-company",
-          "missing-location",
-          "missing-responsibilities",
-          "missing-contact"
-        ],
+        "number": 1405,
+        "confidence_score": 100,
+        "low_confidence": false,
+        "confidence_reasons": [],
         "deterministic_conflicts": [],
         "route": "llm-fallback",
         "llm_result": "fallback",
@@ -473,11 +468,11 @@
   },
   "low_score_label_loop": {
     "mode": "label-and-comment",
-    "issue_number": 1404,
-    "decision_reason": "contact-missing-hard-rule",
-    "reminder_band": "strong",
-    "should_ensure_label": true,
-    "should_add_label": true,
+    "issue_number": 1405,
+    "decision_reason": "score-above-threshold",
+    "reminder_band": null,
+    "should_ensure_label": false,
+    "should_add_label": false,
     "should_remove_label": false,
     "should_schedule_reminder": false,
     "posted_reminder": false,

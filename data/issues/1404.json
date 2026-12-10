@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T16:51:30.747Z",
+  "generated_at": "2026-12-10T10:07:29.897Z",
   "repo": "rebase-network/who-is-hiring",
   "issue_number": 1404,
   "raw_source": {
@@ -121,6 +121,7 @@
     "created_at": "2026-12-09T16:50:29Z",
     "updated_at": "2026-12-09T16:50:29Z",
     "closed_at": null,
+    "rss_updated_at": "2026-12-09T16:50:29.000Z",
     "summary": "我们是一家专注于 AI 视频及 AI 短剧内容创作的公司，致力于通过 AIGC 技术探索视频内容生产的新模式。\n目前，我们正在寻找一位热爱 AI 视频创作、具备视频剪辑能力和创意思维的 AIGC 视频人才。\n随着 AI 视频技术快速发展，我们希望借助最新的 AI 视频生成技术，探索更高效、更具创意的视频内容生产方式，将 AI 技术真正应用于短剧、影视及商业视频内容制作。\n如果你熟悉 AI 视频生成技术，喜欢研究新技术，具备良好的视频审美和剪辑能力，能够将创意转化为高质量的视频作品，欢迎加入我们，一起探索 AI 视频创作的更多可能！",
     "author": "jame202602"
   },
@@ -293,23 +294,5 @@
     "decision_value_score": 36,
     "credibility_score": 1
   },
-  "extraction_trace": {
-    "number": 1404,
-    "confidence_score": 46,
-    "low_confidence": true,
-    "confidence_reasons": [
-      "missing-company",
-      "missing-location",
-      "missing-responsibilities",
-      "missing-contact"
-    ],
-    "deterministic_conflicts": [],
-    "route": "llm-fallback",
-    "llm_result": "fallback",
-    "llm_attempted": true,
-    "llm_applied": false,
-    "llm_error": "llm-request-failed:fetch failed-batch-1/1",
-    "fallback_reason": "llm-request-failed:fetch failed-batch-1/1",
-    "merged_fields": []
-  }
+  "extraction_trace": null
 }
