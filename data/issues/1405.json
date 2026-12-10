@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T10:07:29.897Z",
+  "generated_at": "2026-12-10T10:12:30.919Z",
   "repo": "rebase-network/who-is-hiring",
   "issue_number": 1405,
   "raw_source": {
@@ -116,6 +116,7 @@
     "created_at": "2026-12-10T10:07:08Z",
     "updated_at": "2026-12-10T10:07:08Z",
     "closed_at": null,
+    "rss_updated_at": "2026-12-10T10:07:08.000Z",
     "summary": "公司/团队介绍：\nBITBASE是一家中心化交易所。平台定位全球市场，首阶段将聚焦高净值用户集中、加密渗透率高、监管环境友好的国家和地区，计划在3-5年内发展为全球领先的虚拟资产交易平台。我们坚持以安全与用户体验为核心，并将随业务推进逐步实施全球合规计划，致力于构建值得信赖的数字金融基础设施。",
     "author": "Dam-web16"
   },
@@ -294,18 +295,5 @@
     "decision_value_score": 69,
     "credibility_score": 9
   },
-  "extraction_trace": {
-    "number": 1405,
-    "confidence_score": 100,
-    "low_confidence": false,
-    "confidence_reasons": [],
-    "deterministic_conflicts": [],
-    "route": "llm-fallback",
-    "llm_result": "fallback",
-    "llm_attempted": true,
-    "llm_applied": false,
-    "llm_error": "llm-request-failed:fetch failed-batch-1/1",
-    "fallback_reason": "llm-request-failed:fetch failed-batch-1/1",
-    "merged_fields": []
-  }
+  "extraction_trace": null
 }

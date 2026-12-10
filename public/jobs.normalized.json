@@ -1,8 +1,113 @@
 {
-  "generated_at": "48521645351",
+  "generated_at": "48522511847",
   "repo": "rebase-network/who-is-hiring",
-  "count": 957,
+  "count": 958,
   "jobs": [
+    {
+      "id": 6917594967,
+      "number": 1406,
+      "url": "https://github.com/rebase-network/who-is-hiring/issues/1406",
+      "title": "数仓架构师",
+      "company": "BITBASE",
+      "location": "远程办公/Remote",
+      "salary": "3-5年",
+      "salary_min": 3,
+      "salary_max": 5,
+      "salary_currency": null,
+      "salary_period": null,
+      "remote": true,
+      "work_mode": "远程办公/Remote",
+      "timezone": "要求：（GMT+8优先，可覆盖核心工作时间，可适应国际分布式团队协作）：GMT+8",
+      "employment_type": "全职",
+      "responsibilities": "1️⃣ 负责公司数据仓库整体架构设计与建设，搭建稳定、高效、可扩展的数据体系，支持交易所业务数据分析及决策。\n2️⃣ 负责现货、合约、理财、用户、资金、交易、风控等核心业务数据的采集、清洗、建模及整合。\n3️⃣ 主导数据分层建设（ODS、DWD、DWS、ADS），完善数据模型及数据指标体系，确保数据准确性、一致性和可追溯性。\n4️⃣ 负责 ETL/ELT 数据开发流程及调度任务管理，持续优化数据处理性能、查询效率和资源成本。\n5️⃣ 建立统一的数据指标管理体系，推动业务指标标准化，为运营、财务、风控、市场及管理层提供数据支持。\n6️⃣ 负责数据质量监控、数据安全及权限管理，建立完善的数据治理规范和异常预警机制。\n7️⃣ 带领数据仓库团队，制定技术规划、开发规范及项目交付标准，提升团队整体研发效率。\n8️⃣ 与产品、技术、运营、风控等部门紧密协作，深入理解业务需求，推动数据产品及数据分析能力建设。",
+      "requirements": "1️⃣ 本科及以上学历，计算机、软件工程、数学、统计学等相关专业优先。\n2️⃣ 具备5年以上数据仓库或大数据开发经验，3年以上团队管理或技术负责人经验，有数字资产交易所、金融科技行业经验者优先。\n3️⃣ 熟悉数据仓库体系架构及建模方法，精通 ODS、DWD、DWS、ADS 等分层设计，具备大型数据仓库从0到1建设经验。\n4️⃣ 熟练掌握 SQL，熟悉 Python、Java 或 Scala 等至少一种开发语言，具备较强的数据开发及性能优化能力。\n5️⃣ 熟悉 Hadoop、Spark、Flink、Kafka、ClickHouse、Doris、Hive、Airflow 等大数据及数据处理相关技术。\n6️⃣ 熟悉数据采集、实时计算、离线计算、数据同步及任务调度机制，具备实时数仓建设经验。\n7️⃣ 熟悉交易所核心业务数据，包括现货、合约、订单、成交、手续费、资金流水、用户资产及风险控制等数据场景。\n8️⃣ 具备良好的数据治理、数据质量管理及数据安全意识，能够建立统一的数据标准和指标体系。\n9️⃣ 具备较强的团队管理、跨部门沟通及项目推动能力，能够独立负责数据仓库整体规划与落地。",
+      "contact_channels": [
+        "TG：@Dagtonad",
+        "telegram:@Dagtonad"
+      ],
+      "completeness_score": 92,
+      "completeness_grade": "A",
+      "missing_fields": [],
+      "weak_fields": [
+        "salary",
+        "contact"
+      ],
+      "risk_flags": [],
+      "score_breakdown": {
+        "title": {
+          "earned": 10,
+          "max": 10,
+          "source": "title"
+        },
+        "company": {
+          "earned": 14,
+          "max": 14,
+          "source": "derived"
+        },
+        "location": {
+          "earned": 9,
+          "max": 9,
+          "source": "body"
+        },
+        "salary": {
+          "earned": 8,
+          "max": 14,
+          "source": "derived"
+        },
+        "responsibilities": {
+          "earned": 11,
+          "max": 11,
+          "source": "body"
+        },
+        "requirements": {
+          "earned": 9,
+          "max": 9,
+          "source": "body"
+        },
+        "work_mode": {
+          "earned": 5,
+          "max": 5,
+          "source": "derived"
+        },
+        "employment_type": {
+          "earned": 4,
+          "max": 4,
+          "source": "derived"
+        },
+        "contact_channels": {
+          "earned": 13,
+          "max": 15,
+          "source": "body"
+        },
+        "credibility": {
+          "earned": 9,
+          "max": 9,
+          "source": null
+        }
+      },
+      "field_sources": {
+        "title": "title",
+        "company": "derived",
+        "location": "body",
+        "salary": "derived",
+        "work_mode": "derived",
+        "employment_type": "derived",
+        "responsibilities": "body",
+        "requirements": "body",
+        "contact_channels": "body"
+      },
+      "comment_supplemented_fields": [],
+      "decision_value_score": 69,
+      "credibility_score": 9,
+      "state": "open",
+      "labels": [],
+      "created_at": "2026-12-10T10:12:07Z",
+      "updated_at": "2026-12-10T10:12:07Z",
+      "closed_at": null,
+      "rss_updated_at": "2026-12-10T10:12:07.000Z",
+      "summary": "公司/团队介绍：\nBITBASE是一家中心化交易所。平台定位全球市场，首阶段将聚焦高净值用户集中、加密渗透率高、监管环境友好的国家和地区，计划在3-5年内发展为全球领先的虚拟资产交易平台。我们坚持以安全与用户体验为核心，并将随业务推进逐步实施全球合规计划，致力于构建值得信赖的数字金融基础设施。",
+      "author": "Dam-web16"
+    },
     {
       "id": 6917491274,
       "number": 1405,
