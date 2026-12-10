@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T10:33:00.487Z",
+  "generated_at": "2026-12-10T10:55:11.275Z",
   "repo": "rebase-network/who-is-hiring",
   "issue_number": 1405,
   "raw_source": {
@@ -9,10 +9,10 @@
     "body": "公司/团队介绍：\nBITBASE是一家中心化交易所。平台定位全球市场，首阶段将聚焦高净值用户集中、加密渗透率高、监管环境友好的国家和地区，计划在3-5年内发展为全球领先的虚拟资产交易平台。我们坚持以安全与用户体验为核心，并将随业务推进逐步实施全球合规计划，致力于构建值得信赖的数字金融基础设施。\n\n薪资福利待遇：\nUSDT 5000 - 7000 / 月，+13薪+年终+节假日福利。\n\n办公地点\n- 工作地点：远程办公/Remote\n- 联系方式：TG：@Dagtonad\n\n工作性质\n- 全职\n- 远程\n- 时区要求：（GMT+8优先，可覆盖核心工作时间，可适应国际分布式团队协作）：GMT+8\n  \n岗位要求、职责\n1、负责交易所增长业务相关后端系统的设计、开发与维护，包括用户增长、拉新注册、邀请返佣、活动营销、奖励发放等业务模块。\n\n2、参与增长平台及营销活动系统建设，支持多类型运营活动的配置、执行、数据统计及效果追踪。\n\n3、负责用户生命周期相关业务系统开发，围绕用户注册、认证、入金、交易及留存等关键环节，优化业务流程与转化效率。\n\n4、负责邀请返佣、渠道推广、任务奖励、积分体系等增长激励机制的后端设计与实现。\n\n5、与产品、运营及数据团队紧密协作，根据业务需求快速迭代增长功能，支持业务规模化发展。\n\n6、持续优化系统性能、稳定性及高并发处理能力，保障营销活动期间系统稳定运行。\n\n任职要求\n\n1、本科及以上学历，计算机相关专业优先，具备3年以上 Java 后端开发经验。\n\n2、熟练掌握 Java 基础及多线程、并发编程，熟悉 Spring Boot、Spring Cloud 等主流开发框架。\n\n3、熟悉 MySQL、Redis、Kafka 等常用技术组件，具备良好的数据库设计及系统架构能力。\n\n4、有用户增长、营销活动、邀请返佣、会员体系、积分奖励、渠道推广等相关业务系统开发经验。\n\n5、熟悉高并发、高可用系统设计，具备分布式系统开发及性能优化经验。\n\n6、具备较强的业务理解能力和问题解决能力，能够独立完成复杂业务模块的设计与开发。",
     "comments": [],
     "labels": [],
-    "state": "open",
+    "state": "closed",
     "created_at": "2026-12-10T10:07:08Z",
-    "updated_at": "2026-12-10T10:07:08Z",
-    "closed_at": null,
+    "updated_at": "2026-12-10T10:49:59Z",
+    "closed_at": "2026-12-10T10:49:59Z",
     "author": "Dam-web16"
   },
   "normalized": {
@@ -111,12 +111,11 @@
     "comment_supplemented_fields": [],
     "decision_value_score": 69,
     "credibility_score": 9,
-    "state": "open",
+    "state": "closed",
     "labels": [],
     "created_at": "2026-12-10T10:07:08Z",
-    "updated_at": "2026-12-10T10:07:08Z",
-    "closed_at": null,
-    "rss_updated_at": "2026-12-10T10:07:08.000Z",
+    "updated_at": "2026-12-10T10:49:59Z",
+    "closed_at": "2026-12-10T10:49:59Z",
     "summary": "公司/团队介绍：\nBITBASE是一家中心化交易所。平台定位全球市场，首阶段将聚焦高净值用户集中、加密渗透率高、监管环境友好的国家和地区，计划在3-5年内发展为全球领先的虚拟资产交易平台。我们坚持以安全与用户体验为核心，并将随业务推进逐步实施全球合规计划，致力于构建值得信赖的数字金融基础设施。",
     "author": "Dam-web16"
   },
@@ -125,11 +124,11 @@
     "number": 1405,
     "url": "https://github.com/rebase-network/who-is-hiring/issues/1405",
     "title": "Java开发工程师（增长方向）",
-    "state": "open",
+    "state": "closed",
     "labels": [],
     "created_at": "2026-12-10T10:07:08Z",
-    "updated_at": "2026-12-10T10:07:08Z",
-    "closed_at": null,
+    "updated_at": "2026-12-10T10:49:59Z",
+    "closed_at": "2026-12-10T10:49:59Z",
     "author": "Dam-web16",
     "company": "BITBASE",
     "location": "远程办公/Remote",
@@ -295,5 +294,18 @@
     "decision_value_score": 69,
     "credibility_score": 9
   },
-  "extraction_trace": null
+  "extraction_trace": {
+    "number": 1405,
+    "confidence_score": 100,
+    "low_confidence": false,
+    "confidence_reasons": [],
+    "deterministic_conflicts": [],
+    "route": "llm-fallback",
+    "llm_result": "fallback",
+    "llm_attempted": true,
+    "llm_applied": false,
+    "llm_error": "llm-request-failed:fetch failed-batch-1/1",
+    "fallback_reason": "llm-request-failed:fetch failed-batch-1/1",
+    "merged_fields": []
+  }
 }
