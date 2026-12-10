@@ -1,0 +1,310 @@
+{
+  "generated_at": "2026-12-10T12:53:14.712Z",
+  "repo": "rebase-network/who-is-hiring",
+  "issue_number": 1411,
+  "raw_source": {
+    "number": 1411,
+    "url": "https://github.com/rebase-network/who-is-hiring/issues/1411",
+    "title": "[remote] web3 AI交易公司 诚聘运营经理（海外社媒社群+增长）",
+    "body": "公司/团队介绍\nAI交易助手，web3创业公司，20人+\n\n3000-6000U，14薪+\n\n- 工作地点：remote\n- 联系方式：WeChat：1557068114 或者 zoe@kktalent.cn\n\n## 工作性质\n\n- 是否全职：全职\n- 是否远程：可远程或杭州\n- 时区要求：（GMT+8优先，可覆盖核心工作时间，可适应国际分布式团队协作）\n  \n学历：全日制统招本科及以上\n【岗位职责】\n1. 社媒矩阵运营：负责 X/Twitter、Telegram、Discord、YouTube、TikTok 等平台的内容规划、日常发布、互动维护与账号增长，建立稳定内容日历和选题机制。\n2. 社群运营与用户激活：搭建并维护多平台社群，策划 AMA、任务活动、话题互动、用户分层运营与反馈闭环，提升社群活跃度、留存率和核心用户粘性。\n3. 产品增长运营：围绕注册、首用、激活、留存、转化等关键漏斗设计增长实验，协同产品与数据团队优化 onboarding、功能引导、召回机制与转化路径。\n4. AI 视频生产与内容工业化：熟练使用 AI 视频工具完成脚本、分镜、生成、配音、字幕、剪辑与批量分发，持续产出产品演示、教程、功能解读、增长活动等短视频素材，并沉淀可复用的 AI 视频生产工作流。\n5. 内容转化与品牌表达：将复杂的产品能力转化为用户易懂的内容，包括推文、长文、教程、案例、产品更新说明等，提升内容传播效率与转化效果。\n6. 数据监控与增长迭代：建立社媒、社群、产品增长相关数据看板，跟踪粉丝增长、互动率、社群活跃、注册转化、激活率、留存率等指标，基于数据持续迭代运营策略。\n7. 跨部门协作：与产品、设计、数据、市场及外部 KOL/渠道协作，推动增长活动、产品发布和品牌传播按节奏落地。\n\n【任职要求】\n1. 经验：3–5 年以上运营相关经验，有 AI、Web3、金融科技、交易类产品或工具型产品经验优先。\n2. 社媒社群实操：有从 0 到 1 或从 1 到 10 的社媒/社群运营经验，熟悉 X/Twitter、Telegram、Discord 等平台的内容生态与增长玩法。\n3. 产品增长能力：理解增长漏斗、用户分层、A/B 测试、留存与转化优化，能独立设计并推进增长实验。\n4. AI 视频生产：熟练掌握 AI 视频生产工具与流程，如 Runway、Pika、HeyGen、CapCut、ElevenLabs、Midjourney 等，能独立完成短视频从脚本到成片的全流程。\n5. 数据意识：能使用数据工具或看板分析运营效果，具备明确的 ROI 意识和复盘能力。\n6. 语言与沟通：中英文沟通顺畅，能完成英文内容撰写与海外社区沟通者优先。\n7. 自驱与协作：适应初创团队和远程/异步协作，执行力强，能同时推进多项任务并对结果负责。\n\n",
+    "comments": [],
+    "labels": [],
+    "state": "open",
+    "created_at": "2026-12-10T12:52:53Z",
+    "updated_at": "2026-12-10T12:52:53Z",
+    "closed_at": null,
+    "author": "ZoefromIU"
+  },
+  "normalized": {
+    "id": 6920616484,
+    "number": 1411,
+    "url": "https://github.com/rebase-network/who-is-hiring/issues/1411",
+    "title": "[remote] web3 AI交易公司 诚聘运营经理（海外社媒社群+增长）",
+    "company": "web3 AI交易公司",
+    "location": "remote",
+    "salary": null,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "remote": true,
+    "work_mode": "可远程或杭州",
+    "timezone": "要求：（GMT+8优先，可覆盖核心工作时间，可适应国际分布式团队协作）",
+    "employment_type": "全职",
+    "responsibilities": null,
+    "requirements": "经验：3–5 年以上运营相关经验，有 AI、Web3、金融科技、交易类产品或工具型产品经验优先。",
+    "contact_channels": [
+      "WeChat：1557068114 或者 zoe@kktalent.cn",
+      "email:zoe@kktalent.cn",
+      "telegram",
+      "discord",
+      "wechat",
+      "x"
+    ],
+    "completeness_score": 72,
+    "completeness_grade": "C",
+    "missing_fields": [
+      "salary",
+      "responsibilities"
+    ],
+    "weak_fields": [
+      "requirements"
+    ],
+    "risk_flags": [],
+    "score_breakdown": {
+      "title": {
+        "earned": 10,
+        "max": 10,
+        "source": "title"
+      },
+      "company": {
+        "earned": 14,
+        "max": 14,
+        "source": "derived"
+      },
+      "location": {
+        "earned": 9,
+        "max": 9,
+        "source": "body"
+      },
+      "salary": {
+        "earned": 0,
+        "max": 14,
+        "source": "none"
+      },
+      "responsibilities": {
+        "earned": 0,
+        "max": 11,
+        "source": "none"
+      },
+      "requirements": {
+        "earned": 6,
+        "max": 9,
+        "source": "derived"
+      },
+      "work_mode": {
+        "earned": 5,
+        "max": 5,
+        "source": "body"
+      },
+      "employment_type": {
+        "earned": 4,
+        "max": 4,
+        "source": "body"
+      },
+      "contact_channels": {
+        "earned": 15,
+        "max": 15,
+        "source": "body"
+      },
+      "credibility": {
+        "earned": 9,
+        "max": 9,
+        "source": null
+      }
+    },
+    "field_sources": {
+      "title": "title",
+      "company": "derived",
+      "location": "body",
+      "salary": "none",
+      "work_mode": "body",
+      "employment_type": "body",
+      "responsibilities": "none",
+      "requirements": "derived",
+      "contact_channels": "body"
+    },
+    "comment_supplemented_fields": [],
+    "decision_value_score": 49,
+    "credibility_score": 9,
+    "state": "open",
+    "labels": [],
+    "created_at": "2026-12-10T12:52:53Z",
+    "updated_at": "2026-12-10T12:52:53Z",
+    "closed_at": null,
+    "summary": "公司/团队介绍\nAI交易助手，web3创业公司，20人+",
+    "author": "ZoefromIU"
+  },
+  "rich": {
+    "id": 6920616484,
+    "number": 1411,
+    "url": "https://github.com/rebase-network/who-is-hiring/issues/1411",
+    "title": "[remote] web3 AI交易公司 诚聘运营经理（海外社媒社群+增长）",
+    "state": "open",
+    "labels": [],
+    "created_at": "2026-12-10T12:52:53Z",
+    "updated_at": "2026-12-10T12:52:53Z",
+    "closed_at": null,
+    "author": "ZoefromIU",
+    "company": "web3 AI交易公司",
+    "location": "remote",
+    "salary": null,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": null,
+    "remote": true,
+    "work_mode": "可远程或杭州",
+    "timezone": "要求：（GMT+8优先，可覆盖核心工作时间，可适应国际分布式团队协作）",
+    "employment_type": "全职",
+    "summary": "公司/团队介绍\nAI交易助手，web3创业公司，20人+",
+    "responsibilities": [],
+    "requirements": [
+      "经验：3–5 年以上运营相关经验，有 AI、Web3、金融科技、交易类产品或工具型产品经验优先。"
+    ],
+    "compensation_notes": [],
+    "contact_details": [
+      "WeChat：1557068114 或者 zoe@kktalent.cn",
+      "email:zoe@kktalent.cn",
+      "telegram",
+      "discord",
+      "wechat",
+      "x"
+    ],
+    "sections": [
+      {
+        "title": "General",
+        "paragraphs": [
+          "公司/团队介绍",
+          "AI交易助手，web3创业公司，20人+",
+          "3000-6000U，14薪+"
+        ],
+        "bullets": [
+          "工作地点：remote",
+          "联系方式：WeChat：1557068114 或者 zoe@kktalent.cn"
+        ]
+      },
+      {
+        "title": "工作性质",
+        "paragraphs": [
+          "学历：全日制统招本科及以上",
+          "【岗位职责】",
+          "【任职要求】"
+        ],
+        "bullets": [
+          "是否全职：全职",
+          "是否远程：可远程或杭州",
+          "时区要求：（GMT+8优先，可覆盖核心工作时间，可适应国际分布式团队协作）",
+          "社媒矩阵运营：负责 X/Twitter、Telegram、Discord、YouTube、TikTok 等平台的内容规划、日常发布、互动维护与账号增长，建立稳定内容日历和选题机制。",
+          "社群运营与用户激活：搭建并维护多平台社群，策划 AMA、任务活动、话题互动、用户分层运营与反馈闭环，提升社群活跃度、留存率和核心用户粘性。",
+          "产品增长运营：围绕注册、首用、激活、留存、转化等关键漏斗设计增长实验，协同产品与数据团队优化 onboarding、功能引导、召回机制与转化路径。",
+          "AI 视频生产与内容工业化：熟练使用 AI 视频工具完成脚本、分镜、生成、配音、字幕、剪辑与批量分发，持续产出产品演示、教程、功能解读、增长活动等短视频素材，并沉淀可复用的 AI 视频生产工作流。",
+          "内容转化与品牌表达：将复杂的产品能力转化为用户易懂的内容，包括推文、长文、教程、案例、产品更新说明等，提升内容传播效率与转化效果。",
+          "数据监控与增长迭代：建立社媒、社群、产品增长相关数据看板，跟踪粉丝增长、互动率、社群活跃、注册转化、激活率、留存率等指标，基于数据持续迭代运营策略。",
+          "跨部门协作：与产品、设计、数据、市场及外部 KOL/渠道协作，推动增长活动、产品发布和品牌传播按节奏落地。",
+          "经验：3–5 年以上运营相关经验，有 AI、Web3、金融科技、交易类产品或工具型产品经验优先。",
+          "社媒社群实操：有从 0 到 1 或从 1 到 10 的社媒/社群运营经验，熟悉 X/Twitter、Telegram、Discord 等平台的内容生态与增长玩法。",
+          "产品增长能力：理解增长漏斗、用户分层、A/B 测试、留存与转化优化，能独立设计并推进增长实验。",
+          "AI 视频生产：熟练掌握 AI 视频生产工具与流程，如 Runway、Pika、HeyGen、CapCut、ElevenLabs、Midjourney 等，能独立完成短视频从脚本到成片的全流程。",
+          "数据意识：能使用数据工具或看板分析运营效果，具备明确的 ROI 意识和复盘能力。",
+          "语言与沟通：中英文沟通顺畅，能完成英文内容撰写与海外社区沟通者优先。",
+          "自驱与协作：适应初创团队和远程/异步协作，执行力强，能同时推进多项任务并对结果负责。"
+        ]
+      }
+    ],
+    "narrative": [
+      "公司/团队介绍 AI交易助手，web3创业公司，20人+",
+      "3000-6000U，14薪+",
+      "- 工作地点：remote - 联系方式：WeChat：1557068114 或者 zoe@kktalent.cn",
+      "## 工作性质",
+      "- 是否全职：全职 - 是否远程：可远程或杭州 - 时区要求：（GMT+8优先，可覆盖核心工作时间，可适应国际分布式团队协作）",
+      "学历：全日制统招本科及以上 【岗位职责】 1. 社媒矩阵运营：负责 X/Twitter、Telegram、Discord、YouTube、TikTok 等平台的内容规划、日常发布、互动维护与账号增长，建立稳定内容日历和选题机制。 2. 社群运营与用户激活：搭建并维护多平台社群，策划 AMA、任务活动、话题互动、用户分层运营与反馈闭环，提升社群活跃度、留存率和核心用户粘性。 3. 产品增长运营：围绕注册、首用、激活、留存、转化等关键漏斗设计增长实验，协同产品与数据团队优化 onboarding、功能引导、召回机制与转化路径。 4. AI 视频生产与内容工业化：熟练使用 AI 视频工具完成脚本、分镜、生成、配音、字幕、剪辑与批量分发，持续产出产品演示、教程、功能解读、增长活动等短视频素材，并沉淀可复用的 AI 视频生产工作流。 5. 内容转化与品牌表达：将复杂的产品能力转化为用户易懂的内容，包括推文、长文、教程、案例、产品更新说明等，提升内容传播效率与转化效果。 6. 数据监控与增长迭代：建立社媒、社群、产品增长相关数据看板，跟踪粉丝增长、互动率、社群活跃、注册转化、激活率、留存率等指标，基于数据持续迭代运营策略。 7. 跨部门协作：与产品、设计、数据、市场及外部 KOL/渠道协作，推动增长活动、产品发布和品牌传播按节奏落地。",
+      "【任职要求】 1. 经验：3–5 年以上运营相关经验，有 AI、Web3、金融科技、交易类产品或工具型产品经验优先。 2. 社媒社群实操：有从 0 到 1 或从 1 到 10 的社媒/社群运营经验，熟悉 X/Twitter、Telegram、Discord 等平台的内容生态与增长玩法。 3. 产品增长能力：理解增长漏斗、用户分层、A/B 测试、留存与转化优化，能独立设计并推进增长实验。 4. AI 视频生产：熟练掌握 AI 视频生产工具与流程，如 Runway、Pika、HeyGen、CapCut、ElevenLabs、Midjourney 等，能独立完成短视频从脚本到成片的全流程。 5. 数据意识：能使用数据工具或看板分析运营效果，具备明确的 ROI 意识和复盘能力。 6. 语言与沟通：中英文沟通顺畅，能完成英文内容撰写与海外社区沟通者优先。 7. 自驱与协作：适应初创团队和远程/异步协作，执行力强，能同时推进多项任务并对结果负责。"
+    ],
+    "raw_body": "公司/团队介绍\nAI交易助手，web3创业公司，20人+\n\n3000-6000U，14薪+\n\n- 工作地点：remote\n- 联系方式：WeChat：1557068114 或者 zoe@kktalent.cn\n\n## 工作性质\n\n- 是否全职：全职\n- 是否远程：可远程或杭州\n- 时区要求：（GMT+8优先，可覆盖核心工作时间，可适应国际分布式团队协作）\n  \n学历：全日制统招本科及以上\n【岗位职责】\n1. 社媒矩阵运营：负责 X/Twitter、Telegram、Discord、YouTube、TikTok 等平台的内容规划、日常发布、互动维护与账号增长，建立稳定内容日历和选题机制。\n2. 社群运营与用户激活：搭建并维护多平台社群，策划 AMA、任务活动、话题互动、用户分层运营与反馈闭环，提升社群活跃度、留存率和核心用户粘性。\n3. 产品增长运营：围绕注册、首用、激活、留存、转化等关键漏斗设计增长实验，协同产品与数据团队优化 onboarding、功能引导、召回机制与转化路径。\n4. AI 视频生产与内容工业化：熟练使用 AI 视频工具完成脚本、分镜、生成、配音、字幕、剪辑与批量分发，持续产出产品演示、教程、功能解读、增长活动等短视频素材，并沉淀可复用的 AI 视频生产工作流。\n5. 内容转化与品牌表达：将复杂的产品能力转化为用户易懂的内容，包括推文、长文、教程、案例、产品更新说明等，提升内容传播效率与转化效果。\n6. 数据监控与增长迭代：建立社媒、社群、产品增长相关数据看板，跟踪粉丝增长、互动率、社群活跃、注册转化、激活率、留存率等指标，基于数据持续迭代运营策略。\n7. 跨部门协作：与产品、设计、数据、市场及外部 KOL/渠道协作，推动增长活动、产品发布和品牌传播按节奏落地。\n\n【任职要求】\n1. 经验：3–5 年以上运营相关经验，有 AI、Web3、金融科技、交易类产品或工具型产品经验优先。\n2. 社媒社群实操：有从 0 到 1 或从 1 到 10 的社媒/社群运营经验，熟悉 X/Twitter、Telegram、Discord 等平台的内容生态与增长玩法。\n3. 产品增长能力：理解增长漏斗、用户分层、A/B 测试、留存与转化优化，能独立设计并推进增长实验。\n4. AI 视频生产：熟练掌握 AI 视频生产工具与流程，如 Runway、Pika、HeyGen、CapCut、ElevenLabs、Midjourney 等，能独立完成短视频从脚本到成片的全流程。\n5. 数据意识：能使用数据工具或看板分析运营效果，具备明确的 ROI 意识和复盘能力。\n6. 语言与沟通：中英文沟通顺畅，能完成英文内容撰写与海外社区沟通者优先。\n7. 自驱与协作：适应初创团队和远程/异步协作，执行力强，能同时推进多项任务并对结果负责。\n\n",
+    "completeness_score": 72,
+    "completeness_grade": "C",
+    "missing_fields": [
+      "salary",
+      "responsibilities"
+    ],
+    "weak_fields": [
+      "requirements"
+    ],
+    "risk_flags": [],
+    "score_breakdown": {
+      "title": {
+        "earned": 10,
+        "max": 10,
+        "source": "title"
+      },
+      "company": {
+        "earned": 14,
+        "max": 14,
+        "source": "derived"
+      },
+      "location": {
+        "earned": 9,
+        "max": 9,
+        "source": "body"
+      },
+      "salary": {
+        "earned": 0,
+        "max": 14,
+        "source": "none"
+      },
+      "responsibilities": {
+        "earned": 0,
+        "max": 11,
+        "source": "none"
+      },
+      "requirements": {
+        "earned": 6,
+        "max": 9,
+        "source": "derived"
+      },
+      "work_mode": {
+        "earned": 5,
+        "max": 5,
+        "source": "body"
+      },
+      "employment_type": {
+        "earned": 4,
+        "max": 4,
+        "source": "body"
+      },
+      "contact_channels": {
+        "earned": 15,
+        "max": 15,
+        "source": "body"
+      },
+      "credibility": {
+        "earned": 9,
+        "max": 9,
+        "source": null
+      }
+    },
+    "field_sources": {
+      "title": "title",
+      "company": "derived",
+      "location": "body",
+      "salary": "none",
+      "work_mode": "body",
+      "employment_type": "body",
+      "responsibilities": "none",
+      "requirements": "derived",
+      "contact_channels": "body"
+    },
+    "comment_supplemented_fields": [],
+    "decision_value_score": 49,
+    "credibility_score": 9
+  },
+  "extraction_trace": {
+    "number": 1411,
+    "confidence_score": 70,
+    "low_confidence": false,
+    "confidence_reasons": [
+      "missing-salary",
+      "missing-responsibilities",
+      "weak-summary-signal"
+    ],
+    "deterministic_conflicts": [],
+    "route": "llm-fallback",
+    "llm_result": "fallback",
+    "llm_attempted": true,
+    "llm_applied": false,
+    "llm_error": "llm-request-failed:fetch failed-batch-1/1",
+    "fallback_reason": "llm-request-failed:fetch failed-batch-1/1",
+    "merged_fields": []
+  }
+}

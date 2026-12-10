@@ -1,8 +1,119 @@
 {
-  "generated_at": "48529111415",
+  "generated_at": "48550219412",
   "repo": "rebase-network/who-is-hiring",
-  "count": 961,
+  "count": 962,
   "jobs": [
+    {
+      "id": 6920616484,
+      "number": 1411,
+      "url": "https://github.com/rebase-network/who-is-hiring/issues/1411",
+      "title": "[remote] web3 AI交易公司 诚聘运营经理（海外社媒社群+增长）",
+      "company": "web3 AI交易公司",
+      "location": "remote",
+      "salary": null,
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": null,
+      "salary_period": null,
+      "remote": true,
+      "work_mode": "可远程或杭州",
+      "timezone": "要求：（GMT+8优先，可覆盖核心工作时间，可适应国际分布式团队协作）",
+      "employment_type": "全职",
+      "responsibilities": null,
+      "requirements": "经验：3–5 年以上运营相关经验，有 AI、Web3、金融科技、交易类产品或工具型产品经验优先。",
+      "contact_channels": [
+        "WeChat：1557068114 或者 zoe@kktalent.cn",
+        "email:zoe@kktalent.cn",
+        "telegram",
+        "discord",
+        "wechat",
+        "x"
+      ],
+      "completeness_score": 72,
+      "completeness_grade": "C",
+      "missing_fields": [
+        "salary",
+        "responsibilities"
+      ],
+      "weak_fields": [
+        "requirements"
+      ],
+      "risk_flags": [],
+      "score_breakdown": {
+        "title": {
+          "earned": 10,
+          "max": 10,
+          "source": "title"
+        },
+        "company": {
+          "earned": 14,
+          "max": 14,
+          "source": "derived"
+        },
+        "location": {
+          "earned": 9,
+          "max": 9,
+          "source": "body"
+        },
+        "salary": {
+          "earned": 0,
+          "max": 14,
+          "source": "none"
+        },
+        "responsibilities": {
+          "earned": 0,
+          "max": 11,
+          "source": "none"
+        },
+        "requirements": {
+          "earned": 6,
+          "max": 9,
+          "source": "derived"
+        },
+        "work_mode": {
+          "earned": 5,
+          "max": 5,
+          "source": "body"
+        },
+        "employment_type": {
+          "earned": 4,
+          "max": 4,
+          "source": "body"
+        },
+        "contact_channels": {
+          "earned": 15,
+          "max": 15,
+          "source": "body"
+        },
+        "credibility": {
+          "earned": 9,
+          "max": 9,
+          "source": null
+        }
+      },
+      "field_sources": {
+        "title": "title",
+        "company": "derived",
+        "location": "body",
+        "salary": "none",
+        "work_mode": "body",
+        "employment_type": "body",
+        "responsibilities": "none",
+        "requirements": "derived",
+        "contact_channels": "body"
+      },
+      "comment_supplemented_fields": [],
+      "decision_value_score": 49,
+      "credibility_score": 9,
+      "state": "open",
+      "labels": [],
+      "created_at": "2026-12-10T12:52:53Z",
+      "updated_at": "2026-12-10T12:52:53Z",
+      "closed_at": null,
+      "rss_updated_at": "2026-12-10T12:52:53.000Z",
+      "summary": "公司/团队介绍\nAI交易助手，web3创业公司，20人+",
+      "author": "ZoefromIU"
+    },
     {
       "id": 6917989185,
       "number": 1410,
