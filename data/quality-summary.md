@@ -1,15 +1,15 @@
 # Quality Summary
 
-Generated: 2026-12-10T10:12:32.311Z
-Open jobs: 958
-Average completeness score: 85.39
-Average decision value score: 65.06
+Generated: 2026-12-10T10:15:52.971Z
+Open jobs: 959
+Average completeness score: 85.4
+Average decision value score: 65.07
 Average credibility score: 8.25
 Low-score open jobs (< threshold): 44
 Comment-supplemented open jobs: 20
 
 ## Grade Distribution (open jobs)
-- A: 444
+- A: 445
 - B: 289
 - C: 124
 - D: 57
@@ -27,8 +27,8 @@ Comment-supplemented open jobs: 20
 - title: 1
 
 ## Weak Field Counts (open jobs)
-- salary: 666
-- contact: 299
+- salary: 667
+- contact: 300
 - responsibilities: 83
 - requirements: 40
 - location: 1
@@ -49,7 +49,7 @@ Comment-supplemented open jobs: 20
 
 ## Low-score Label Loop
 - Mode: label-and-comment
-- Event issue: 1406
+- Event issue: 1407
 - Decision: score-above-threshold
 - Reminder band: n/a
 - Ensure label: false
