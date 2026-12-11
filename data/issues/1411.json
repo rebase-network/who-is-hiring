@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:53:14.712Z",
+  "generated_at": "2026-12-11T06:11:18.739Z",
   "repo": "rebase-network/who-is-hiring",
   "issue_number": 1411,
   "raw_source": {
@@ -122,6 +122,7 @@
     "created_at": "2026-12-10T12:52:53Z",
     "updated_at": "2026-12-10T12:52:53Z",
     "closed_at": null,
+    "rss_updated_at": "2026-12-10T12:52:53.000Z",
     "summary": "公司/团队介绍\nAI交易助手，web3创业公司，20人+",
     "author": "ZoefromIU"
   },
@@ -289,22 +290,5 @@
     "decision_value_score": 49,
     "credibility_score": 9
   },
-  "extraction_trace": {
-    "number": 1411,
-    "confidence_score": 70,
-    "low_confidence": false,
-    "confidence_reasons": [
-      "missing-salary",
-      "missing-responsibilities",
-      "weak-summary-signal"
-    ],
-    "deterministic_conflicts": [],
-    "route": "llm-fallback",
-    "llm_result": "fallback",
-    "llm_attempted": true,
-    "llm_applied": false,
-    "llm_error": "llm-request-failed:fetch failed-batch-1/1",
-    "fallback_reason": "llm-request-failed:fetch failed-batch-1/1",
-    "merged_fields": []
-  }
+  "extraction_trace": null
 }

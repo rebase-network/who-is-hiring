@@ -1,8 +1,116 @@
 {
-  "generated_at": "48550219412",
+  "generated_at": "48726307292",
   "repo": "rebase-network/who-is-hiring",
-  "count": 1279,
+  "count": 1280,
   "jobs": [
+    {
+      "id": 6938303134,
+      "number": 1412,
+      "url": "https://github.com/rebase-network/who-is-hiring/issues/1412",
+      "title": "招聘专员",
+      "company": "BITBASE",
+      "location": "远程办公/Remote",
+      "salary": "3-5年",
+      "salary_min": 3,
+      "salary_max": 5,
+      "salary_currency": null,
+      "salary_period": null,
+      "remote": true,
+      "work_mode": "远程办公/Remote",
+      "timezone": null,
+      "employment_type": null,
+      "responsibilities": "1、负责Web3交易所海外业务团队招聘，包括海外BD、渠道运营、KOL运营、市场运营、商务拓展等岗位的人才招聘与交付。\n2、独立负责岗位需求分析、人才画像梳理、招聘渠道拓展、简历筛选、面试协调及Offer跟进，确保招聘目标达成。\n3、搭建并维护海外人才库，熟悉LinkedIn、招聘平台、行业社群等渠道，持续挖掘海外市场及Web3行业优质候选人。\n4、深入理解业务部门需求，与业务负责人保持沟通，提供招聘策略支持，提升招聘效率和人才匹配度。\n5、跟踪招聘进度、招聘周期、转化率等数据，持续优化招聘流程，提高招聘质量。\n6、负责候选人沟通及招聘体验管理，提升公司在Web3行业人才市场的影响力。",
+      "requirements": "招聘经验要求\n1、本科及以上学历，3年以上招聘相关经验，有Web3、互联网、金融科技、交易所行业招聘经验优先。\n2、具备海外业务岗位招聘经验，熟悉海外BD、渠道拓展、KOL运营、商务合作等岗位人才画像及招聘流程。\n3、了解Web3行业生态，熟悉交易所业务模式，对海外市场、用户增长、渠道运营等岗位有一定认知。\n4、熟悉海外招聘渠道及人才获取方式，具备较强的人才搜寻、沟通及判断能力，能够独立完成中高端岗位招聘。\n5、英语能力良好，可作为工作语言进行候选人沟通、面试交流及海外招聘工作。\n6、具备较强的业务理解能力、执行能力和跨部门沟通能力，能够适应Web3行业快速变化、高节奏工作环境。",
+      "contact_channels": [
+        "TG：@Dagtonad",
+        "telegram:@Dagtonad",
+        "linkedin"
+      ],
+      "completeness_score": 88,
+      "completeness_grade": "B",
+      "missing_fields": [
+        "employment_type"
+      ],
+      "weak_fields": [
+        "salary",
+        "contact"
+      ],
+      "risk_flags": [],
+      "score_breakdown": {
+        "title": {
+          "earned": 10,
+          "max": 10,
+          "source": "title"
+        },
+        "company": {
+          "earned": 14,
+          "max": 14,
+          "source": "derived"
+        },
+        "location": {
+          "earned": 9,
+          "max": 9,
+          "source": "body"
+        },
+        "salary": {
+          "earned": 8,
+          "max": 14,
+          "source": "derived"
+        },
+        "responsibilities": {
+          "earned": 11,
+          "max": 11,
+          "source": "body"
+        },
+        "requirements": {
+          "earned": 9,
+          "max": 9,
+          "source": "body"
+        },
+        "work_mode": {
+          "earned": 5,
+          "max": 5,
+          "source": "derived"
+        },
+        "employment_type": {
+          "earned": 0,
+          "max": 4,
+          "source": "none"
+        },
+        "contact_channels": {
+          "earned": 13,
+          "max": 15,
+          "source": "body"
+        },
+        "credibility": {
+          "earned": 9,
+          "max": 9,
+          "source": null
+        }
+      },
+      "field_sources": {
+        "title": "title",
+        "company": "derived",
+        "location": "body",
+        "salary": "derived",
+        "work_mode": "derived",
+        "employment_type": "none",
+        "responsibilities": "body",
+        "requirements": "body",
+        "contact_channels": "body"
+      },
+      "comment_supplemented_fields": [],
+      "decision_value_score": 65,
+      "credibility_score": 9,
+      "state": "open",
+      "labels": [],
+      "created_at": "2026-12-11T06:11:02Z",
+      "updated_at": "2026-12-11T06:11:02Z",
+      "closed_at": null,
+      "rss_updated_at": "2026-12-11T06:11:02.000Z",
+      "summary": "BITBASE是一家中心化交易所。平台定位全球市场，首阶段将聚焦高净值用户集中、加密渗透率高、监管环境友好的国家和地区，计划在3-5年内发展为全球领先的虚拟资产交易平台。我们坚持以安全与用户体验为核心，并将随业务推进逐步实施全球合规计划，致力于构建值得信赖的数字金融基础设施。",
+      "author": "Dam-web16"
+    },
     {
       "id": 6920616484,
       "number": 1411,
