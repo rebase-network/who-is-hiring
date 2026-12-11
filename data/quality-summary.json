@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T06:12:07.570Z",
+  "generated_at": "2026-12-11T06:12:58.342Z",
   "totals": {
     "all_jobs": 1280,
-    "open_jobs": 963,
+    "open_jobs": 962,
     "average_score_open": 85.39,
     "average_decision_value_open": 65.05,
     "average_credibility_open": 8.25,
@@ -11,13 +11,13 @@
   },
   "grade_distribution_open": {
     "A": 446,
-    "B": 291,
+    "B": 290,
     "C": 125,
     "D": 57,
     "F": 44
   },
   "missing_field_counts_open": {
-    "employment_type": 214,
+    "employment_type": 213,
     "salary": 180,
     "company": 130,
     "responsibilities": 105,
@@ -28,8 +28,8 @@
     "title": 1
   },
   "weak_field_counts_open": {
-    "salary": 670,
-    "contact": 303,
+    "salary": 669,
+    "contact": 302,
     "responsibilities": 83,
     "requirements": 41,
     "location": 1,
@@ -469,7 +469,7 @@
   "low_score_label_loop": {
     "mode": "label-and-comment",
     "issue_number": 1412,
-    "decision_reason": "score-above-threshold",
+    "decision_reason": "issue-closed",
     "reminder_band": null,
     "should_ensure_label": false,
     "should_add_label": false,
