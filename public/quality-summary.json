@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-14T13:07:06.440Z",
+  "generated_at": "2026-12-14T23:34:30.364Z",
   "totals": {
-    "all_jobs": 1282,
-    "open_jobs": 963,
-    "average_score_open": 85.37,
-    "average_decision_value_open": 65.03,
+    "all_jobs": 1283,
+    "open_jobs": 964,
+    "average_score_open": 85.33,
+    "average_decision_value_open": 65.01,
     "average_credibility_open": 8.25,
-    "low_score_open": 44,
+    "low_score_open": 45,
     "comment_supplemented_open": 20
   },
   "grade_distribution_open": {
@@ -14,15 +14,15 @@
     "B": 290,
     "C": 126,
     "D": 57,
-    "F": 44
+    "F": 45
   },
   "missing_field_counts_open": {
-    "employment_type": 214,
-    "salary": 180,
-    "company": 130,
+    "employment_type": 215,
+    "salary": 181,
+    "company": 131,
     "responsibilities": 106,
-    "work_mode": 79,
-    "location": 67,
+    "work_mode": 80,
+    "location": 68,
     "requirements": 52,
     "contact": 12,
     "title": 1
@@ -36,12 +36,30 @@
     "work_mode": 1
   },
   "risk_flag_counts_open": {
-    "company-missing": 130,
+    "company-missing": 131,
     "offplatform-contact-only-no-company": 38,
     "high-salary-low-detail": 19,
     "contact-missing": 12
   },
   "low_score_examples": [
+    {
+      "number": 1415,
+      "title": "🚀 招聘：区块链开发工程师（Blockchain Developer）",
+      "score": 50,
+      "grade": "F",
+      "missing_fields": [
+        "company",
+        "location",
+        "salary",
+        "work_mode",
+        "employment_type"
+      ],
+      "weak_fields": [],
+      "risk_flags": [
+        "company-missing"
+      ],
+      "labels": []
+    },
     {
       "number": 1404,
       "title": "AI 视频创作与剪辑师（远程）",
@@ -418,45 +436,23 @@
       "labels": [
         "needs-info"
       ]
-    },
-    {
-      "number": 1093,
-      "title": "远程 区块链 项目经理 35-70k",
-      "score": 41,
-      "grade": "F",
-      "missing_fields": [
-        "company",
-        "location",
-        "responsibilities",
-        "requirements",
-        "employment_type"
-      ],
-      "weak_fields": [
-        "salary"
-      ],
-      "risk_flags": [
-        "company-missing",
-        "high-salary-low-detail"
-      ],
-      "labels": [
-        "needs-info"
-      ]
     }
   ],
   "extraction_observability": {
     "low_confidence_threshold": 70,
     "total_issues": 1,
-    "low_confidence_issues": 0,
+    "low_confidence_issues": 1,
     "llm_enriched_issues": 0,
     "llm_fallback_issues": 1,
     "per_issue": [
       {
-        "number": 1414,
-        "confidence_score": 82,
-        "low_confidence": false,
+        "number": 1415,
+        "confidence_score": 56,
+        "low_confidence": true,
         "confidence_reasons": [
-          "missing-responsibilities",
-          "missing-requirements"
+          "missing-company",
+          "missing-location",
+          "missing-salary"
         ],
         "deterministic_conflicts": [],
         "route": "llm-fallback",
@@ -471,11 +467,11 @@
   },
   "low_score_label_loop": {
     "mode": "label-and-comment",
-    "issue_number": 1414,
-    "decision_reason": "observe-band",
-    "reminder_band": null,
-    "should_ensure_label": false,
-    "should_add_label": false,
+    "issue_number": 1415,
+    "decision_reason": "strong-band-label-missing",
+    "reminder_band": "strong",
+    "should_ensure_label": true,
+    "should_add_label": true,
     "should_remove_label": false,
     "should_schedule_reminder": false,
     "posted_reminder": false,
