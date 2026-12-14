@@ -1,6 +1,6 @@
 # Quality Summary
 
-Generated: 2026-12-14T06:27:25.328Z
+Generated: 2026-12-14T06:28:32.437Z
 Open jobs: 962
 Average completeness score: 85.39
 Average decision value score: 65.05
@@ -49,7 +49,7 @@ Comment-supplemented open jobs: 20
 
 ## Low-score Label Loop
 - Mode: label-and-comment
-- Event issue: 1359
+- Event issue: 1360
 - Decision: observe-band
 - Reminder band: n/a
 - Ensure label: false

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T06:27:25.328Z",
+  "generated_at": "2026-12-14T06:28:32.437Z",
   "totals": {
     "all_jobs": 1281,
     "open_jobs": 962,
@@ -451,7 +451,7 @@
     "llm_fallback_issues": 1,
     "per_issue": [
       {
-        "number": 1359,
+        "number": 1360,
         "confidence_score": 80,
         "low_confidence": false,
         "confidence_reasons": [
@@ -471,7 +471,7 @@
   },
   "low_score_label_loop": {
     "mode": "label-and-comment",
-    "issue_number": 1359,
+    "issue_number": 1360,
     "decision_reason": "observe-band",
     "reminder_band": null,
     "should_ensure_label": false,
