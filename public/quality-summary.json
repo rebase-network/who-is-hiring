@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-14T06:28:32.437Z",
+  "generated_at": "2026-12-14T13:07:06.440Z",
   "totals": {
-    "all_jobs": 1281,
-    "open_jobs": 962,
-    "average_score_open": 85.39,
-    "average_decision_value_open": 65.05,
+    "all_jobs": 1282,
+    "open_jobs": 963,
+    "average_score_open": 85.37,
+    "average_decision_value_open": 65.03,
     "average_credibility_open": 8.25,
     "low_score_open": 44,
     "comment_supplemented_open": 20
@@ -12,23 +12,23 @@
   "grade_distribution_open": {
     "A": 446,
     "B": 290,
-    "C": 125,
+    "C": 126,
     "D": 57,
     "F": 44
   },
   "missing_field_counts_open": {
-    "employment_type": 213,
+    "employment_type": 214,
     "salary": 180,
     "company": 130,
-    "responsibilities": 105,
+    "responsibilities": 106,
     "work_mode": 79,
     "location": 67,
-    "requirements": 51,
+    "requirements": 52,
     "contact": 12,
     "title": 1
   },
   "weak_field_counts_open": {
-    "salary": 669,
+    "salary": 670,
     "contact": 302,
     "responsibilities": 83,
     "requirements": 41,
@@ -38,7 +38,7 @@
   "risk_flag_counts_open": {
     "company-missing": 130,
     "offplatform-contact-only-no-company": 38,
-    "high-salary-low-detail": 18,
+    "high-salary-low-detail": 19,
     "contact-missing": 12
   },
   "low_score_examples": [
@@ -451,11 +451,11 @@
     "llm_fallback_issues": 1,
     "per_issue": [
       {
-        "number": 1360,
-        "confidence_score": 80,
+        "number": 1414,
+        "confidence_score": 82,
         "low_confidence": false,
         "confidence_reasons": [
-          "missing-salary",
+          "missing-responsibilities",
           "missing-requirements"
         ],
         "deterministic_conflicts": [],
@@ -471,7 +471,7 @@
   },
   "low_score_label_loop": {
     "mode": "label-and-comment",
-    "issue_number": 1360,
+    "issue_number": 1414,
     "decision_reason": "observe-band",
     "reminder_band": null,
     "should_ensure_label": false,

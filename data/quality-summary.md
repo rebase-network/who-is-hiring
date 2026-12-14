@@ -1,9 +1,9 @@
 # Quality Summary
 
-Generated: 2026-12-14T06:28:32.437Z
-Open jobs: 962
-Average completeness score: 85.39
-Average decision value score: 65.05
+Generated: 2026-12-14T13:07:06.440Z
+Open jobs: 963
+Average completeness score: 85.37
+Average decision value score: 65.03
 Average credibility score: 8.25
 Low-score open jobs (< threshold): 44
 Comment-supplemented open jobs: 20
@@ -11,23 +11,23 @@ Comment-supplemented open jobs: 20
 ## Grade Distribution (open jobs)
 - A: 446
 - B: 290
-- C: 125
+- C: 126
 - D: 57
 - F: 44
 
 ## Missing Field Counts (open jobs)
-- employment_type: 213
+- employment_type: 214
 - salary: 180
 - company: 130
-- responsibilities: 105
+- responsibilities: 106
 - work_mode: 79
 - location: 67
-- requirements: 51
+- requirements: 52
 - contact: 12
 - title: 1
 
 ## Weak Field Counts (open jobs)
-- salary: 669
+- salary: 670
 - contact: 302
 - responsibilities: 83
 - requirements: 41
@@ -37,7 +37,7 @@ Comment-supplemented open jobs: 20
 ## Risk Flag Counts (open jobs)
 - company-missing: 130
 - offplatform-contact-only-no-company: 38
-- high-salary-low-detail: 18
+- high-salary-low-detail: 19
 - contact-missing: 12
 
 ## Extraction Observability
@@ -49,7 +49,7 @@ Comment-supplemented open jobs: 20
 
 ## Low-score Label Loop
 - Mode: label-and-comment
-- Event issue: 1360
+- Event issue: 1414
 - Decision: observe-band
 - Reminder band: n/a
 - Ensure label: false

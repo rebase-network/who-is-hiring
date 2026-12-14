@@ -1,8 +1,120 @@
 {
-  "generated_at": "49227225315",
+  "generated_at": "49293199327",
   "repo": "rebase-network/who-is-hiring",
-  "count": 1281,
+  "count": 1282,
   "jobs": [
+    {
+      "id": 7001247179,
+      "number": 1414,
+      "url": "https://github.com/rebase-network/who-is-hiring/issues/1414",
+      "title": "某东南亚数字支付平台｜急招 DBA / 安全 / 运维 / 产品 50K-70K RMB（部分远程，GMT+8）",
+      "company": "某东南亚数字支付平台",
+      "location": "菲律宾·马尼拉现场（部分岗位支持第三国远程",
+      "salary": "50K-70K RMB",
+      "salary_min": 50000,
+      "salary_max": 70000,
+      "salary_currency": "CNY",
+      "salary_period": null,
+      "remote": true,
+      "work_mode": "远程",
+      "timezone": null,
+      "employment_type": null,
+      "responsibilities": null,
+      "requirements": null,
+      "contact_channels": [
+        "telegram：@henghengjijiji   WeChat：zy62546760  Email：slash.zhang@kktalent.cn",
+        "email:slash.zhang@kktalent.cn",
+        "telegram:@henghengjijiji",
+        "wechat:zy62546760"
+      ],
+      "completeness_score": 70,
+      "completeness_grade": "C",
+      "missing_fields": [
+        "responsibilities",
+        "requirements",
+        "employment_type"
+      ],
+      "weak_fields": [
+        "salary"
+      ],
+      "risk_flags": [
+        "high-salary-low-detail"
+      ],
+      "score_breakdown": {
+        "title": {
+          "earned": 10,
+          "max": 10,
+          "source": "title"
+        },
+        "company": {
+          "earned": 14,
+          "max": 14,
+          "source": "derived"
+        },
+        "location": {
+          "earned": 9,
+          "max": 9,
+          "source": "body"
+        },
+        "salary": {
+          "earned": 10,
+          "max": 14,
+          "source": "derived"
+        },
+        "responsibilities": {
+          "earned": 0,
+          "max": 11,
+          "source": "none"
+        },
+        "requirements": {
+          "earned": 0,
+          "max": 9,
+          "source": "none"
+        },
+        "work_mode": {
+          "earned": 5,
+          "max": 5,
+          "source": "derived"
+        },
+        "employment_type": {
+          "earned": 0,
+          "max": 4,
+          "source": "none"
+        },
+        "contact_channels": {
+          "earned": 15,
+          "max": 15,
+          "source": "body"
+        },
+        "credibility": {
+          "earned": 7,
+          "max": 9,
+          "source": null
+        }
+      },
+      "field_sources": {
+        "title": "title",
+        "company": "derived",
+        "location": "body",
+        "salary": "derived",
+        "work_mode": "derived",
+        "employment_type": "none",
+        "responsibilities": "none",
+        "requirements": "none",
+        "contact_channels": "body"
+      },
+      "comment_supplemented_fields": [],
+      "decision_value_score": 49,
+      "credibility_score": 7,
+      "state": "open",
+      "labels": [],
+      "created_at": "2026-12-14T13:06:45Z",
+      "updated_at": "2026-12-14T13:06:45Z",
+      "closed_at": null,
+      "rss_updated_at": "2026-12-14T13:06:45.000Z",
+      "summary": "公司/团队介绍\n成立于 2018 年的东南亚数字支付平台，总部位于菲律宾马尼拉，并在 Cagayan、东京、曼谷、新加坡设有办公室，团队规模 3000+ 人。\n公司聚焦跨境数字支付，提供跨境支付、代收代付、钱包服务、换汇承兑、资金清分一体化服务，支持多币种与各地本地支付通道，业务覆盖多个海外市场。团队以中文为主要工作语言，成员分布在菲律宾、日本、泰国、新加坡，是一支国际化、分布式协作的技术团队。\n薪资福利待遇\n满一年享 15 天年假\n提供食宿行补贴\n核心系统对可用性要求高，岗位发展与晋升通道清晰\n地点\n工作地点：菲律宾·马尼拉现场（部分岗位支持第三国远程）\n联系方式：telegram：@henghengjijiji   WeChat：zy62546760  Email：slash.zhang@kktalent.cn\n岗位：\nDBA 经理（现场，面议） 8 年+ DBA、2 年+ 带团队；精",
+      "author": "poison6760"
+    },
     {
       "id": 6953854203,
       "number": 1413,
