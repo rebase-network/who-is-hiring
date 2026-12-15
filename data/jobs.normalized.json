@@ -1,5 +1,5 @@
 {
-  "generated_at": "49492565697",
+  "generated_at": "49504592520",
   "repo": "rebase-network/who-is-hiring",
   "count": 1285,
   "jobs": [
@@ -319,12 +319,14 @@
       "comment_supplemented_fields": [],
       "decision_value_score": 45,
       "credibility_score": 5,
-      "state": "open",
-      "labels": [],
+      "state": "closed",
+      "labels": [
+        "needs-info"
+      ],
       "created_at": "2026-12-14T23:34:06Z",
-      "updated_at": "2026-12-14T23:34:06Z",
-      "closed_at": null,
-      "rss_updated_at": "2026-12-14T23:34:06.000Z",
+      "updated_at": "2026-12-15T09:09:07Z",
+      "closed_at": "2026-12-15T09:09:07Z",
+      "rss_updated_at": "2026-12-15T09:09:07.000Z",
       "summary": "我们正在寻找优秀的区块链开发工程师加入团队，共同构建下一代 Web3、DeFi 和区块链基础设施项目！",
       "author": "volodymyr42Asse"
     },

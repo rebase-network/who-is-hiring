@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T07:56:55.815Z",
+  "generated_at": "2026-12-15T09:09:30.273Z",
   "repo": "rebase-network/who-is-hiring",
   "issue_number": 1417,
   "raw_source": {
@@ -118,6 +118,7 @@
     "created_at": "2026-12-15T07:56:33Z",
     "updated_at": "2026-12-15T07:56:33Z",
     "closed_at": null,
+    "rss_updated_at": "2026-12-15T07:56:33.000Z",
     "summary": "## 公司/团队介绍\n[MSX.com ](https://msx.com)",
     "author": "0xn0"
   },
@@ -299,21 +300,5 @@
     "decision_value_score": 60,
     "credibility_score": 9
   },
-  "extraction_trace": {
-    "number": 1417,
-    "confidence_score": 82,
-    "low_confidence": false,
-    "confidence_reasons": [
-      "missing-responsibilities",
-      "weak-summary-signal"
-    ],
-    "deterministic_conflicts": [],
-    "route": "llm-fallback",
-    "llm_result": "fallback",
-    "llm_attempted": true,
-    "llm_applied": false,
-    "llm_error": "llm-request-failed:fetch failed-batch-1/1",
-    "fallback_reason": "llm-request-failed:fetch failed-batch-1/1",
-    "merged_fields": []
-  }
+  "extraction_trace": null
 }

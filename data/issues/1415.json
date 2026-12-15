@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T07:56:55.815Z",
+  "generated_at": "2026-12-15T09:09:30.273Z",
   "repo": "rebase-network/who-is-hiring",
   "issue_number": 1415,
   "raw_source": {
@@ -7,12 +7,27 @@
     "url": "https://github.com/rebase-network/who-is-hiring/issues/1415",
     "title": "🚀 招聘：区块链开发工程师（Blockchain Developer）",
     "body": "我们正在寻找优秀的区块链开发工程师加入团队，共同构建下一代 Web3、DeFi 和区块链基础设施项目！\n\n## 📌 岗位职责\n\n- 负责区块链应用及智能合约的设计、开发与部署。\n- 使用 Solidity 开发、测试和优化智能合约。\n- 参与 DeFi 协议、DApp 及 Web3 基础设施的开发。\n- 与产品、后端及技术团队协作，推动项目落地。\n- 研究区块链新技术，持续优化系统性能、安全性和可扩展性。\n\n## 💻 任职要求\n\n- 熟悉区块链技术及 Ethereum、BSC、Polygon 等 EVM 兼容网络。\n- 熟练掌握 Solidity 和智能合约开发。\n- 熟悉 Hardhat、Foundry、Remix 等开发工具。\n- 熟悉 Web3.js、Ethers.js 及区块链交互机制。\n- 了解 DeFi、DEX、AMM、Staking、Lending 等协议。\n- 熟悉 Git、GitHub，有实际项目或开源贡献经验者优先。\n- 具备良好的技术学习能力和团队协作能力。\n\n⭐ 加分项\n\n- 有智能合约安全审计或漏洞修复经验。\n- 有实际 DeFi、RWA、NFT 或跨链项目开发经验。\n- 有主网智能合约部署及维护经验。\n- 拥有活跃的 GitHub 开源项目或技术贡献。\n\n📩 如何申请？\n\n如果你热爱区块链技术，并希望参与真正的 Web3 项目开发，欢迎联系我们！\n\n📧 Email: toannguyen92064@gmail.com\n✈️ Telegram: @Gaaddoo1313\n\n欢迎转发给合适的候选人！\n\n#Blockchain #区块链招聘 #BlockchainDeveloper #Solidity #SmartContract #Web3 #DeFi #Ethereum #招聘",
-    "comments": [],
-    "labels": [],
-    "state": "open",
+    "comments": [
+      {
+        "body": "Kim Jong Un is pig!\n钓鱼的朝鲜黑客",
+        "author": "WeyNiDrop",
+        "created_at": "2026-12-15T09:04:01Z",
+        "updated_at": "2026-12-15T09:04:01Z"
+      },
+      {
+        "body": "感谢反馈！",
+        "author": "luckyyang",
+        "created_at": "2026-12-15T09:09:03Z",
+        "updated_at": "2026-12-15T09:09:03Z"
+      }
+    ],
+    "labels": [
+      "needs-info"
+    ],
+    "state": "closed",
     "created_at": "2026-12-14T23:34:06Z",
-    "updated_at": "2026-12-14T23:34:06Z",
-    "closed_at": null,
+    "updated_at": "2026-12-15T09:09:07Z",
+    "closed_at": "2026-12-15T09:09:07Z",
     "author": "volodymyr42Asse"
   },
   "normalized": {
@@ -116,12 +131,13 @@
     "comment_supplemented_fields": [],
     "decision_value_score": 45,
     "credibility_score": 5,
-    "state": "open",
-    "labels": [],
+    "state": "closed",
+    "labels": [
+      "needs-info"
+    ],
     "created_at": "2026-12-14T23:34:06Z",
-    "updated_at": "2026-12-14T23:34:06Z",
-    "closed_at": null,
-    "rss_updated_at": "2026-12-14T23:34:06.000Z",
+    "updated_at": "2026-12-15T09:09:07Z",
+    "closed_at": "2026-12-15T09:09:07Z",
     "summary": "我们正在寻找优秀的区块链开发工程师加入团队，共同构建下一代 Web3、DeFi 和区块链基础设施项目！",
     "author": "volodymyr42Asse"
   },
@@ -130,11 +146,13 @@
     "number": 1415,
     "url": "https://github.com/rebase-network/who-is-hiring/issues/1415",
     "title": "🚀 招聘：区块链开发工程师（Blockchain Developer）",
-    "state": "open",
-    "labels": [],
+    "state": "closed",
+    "labels": [
+      "needs-info"
+    ],
     "created_at": "2026-12-14T23:34:06Z",
-    "updated_at": "2026-12-14T23:34:06Z",
-    "closed_at": null,
+    "updated_at": "2026-12-15T09:09:07Z",
+    "closed_at": "2026-12-15T09:09:07Z",
     "author": "volodymyr42Asse",
     "company": null,
     "location": null,
@@ -308,5 +326,22 @@
     "decision_value_score": 45,
     "credibility_score": 5
   },
-  "extraction_trace": null
+  "extraction_trace": {
+    "number": 1415,
+    "confidence_score": 56,
+    "low_confidence": true,
+    "confidence_reasons": [
+      "missing-company",
+      "missing-location",
+      "missing-salary"
+    ],
+    "deterministic_conflicts": [],
+    "route": "llm-fallback",
+    "llm_result": "fallback",
+    "llm_attempted": true,
+    "llm_applied": false,
+    "llm_error": "llm-request-failed:fetch failed-batch-1/1",
+    "fallback_reason": "llm-request-failed:fetch failed-batch-1/1",
+    "merged_fields": []
+  }
 }
