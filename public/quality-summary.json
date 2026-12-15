@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-14T23:34:30.364Z",
+  "generated_at": "2026-12-15T02:37:28.213Z",
   "totals": {
-    "all_jobs": 1283,
-    "open_jobs": 964,
-    "average_score_open": 85.33,
-    "average_decision_value_open": 65.01,
+    "all_jobs": 1284,
+    "open_jobs": 965,
+    "average_score_open": 85.32,
+    "average_decision_value_open": 65.02,
     "average_credibility_open": 8.25,
     "low_score_open": 45,
     "comment_supplemented_open": 20
@@ -12,14 +12,14 @@
   "grade_distribution_open": {
     "A": 446,
     "B": 290,
-    "C": 126,
+    "C": 127,
     "D": 57,
     "F": 45
   },
   "missing_field_counts_open": {
     "employment_type": 215,
     "salary": 181,
-    "company": 131,
+    "company": 132,
     "responsibilities": 106,
     "work_mode": 80,
     "location": 68,
@@ -28,7 +28,7 @@
     "title": 1
   },
   "weak_field_counts_open": {
-    "salary": 670,
+    "salary": 671,
     "contact": 302,
     "responsibilities": 83,
     "requirements": 41,
@@ -36,7 +36,7 @@
     "work_mode": 1
   },
   "risk_flag_counts_open": {
-    "company-missing": 131,
+    "company-missing": 132,
     "offplatform-contact-only-no-company": 38,
     "high-salary-low-detail": 19,
     "contact-missing": 12
@@ -441,18 +441,16 @@
   "extraction_observability": {
     "low_confidence_threshold": 70,
     "total_issues": 1,
-    "low_confidence_issues": 1,
+    "low_confidence_issues": 0,
     "llm_enriched_issues": 0,
     "llm_fallback_issues": 1,
     "per_issue": [
       {
-        "number": 1415,
-        "confidence_score": 56,
-        "low_confidence": true,
+        "number": 1416,
+        "confidence_score": 82,
+        "low_confidence": false,
         "confidence_reasons": [
-          "missing-company",
-          "missing-location",
-          "missing-salary"
+          "missing-company"
         ],
         "deterministic_conflicts": [],
         "route": "llm-fallback",
@@ -467,11 +465,11 @@
   },
   "low_score_label_loop": {
     "mode": "label-and-comment",
-    "issue_number": 1415,
-    "decision_reason": "strong-band-label-missing",
-    "reminder_band": "strong",
-    "should_ensure_label": true,
-    "should_add_label": true,
+    "issue_number": 1416,
+    "decision_reason": "observe-band",
+    "reminder_band": null,
+    "should_ensure_label": false,
+    "should_add_label": false,
     "should_remove_label": false,
     "should_schedule_reminder": false,
     "posted_reminder": false,

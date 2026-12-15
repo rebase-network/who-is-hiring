@@ -1,9 +1,9 @@
 # Quality Summary
 
-Generated: 2026-12-14T23:34:30.364Z
-Open jobs: 964
-Average completeness score: 85.33
-Average decision value score: 65.01
+Generated: 2026-12-15T02:37:28.213Z
+Open jobs: 965
+Average completeness score: 85.32
+Average decision value score: 65.02
 Average credibility score: 8.25
 Low-score open jobs (< threshold): 45
 Comment-supplemented open jobs: 20
@@ -11,14 +11,14 @@ Comment-supplemented open jobs: 20
 ## Grade Distribution (open jobs)
 - A: 446
 - B: 290
-- C: 126
+- C: 127
 - D: 57
 - F: 45
 
 ## Missing Field Counts (open jobs)
 - employment_type: 215
 - salary: 181
-- company: 131
+- company: 132
 - responsibilities: 106
 - work_mode: 80
 - location: 68
@@ -27,7 +27,7 @@ Comment-supplemented open jobs: 20
 - title: 1
 
 ## Weak Field Counts (open jobs)
-- salary: 670
+- salary: 671
 - contact: 302
 - responsibilities: 83
 - requirements: 41
@@ -35,7 +35,7 @@ Comment-supplemented open jobs: 20
 - work_mode: 1
 
 ## Risk Flag Counts (open jobs)
-- company-missing: 131
+- company-missing: 132
 - offplatform-contact-only-no-company: 38
 - high-salary-low-detail: 19
 - contact-missing: 12
@@ -43,17 +43,17 @@ Comment-supplemented open jobs: 20
 ## Extraction Observability
 - Low-confidence threshold: 70
 - Total issues: 1
-- Low-confidence issues: 1
+- Low-confidence issues: 0
 - LLM-enriched issues: 0
 - LLM-fallback issues: 1
 
 ## Low-score Label Loop
 - Mode: label-and-comment
-- Event issue: 1415
-- Decision: strong-band-label-missing
-- Reminder band: strong
-- Ensure label: true
-- Add label: true
+- Event issue: 1416
+- Decision: observe-band
+- Reminder band: n/a
+- Ensure label: false
+- Add label: false
 - Remove label: false
 - Schedule reminder: false
 - Posted reminder: false
