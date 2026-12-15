@@ -1,8 +1,115 @@
 {
-  "generated_at": "49448343526",
+  "generated_at": "49492565697",
   "repo": "rebase-network/who-is-hiring",
-  "count": 1284,
+  "count": 1285,
   "jobs": [
+    {
+      "id": 7021239194,
+      "number": 1417,
+      "url": "https://github.com/rebase-network/who-is-hiring/issues/1417",
+      "title": "[remote] MSX公司诚聘 DEX PM 薪 4k-8k/USD",
+      "company": "MSX公司",
+      "location": "remote",
+      "salary": "4k-8k",
+      "salary_min": 4000,
+      "salary_max": 8000,
+      "salary_currency": null,
+      "salary_period": null,
+      "remote": true,
+      "work_mode": "远程",
+      "timezone": "要求：（GMT+8优先，可覆盖核心工作时间，可适应国际分布式团队协作）",
+      "employment_type": "全职",
+      "responsibilities": null,
+      "requirements": "本科及以上学历，金融、经济、数学或计算机等相关专业优先；\n5 年以上产品经理经验，其中 2 年以上 Web3 / 链上产品经验，主导或核心参与过 DEX（Perp DEX 优先）产品设计与落地；\n精通永续合约核心业务逻辑（包括开平仓、保证金体系、资金费率、强平及清结算机制等），熟悉链上交易运作模式；\n了解主流公链及 L2 生态，熟悉智能合约交互逻辑及链上数据分析；\n具备出色的逻辑思维、商业敏锐度与产品 Owner 意识，强自我驱动力与跨团队沟通推进能力。\n有 Perp DEX（如 GMX、Hyperliquid、dYdX 等生态或同类产品）或主流 Web3 钱包交易模块主导经验；\n熟悉美股衍生品或合成资产交易规则，或有过美股交易经验；\n具备传统金融衍生品（如外汇、大宗商品或美股 CFD）或账户抽象（AA 钱包 / 无感交互）产品经验。",
+      "contact_channels": [
+        "@HR_nznz【tg】",
+        "https://msx.com",
+        "contact:@HR_nznz"
+      ],
+      "completeness_score": 83,
+      "completeness_grade": "B",
+      "missing_fields": [
+        "responsibilities"
+      ],
+      "weak_fields": [
+        "salary"
+      ],
+      "risk_flags": [],
+      "score_breakdown": {
+        "title": {
+          "earned": 10,
+          "max": 10,
+          "source": "title"
+        },
+        "company": {
+          "earned": 14,
+          "max": 14,
+          "source": "derived"
+        },
+        "location": {
+          "earned": 9,
+          "max": 9,
+          "source": "derived"
+        },
+        "salary": {
+          "earned": 8,
+          "max": 14,
+          "source": "derived"
+        },
+        "responsibilities": {
+          "earned": 0,
+          "max": 11,
+          "source": "none"
+        },
+        "requirements": {
+          "earned": 9,
+          "max": 9,
+          "source": "body"
+        },
+        "work_mode": {
+          "earned": 5,
+          "max": 5,
+          "source": "body"
+        },
+        "employment_type": {
+          "earned": 4,
+          "max": 4,
+          "source": "body"
+        },
+        "contact_channels": {
+          "earned": 15,
+          "max": 15,
+          "source": "body"
+        },
+        "credibility": {
+          "earned": 9,
+          "max": 9,
+          "source": null
+        }
+      },
+      "field_sources": {
+        "title": "title",
+        "company": "derived",
+        "location": "derived",
+        "salary": "derived",
+        "work_mode": "body",
+        "employment_type": "body",
+        "responsibilities": "none",
+        "requirements": "body",
+        "contact_channels": "body"
+      },
+      "comment_supplemented_fields": [],
+      "decision_value_score": 60,
+      "credibility_score": 9,
+      "state": "open",
+      "labels": [],
+      "created_at": "2026-12-15T07:56:33Z",
+      "updated_at": "2026-12-15T07:56:33Z",
+      "closed_at": null,
+      "rss_updated_at": "2026-12-15T07:56:33.000Z",
+      "summary": "## 公司/团队介绍\n[MSX.com ](https://msx.com)",
+      "author": "0xn0"
+    },
     {
       "id": 7016539693,
       "number": 1416,
