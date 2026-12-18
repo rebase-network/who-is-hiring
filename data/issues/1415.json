@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T09:09:30.273Z",
+  "generated_at": "2026-12-18T02:09:10.843Z",
   "repo": "rebase-network/who-is-hiring",
   "issue_number": 1415,
   "raw_source": {
@@ -138,6 +138,7 @@
     "created_at": "2026-12-14T23:34:06Z",
     "updated_at": "2026-12-15T09:09:07Z",
     "closed_at": "2026-12-15T09:09:07Z",
+    "rss_updated_at": "2026-12-15T09:09:07.000Z",
     "summary": "我们正在寻找优秀的区块链开发工程师加入团队，共同构建下一代 Web3、DeFi 和区块链基础设施项目！",
     "author": "volodymyr42Asse"
   },
@@ -326,22 +327,5 @@
     "decision_value_score": 45,
     "credibility_score": 5
   },
-  "extraction_trace": {
-    "number": 1415,
-    "confidence_score": 56,
-    "low_confidence": true,
-    "confidence_reasons": [
-      "missing-company",
-      "missing-location",
-      "missing-salary"
-    ],
-    "deterministic_conflicts": [],
-    "route": "llm-fallback",
-    "llm_result": "fallback",
-    "llm_attempted": true,
-    "llm_applied": false,
-    "llm_error": "llm-request-failed:fetch failed-batch-1/1",
-    "fallback_reason": "llm-request-failed:fetch failed-batch-1/1",
-    "merged_fields": []
-  }
+  "extraction_trace": null
 }
