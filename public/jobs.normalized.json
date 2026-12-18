@@ -1,8 +1,111 @@
 {
-  "generated_at": "50206984887",
+  "generated_at": "50207445689",
   "repo": "rebase-network/who-is-hiring",
-  "count": 966,
+  "count": 967,
   "jobs": [
+    {
+      "id": 7092708890,
+      "number": 1419,
+      "url": "https://github.com/rebase-network/who-is-hiring/issues/1419",
+      "title": "[远程/香港] 交易所诚聘 C++工程师 薪水 5000-10000 USD/月",
+      "company": "交易所",
+      "location": "远程/香港 远程 / 香港",
+      "salary": "5000-10000 USD/月",
+      "salary_min": 5000,
+      "salary_max": 10000,
+      "salary_currency": "USD",
+      "salary_period": "month",
+      "remote": true,
+      "work_mode": "远程/香港",
+      "timezone": "要求：（GMT+8优先，可覆盖核心工作时间，可适应国际分布式团队协作）",
+      "employment_type": "全职",
+      "responsibilities": "在量化交易、做市业务及金融交易基础设施领域，C++ 一直是核心技术栈之一。\n尤其是在高性能撮合、低延迟行情处理和交易执行等场景中，系统对响应速度、并发处理能力、内存管理及运行稳定性有着极高要求。\nC++ 凭借高性能、精细的内存控制能力及丰富的底层系统开发能力，在核心交易链路中发挥着重要作用。\n核心技术方向\n低延迟交易系统：撮合引擎、订单网关、交易执行\n高性能系统开发：多线程、并发编程、无锁数据结构\n行情与数据处理：Market Data、Order Book、行情接入\nLinux 系统优化：CPU 调优、NUMA、内存管理、性能分析\n网络与基础设施：TCP/UDP、DPDK、RDMA、XDP\n性能分析与优化：Profiling、perf、火焰图、延迟优化",
+      "requirements": "具备扎实 C++ 编程能力，有量化交易、做市商、交易所或高性能互联网系统开发经验的工程师。\n具备低延迟系统设计、Linux 性能调优及复杂并发场景处理经验者优先。",
+      "contact_channels": [
+        "huangdigital096@gmail.com",
+        "email:huangdigital096@gmail.com",
+        "telegram:@nature000111"
+      ],
+      "completeness_score": 100,
+      "completeness_grade": "A",
+      "missing_fields": [],
+      "weak_fields": [],
+      "risk_flags": [],
+      "score_breakdown": {
+        "title": {
+          "earned": 10,
+          "max": 10,
+          "source": "title"
+        },
+        "company": {
+          "earned": 14,
+          "max": 14,
+          "source": "derived"
+        },
+        "location": {
+          "earned": 9,
+          "max": 9,
+          "source": "body"
+        },
+        "salary": {
+          "earned": 14,
+          "max": 14,
+          "source": "derived"
+        },
+        "responsibilities": {
+          "earned": 11,
+          "max": 11,
+          "source": "body"
+        },
+        "requirements": {
+          "earned": 9,
+          "max": 9,
+          "source": "derived"
+        },
+        "work_mode": {
+          "earned": 5,
+          "max": 5,
+          "source": "body"
+        },
+        "employment_type": {
+          "earned": 4,
+          "max": 4,
+          "source": "body"
+        },
+        "contact_channels": {
+          "earned": 15,
+          "max": 15,
+          "source": "body"
+        },
+        "credibility": {
+          "earned": 9,
+          "max": 9,
+          "source": null
+        }
+      },
+      "field_sources": {
+        "title": "title",
+        "company": "derived",
+        "location": "body",
+        "salary": "derived",
+        "work_mode": "body",
+        "employment_type": "body",
+        "responsibilities": "body",
+        "requirements": "derived",
+        "contact_channels": "body"
+      },
+      "comment_supplemented_fields": [],
+      "decision_value_score": 77,
+      "credibility_score": 9,
+      "state": "open",
+      "labels": [],
+      "created_at": "2026-12-18T02:12:07Z",
+      "updated_at": "2026-12-18T02:12:07Z",
+      "closed_at": null,
+      "rss_updated_at": "2026-12-18T02:12:07.000Z",
+      "summary": "## 公司/团队介绍\n成立于2018年，是一家面向全球市场的数字资产衍生品交易平台，主要提供现货交易、永续合约及相关金融产品服务，核心业务聚焦于衍生品交易。",
+      "author": "digital123s"
+    },
     {
       "id": 7092666101,
       "number": 1418,

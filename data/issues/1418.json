@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T02:09:10.843Z",
+  "generated_at": "2026-12-18T02:12:33.645Z",
   "repo": "rebase-network/who-is-hiring",
   "issue_number": 1418,
   "raw_source": {
@@ -116,6 +116,7 @@
     "created_at": "2026-12-18T02:08:47Z",
     "updated_at": "2026-12-18T02:08:47Z",
     "closed_at": null,
+    "rss_updated_at": "2026-12-18T02:08:47.000Z",
     "summary": "## 公司/团队介绍\n专注于多链数据分析与链上交易的 Web3 平台，主要面向活跃的链上交易者，尤其是关注 Meme 代币的用户。 它把行情分析、钱包追踪和交易执行放在同一个界面里：用户可以查看 Solana、Ethereum 等链上的新币和热门代币，追踪特定钱包的买卖动向、查看代币风险提示，也可以直接下单、设置限价单或自动跟单",
     "author": "digital123s"
   },
@@ -304,18 +305,5 @@
     "decision_value_score": 74,
     "credibility_score": 9
   },
-  "extraction_trace": {
-    "number": 1418,
-    "confidence_score": 100,
-    "low_confidence": false,
-    "confidence_reasons": [],
-    "deterministic_conflicts": [],
-    "route": "llm-fallback",
-    "llm_result": "fallback",
-    "llm_attempted": true,
-    "llm_applied": false,
-    "llm_error": "llm-request-failed:fetch failed-batch-1/1",
-    "fallback_reason": "llm-request-failed:fetch failed-batch-1/1",
-    "merged_fields": []
-  }
+  "extraction_trace": null
 }
