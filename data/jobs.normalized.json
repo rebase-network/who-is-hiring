@@ -1,8 +1,117 @@
 {
-  "generated_at": "50207445689",
+  "generated_at": "50615107788",
   "repo": "rebase-network/who-is-hiring",
-  "count": 1287,
+  "count": 1288,
   "jobs": [
+    {
+      "id": 7135517487,
+      "number": 1420,
+      "url": "https://github.com/rebase-network/who-is-hiring/issues/1420",
+      "title": "[Remote/HK/SZ/SG] AI/web3公司诚聘 AI BD总监/硬件行业商务总监/高级服务端（Goalng）/做市系统后端（Goalng）/高级安全工程师/C++低延迟/C++交易系统专家 薪水 HKD/RMB/USD",
+      "company": null,
+      "location": "Remote/HK/SG",
+      "salary": "RMB 50–70K/月 + 回款提成，上不封顶 RMB 50–70K/月 + 回款提成，上不封顶",
+      "salary_min": 50,
+      "salary_max": 70000,
+      "salary_currency": "CNY",
+      "salary_period": "month",
+      "remote": true,
+      "work_mode": "是&否",
+      "timezone": "流动性供给与 Delta 中性对冲。",
+      "employment_type": "全职 Full-Time，Remote（中国或美国） Full-Time，Remote（常驻深圳，可远程） Full-Time｜Onsite – Hong Kong（前期深圳办公，签证办理后 Relocate 香港）｜提供科才签证 Full-Time｜Onsite – Hong Kong（前期深圳办公，签证办理后 Relocate 香港）｜提供科才签证 Full-Time｜Onsite – Singapore｜提供 EP Full-Time，Onsite – Hong Kong（需香港当地/高才/优才背景） Full-Time｜Remote",
+      "responsibilities": "负责全球优质 AI 公司的商务拓展与创始人关系维护，重点对接 AI 项目创始人及市场、增长负责人，推动产品 Launch 与 X（Twitter）推广合作。\n开拓全球 AI 客户资源，推动商务洽谈、合作签约及回款，完成业务拓展目标。\n维护客户长期合作关系，推动首单成交、客户复购及持续业务拓展，并通过 VC、孵化器及创始人社群等渠道挖掘优质项目。\n负责深圳及大湾区出海硬件品牌的客户开拓与决策人关系维护，推动消费电子、智能硬件及 AI 硬件品牌接入公司的 X（Twitter）推广平台。\n对接硬件公司创始人及市场、品牌、投放负责人，推动商务洽谈、合作签约及回款。\n负责客户全周期经营，拓展新品发布、CES 展会、海外众筹及市场推广等合作机会，并通过硬件供应链、孵化器、众筹平台及展会等渠道持续挖掘优质出海项目。\n负责核心服务端系统的架构设计、开发与维护，保障系统在高并发场景下的性能、稳定性及可扩展性。\n针对生产环境中的慢查询、锁竞争、内存占用、任务堆积及 RPC 异常等问题进行分析与优化。\n建设系统监控告警、故障恢复、幂等重试及压力测试机制，持续提升系统可靠性。\n负责做市交易系统核心后端模块的设计与开发，覆盖交易下单、订单管理、撮合及交易执行等核心链路。\n负责交易与对冲引擎建设，实现仓位管理、风险敞口控制、自动对冲及交易策略执行。\n优化交易系统性能与稳定性，完善行情处理、订单状态管理、异常监控及交易风险控制机制。\n负责公司整体信息安全体系建设与持续优化，覆盖 AWS、Kubernetes、IAM、员工账号、研发流程及生产环境安全。\n负责安全监控、威胁检测、漏洞管理及安全事件响应，建设 SIEM、EDR/XDR 等安全防护与告警机制。\n推进 DevSecOps、安全自动化及合规治理，持续识别和降低数字资产业务中的安全风险。\n负责低延迟交易系统核心模块的设计与开发，覆盖行情接入、订单处理、交易执行及相关基础设施。\n优化系统在高频交易场景下的性能，重点解决网络通信、线程调度、内存管理及数据处理延迟等问题。\n参与衍生品交易系统建设，完善订单生命周期管理、交易接口及系统稳定性保障机制。\n负责 Web3 高性能交易系统的 C++ 核心研发与架构优化，覆盖行情接入、订单处理、撮合及风控等完整交易链路。\n参与交易系统核心模块设计与开发，持续优化系统性能、稳定性及低延迟处理能力。\n推动交易系统整体架构优化，保障各核心模块之间的高效协同与稳定运行。",
+      "requirements": "具备 AI 行业客户资源及 To B 商务拓展经验，有全球 AI 项目创始人或核心决策人资源者优先。\n熟悉海外市场营销、GTM、X（Twitter）推广、广告投放或 KOL 营销等业务模式。\n具备较强的商务谈判、客户关系维护及签约回款能力，英语可作为工作语言者优先。\n具备硬件行业客户资源及决策人关系，熟悉深圳及大湾区消费电子、智能硬件或 AI 硬件出海市场。\n熟悉海外 GTM、X（Twitter）推广、广告投放或 KOL 营销，有 CES 参展品牌资源者优先。\n具备较强的商务拓展、客户关系维护、商务谈判及签约回款能力，有出海品牌商务合作经验者优先。\n具备扎实的 Go 开发经验，熟悉 Java、Rust 或 Node.js 等后端技术者优先。\n熟悉高并发系统设计、数据库、缓存、消息队列及 RPC 调用机制，有生产环境性能优化经验。\n熟悉幂等控制、异常重试、故障切换、监控告警及压力测试，具备独立定位和解决复杂生产问题的能力。\n具备扎实的 Go 开发经验，有交易所、做市商或量化交易系统研发背景者优先。\n熟悉交易系统核心流程，了解订单管理、撮合机制、仓位管理、风险敞口及自动对冲等业务。\n熟悉高并发、低延迟系统设计，有交易执行、对冲引擎、撮合系统或交易风控模块开发经验者优先。\n具备 Crypto 行业安全实战经验，熟悉交易所、钱包或区块链相关业务的安全风险。\n熟悉 AWS、Kubernetes、IAM、SIEM、EDR/XDR 等安全体系，具备威胁检测、事件响应及安全架构建设能力。\n熟悉 DevSecOps、安全自动化及安全合规治理，具备独立推动安全项目落地的能力。\n具备 2–7 年 C++ 开发经验，有低延迟交易系统、HFT、做市系统或交易所相关研发经验。\n熟悉 Linux、多线程、网络编程及衍生品交易生命周期，具备较强的系统性能分析与优化能力。\n熟悉 NUMA、Lock-free、DPDK/RDMA 等底层优化技术，或具备 OMS、交易所 API、行情及订单系统开发经验者优先。\n精通 C++11/14/17，熟悉 Linux、多线程、网络编程及底层系统性能优化。\n具备低延迟、高性能交易系统研发经验，熟悉行情处理、订单管理、撮合及交易风控等核心业务。\n必须具备交易所完整交易系统的研发经验，能够覆盖多个核心模块及整体交易链路，而非仅负责撮合引擎、柜台等单一模块。\n工作环境\n弹性工作，非常扁平，典型工程师文化氛围，稳定性高。\nPosition 二：BD Director｜硬件行业商务拓展总监（深圳）\nJob Type: Full-Time，Remote（常驻深圳，可远程）\nSalary: RMB 50–70K/月 + 回款提成，上不封顶\nPosition 三：高级服务端开发工程师（Golang 工程师）\nJob Type: Full-Time｜Onsite – Hong Kong（前期深圳办公，签证办理后 Relocate 香港）｜提供科才签证\n学历要求： 985/211/C9 院校计算机相关专业本科及以上\nPosition 四：做市系统后端开发工程师（交易/对冲/撮合引擎，Golang 工程师）\nPosition 五：高级安全工程师（Senior Security Engineer）\nJob Type: Full-Time｜Onsite – Singapore｜提供 EP\nPosition 六：C++ 低延迟交易系统工程师\nJob Type: Full-Time，Onsite – Hong Kong（需香港当地/高才/优才背景）\nPosition 七：C++ 交易系统专家（C++ Trading System Expert）\nJob Type: Full-Time｜Remote",
+      "contact_channels": [
+        "justinxu268@gmail.com",
+        "email:justinxu268@gmail.com",
+        "x"
+      ],
+      "completeness_score": 80,
+      "completeness_grade": "B",
+      "missing_fields": [
+        "company"
+      ],
+      "weak_fields": [
+        "salary"
+      ],
+      "risk_flags": [
+        "company-missing"
+      ],
+      "score_breakdown": {
+        "title": {
+          "earned": 10,
+          "max": 10,
+          "source": "title"
+        },
+        "company": {
+          "earned": 0,
+          "max": 14,
+          "source": "none"
+        },
+        "location": {
+          "earned": 9,
+          "max": 9,
+          "source": "body"
+        },
+        "salary": {
+          "earned": 12,
+          "max": 14,
+          "source": "body"
+        },
+        "responsibilities": {
+          "earned": 11,
+          "max": 11,
+          "source": "body"
+        },
+        "requirements": {
+          "earned": 9,
+          "max": 9,
+          "source": "body"
+        },
+        "work_mode": {
+          "earned": 5,
+          "max": 5,
+          "source": "body"
+        },
+        "employment_type": {
+          "earned": 4,
+          "max": 4,
+          "source": "body"
+        },
+        "contact_channels": {
+          "earned": 15,
+          "max": 15,
+          "source": "body"
+        },
+        "credibility": {
+          "earned": 5,
+          "max": 9,
+          "source": null
+        }
+      },
+      "field_sources": {
+        "title": "title",
+        "company": "none",
+        "location": "body",
+        "salary": "body",
+        "work_mode": "body",
+        "employment_type": "body",
+        "responsibilities": "body",
+        "requirements": "body",
+        "contact_channels": "body"
+      },
+      "comment_supplemented_fields": [],
+      "decision_value_score": 75,
+      "credibility_score": 5,
+      "state": "open",
+      "labels": [],
+      "created_at": "2026-12-20T10:45:48Z",
+      "updated_at": "2026-12-20T10:45:48Z",
+      "closed_at": null,
+      "rss_updated_at": "2026-12-20T10:45:48.000Z",
+      "summary": "公司/团队介绍\n将人工智能深度融入去中心化交易协议，为机构与零售用户提供现货、高杠杆永续/交割合约及美式/欧式期权等结构化产品。团队远程优先，办公室覆盖香港、新加坡、加拿大、欧盟及北美，成员兼具投行、高频做市、量化对冲、FAANG 及区块链底层研发背景，依托全球低延迟交易设施与 AI 风控引擎，实现 7×24 小时跨时区流动性供给与 Delta 中性对冲。",
+      "author": "JTX-8"
+    },
     {
       "id": 7092708890,
       "number": 1419,

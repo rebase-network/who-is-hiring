@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T02:12:33.645Z",
+  "generated_at": "2026-12-20T10:46:11.480Z",
   "repo": "rebase-network/who-is-hiring",
   "issue_number": 1419,
   "raw_source": {
@@ -114,6 +114,7 @@
     "created_at": "2026-12-18T02:12:07Z",
     "updated_at": "2026-12-18T02:12:07Z",
     "closed_at": null,
+    "rss_updated_at": "2026-12-18T02:12:07.000Z",
     "summary": "## 公司/团队介绍\n成立于2018年，是一家面向全球市场的数字资产衍生品交易平台，主要提供现货交易、永续合约及相关金融产品服务，核心业务聚焦于衍生品交易。",
     "author": "digital123s"
   },
@@ -309,22 +310,5 @@
     "decision_value_score": 77,
     "credibility_score": 9
   },
-  "extraction_trace": {
-    "number": 1419,
-    "confidence_score": 86,
-    "low_confidence": false,
-    "confidence_reasons": [
-      "conflicting-location-signals"
-    ],
-    "deterministic_conflicts": [
-      "location-multiple-labeled-values"
-    ],
-    "route": "llm-fallback",
-    "llm_result": "fallback",
-    "llm_attempted": true,
-    "llm_applied": false,
-    "llm_error": "llm-request-failed:fetch failed-batch-1/1",
-    "fallback_reason": "llm-request-failed:fetch failed-batch-1/1",
-    "merged_fields": []
-  }
+  "extraction_trace": null
 }

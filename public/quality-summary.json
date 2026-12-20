@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-18T02:12:35.080Z",
+  "generated_at": "2026-12-20T10:46:12.583Z",
   "totals": {
-    "all_jobs": 1287,
-    "open_jobs": 967,
+    "all_jobs": 1288,
+    "open_jobs": 968,
     "average_score_open": 85.38,
-    "average_decision_value_open": 65.06,
+    "average_decision_value_open": 65.07,
     "average_credibility_open": 8.25,
     "low_score_open": 44,
     "comment_supplemented_open": 20
   },
   "grade_distribution_open": {
     "A": 448,
-    "B": 291,
+    "B": 292,
     "C": 127,
     "D": 57,
     "F": 44
@@ -19,7 +19,7 @@
   "missing_field_counts_open": {
     "employment_type": 214,
     "salary": 180,
-    "company": 131,
+    "company": 132,
     "responsibilities": 107,
     "work_mode": 79,
     "location": 67,
@@ -28,7 +28,7 @@
     "title": 1
   },
   "weak_field_counts_open": {
-    "salary": 672,
+    "salary": 673,
     "contact": 302,
     "responsibilities": 83,
     "requirements": 42,
@@ -36,7 +36,7 @@
     "work_mode": 1
   },
   "risk_flag_counts_open": {
-    "company-missing": 131,
+    "company-missing": 132,
     "offplatform-contact-only-no-company": 38,
     "high-salary-low-detail": 19,
     "contact-missing": 12
@@ -451,15 +451,13 @@
     "llm_fallback_issues": 1,
     "per_issue": [
       {
-        "number": 1419,
-        "confidence_score": 86,
+        "number": 1420,
+        "confidence_score": 82,
         "low_confidence": false,
         "confidence_reasons": [
-          "conflicting-location-signals"
+          "missing-company"
         ],
-        "deterministic_conflicts": [
-          "location-multiple-labeled-values"
-        ],
+        "deterministic_conflicts": [],
         "route": "llm-fallback",
         "llm_result": "fallback",
         "llm_attempted": true,
@@ -472,7 +470,7 @@
   },
   "low_score_label_loop": {
     "mode": "label-and-comment",
-    "issue_number": 1419,
+    "issue_number": 1420,
     "decision_reason": "score-above-threshold",
     "reminder_band": null,
     "should_ensure_label": false,
