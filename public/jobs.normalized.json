@@ -1,8 +1,111 @@
 {
-  "generated_at": "51009811823",
+  "generated_at": "51026474138",
   "repo": "rebase-network/who-is-hiring",
-  "count": 969,
+  "count": 970,
   "jobs": [
+    {
+      "id": 7180830002,
+      "number": 1422,
+      "url": "https://github.com/rebase-network/who-is-hiring/issues/1422",
+      "title": "[上海/全职] HeyBondio 诚聘 海外电商销售（AI硬件出海）",
+      "company": "HeyBondio",
+      "location": "上海徐汇模速空间",
+      "salary": null,
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": null,
+      "salary_period": null,
+      "remote": true,
+      "work_mode": "坐班",
+      "timezone": null,
+      "employment_type": "全职",
+      "responsibilities": "美国独立站运营、产品定价、销售转化及业绩增长\n跨境收款、资金结算、退款及交易风险管理\n国际物流、海外仓搭建及第三方服务商管理\n订单履约、库存管理、退换货及海外售后\n销售数据分析、经营成本及利润优化\n英语可作为工作语言，能独立与海外用户及服务商沟通\n愿意主动学习和使用 AI 工具，持续提升工作效率",
+      "requirements": "有 AI 硬件、智能穿戴、消费电子等产品出海经验\n有从 0 到 1 搭建海外独立站销售及履约体系的经历\n有美国海外仓、跨境物流及支付服务商资源\n有 Kickstarter、Indiegogo 等海外众筹项目交付经验\n我们提供\n全员 AI 工作流，AI 工具开放使用，Token 自由\n扁平小团队，决策快，直接与创始人沟通协作\n充分的业务自主权，完整参与 AI 硬件从产品到北美市场的商业化过程\n五险一金、周末双休、弹性工作时间\n薪资面议，有竞争力\n投递方式\nwenting.li@heybondio.ai（标题注明“Rebase+海外电商销售+姓名”）\n请附简历，并简单介绍过往负责的产品、目标市场、销售规模，以及在跨境收款、仓储物流和订单交付等环节中实际负责的工作。",
+      "contact_channels": [
+        "email:wenting.li@heybondio.ai"
+      ],
+      "completeness_score": 86,
+      "completeness_grade": "B",
+      "missing_fields": [
+        "salary"
+      ],
+      "weak_fields": [],
+      "risk_flags": [],
+      "score_breakdown": {
+        "title": {
+          "earned": 10,
+          "max": 10,
+          "source": "title"
+        },
+        "company": {
+          "earned": 14,
+          "max": 14,
+          "source": "derived"
+        },
+        "location": {
+          "earned": 9,
+          "max": 9,
+          "source": "derived"
+        },
+        "salary": {
+          "earned": 0,
+          "max": 14,
+          "source": "none"
+        },
+        "responsibilities": {
+          "earned": 11,
+          "max": 11,
+          "source": "body"
+        },
+        "requirements": {
+          "earned": 9,
+          "max": 9,
+          "source": "body"
+        },
+        "work_mode": {
+          "earned": 5,
+          "max": 5,
+          "source": "derived"
+        },
+        "employment_type": {
+          "earned": 4,
+          "max": 4,
+          "source": "derived"
+        },
+        "contact_channels": {
+          "earned": 15,
+          "max": 15,
+          "source": "body"
+        },
+        "credibility": {
+          "earned": 9,
+          "max": 9,
+          "source": null
+        }
+      },
+      "field_sources": {
+        "title": "title",
+        "company": "derived",
+        "location": "derived",
+        "salary": "none",
+        "work_mode": "derived",
+        "employment_type": "derived",
+        "responsibilities": "body",
+        "requirements": "body",
+        "contact_channels": "body"
+      },
+      "comment_supplemented_fields": [],
+      "decision_value_score": 63,
+      "credibility_score": 9,
+      "state": "open",
+      "labels": [],
+      "created_at": "2026-12-22T09:49:21Z",
+      "updated_at": "2026-12-22T09:49:21Z",
+      "closed_at": null,
+      "rss_updated_at": "2026-12-22T09:49:21.000Z",
+      "summary": "团队介绍\nHeyBondio——面向北美家庭的 AI 情感陪伴硬件，已完成千万级种子轮融资。海外官方账号（Ins/TikTok/Facebook）上线数月总播放 3,485 万+、粉丝 1.1 万+，主力受众为美国 40-65 岁家庭用户。团队 Base 上海徐汇模速空间，全员重度使用 ChatGPT/Claude/Grok 工作。",
+      "author": "heybondio"
+    },
     {
       "id": 7178887575,
       "number": 1421,
