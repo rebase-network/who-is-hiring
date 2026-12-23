@@ -1,5 +1,5 @@
 {
-  "generated_at": "51240361542",
+  "generated_at": "51241359340",
   "repo": "rebase-network/who-is-hiring",
   "count": 972,
   "jobs": [
@@ -7,13 +7,13 @@
       "id": 7205045574,
       "number": 1424,
       "url": "https://github.com/rebase-network/who-is-hiring/issues/1424",
-      "title": "[Remote]   AI/web3公司  诚聘   资深 C++ 交易系统专家/架构师",
+      "title": "[Remote]   AI/web3公司  诚聘   资深 C++ 交易系统专家/架构师   薪水RMB/USD",
       "company": null,
       "location": "Remote",
-      "salary": null,
+      "salary": "RMB/USD",
       "salary_min": null,
       "salary_max": null,
-      "salary_currency": null,
+      "salary_currency": "USD",
       "salary_period": null,
       "remote": true,
       "work_mode": "远程",
@@ -25,13 +25,14 @@
         "justinxu268@gmail.com",
         "email:justinxu268@gmail.com"
       ],
-      "completeness_score": 68,
-      "completeness_grade": "D",
+      "completeness_score": 72,
+      "completeness_grade": "C",
       "missing_fields": [
-        "company",
+        "company"
+      ],
+      "weak_fields": [
         "salary"
       ],
-      "weak_fields": [],
       "risk_flags": [
         "company-missing"
       ],
@@ -52,9 +53,9 @@
           "source": "body"
         },
         "salary": {
-          "earned": 0,
+          "earned": 4,
           "max": 14,
-          "source": "none"
+          "source": "derived"
         },
         "responsibilities": {
           "earned": 11,
@@ -91,7 +92,7 @@
         "title": "title",
         "company": "none",
         "location": "body",
-        "salary": "none",
+        "salary": "derived",
         "work_mode": "body",
         "employment_type": "body",
         "responsibilities": "body",
@@ -99,14 +100,16 @@
         "contact_channels": "body"
       },
       "comment_supplemented_fields": [],
-      "decision_value_score": 63,
+      "decision_value_score": 67,
       "credibility_score": 5,
       "state": "open",
-      "labels": [],
+      "labels": [
+        "needs-info"
+      ],
       "created_at": "2026-12-23T03:43:56Z",
-      "updated_at": "2026-12-23T03:43:56Z",
+      "updated_at": "2026-12-23T03:50:30Z",
       "closed_at": null,
-      "rss_updated_at": "2026-12-23T03:43:56.000Z",
+      "rss_updated_at": "2026-12-23T03:50:30.000Z",
       "summary": "公司/团队介绍\n将人工智能深度融入去中心化交易协议，为机构与零售用户提供现货、高杠杆永续/交割合约及美式/欧式期权等结构化产品。团队远程优先，办公室覆盖香港、新加坡、加拿大、欧盟及北美，成员兼具投行、高频做市、量化对冲、FAANG 及区块链底层研发背景，依托全球低延迟交易设施与 AI 风控引擎，实现 7×24 小时跨时区流动性供给与 Delta 中性对冲。",
       "author": "JTX-8"
     },
