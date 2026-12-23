@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-23T03:52:22.514Z",
+  "generated_at": "2026-12-23T08:40:32.173Z",
   "totals": {
-    "all_jobs": 1292,
-    "open_jobs": 971,
-    "average_score_open": 85.36,
-    "average_decision_value_open": 65.04,
+    "all_jobs": 1293,
+    "open_jobs": 972,
+    "average_score_open": 85.35,
+    "average_decision_value_open": 65.03,
     "average_credibility_open": 8.25,
     "low_score_open": 44,
     "comment_supplemented_open": 20
@@ -12,18 +12,18 @@
   "grade_distribution_open": {
     "A": 448,
     "B": 294,
-    "C": 128,
+    "C": 129,
     "D": 57,
     "F": 44
   },
   "missing_field_counts_open": {
     "employment_type": 216,
-    "salary": 181,
+    "salary": 182,
     "company": 132,
     "responsibilities": 108,
     "work_mode": 79,
     "location": 68,
-    "requirements": 53,
+    "requirements": 54,
     "contact": 12,
     "title": 1
   },
@@ -446,21 +446,19 @@
   "extraction_observability": {
     "low_confidence_threshold": 70,
     "total_issues": 1,
-    "low_confidence_issues": 1,
+    "low_confidence_issues": 0,
     "llm_enriched_issues": 0,
     "llm_fallback_issues": 1,
     "per_issue": [
       {
-        "number": 1424,
-        "confidence_score": 64,
-        "low_confidence": true,
+        "number": 1426,
+        "confidence_score": 80,
+        "low_confidence": false,
         "confidence_reasons": [
-          "missing-company",
-          "conflicting-salary-signals"
+          "missing-salary",
+          "missing-requirements"
         ],
-        "deterministic_conflicts": [
-          "salary-multi-currency:CNY,USD"
-        ],
+        "deterministic_conflicts": [],
         "route": "llm-fallback",
         "llm_result": "fallback",
         "llm_attempted": true,
@@ -473,8 +471,8 @@
   },
   "low_score_label_loop": {
     "mode": "label-and-comment",
-    "issue_number": 1424,
-    "decision_reason": "issue-closed",
+    "issue_number": 1426,
+    "decision_reason": "observe-band",
     "reminder_band": null,
     "should_ensure_label": false,
     "should_add_label": false,

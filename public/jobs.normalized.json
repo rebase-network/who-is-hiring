@@ -1,8 +1,114 @@
 {
-  "generated_at": "51241578407",
+  "generated_at": "51288923304",
   "repo": "rebase-network/who-is-hiring",
-  "count": 971,
+  "count": 972,
   "jobs": [
+    {
+      "id": 7210636030,
+      "number": 1426,
+      "url": "https://github.com/rebase-network/who-is-hiring/issues/1426",
+      "title": "[remote] 交易所诚聘大数据架构师/首席数据架构师",
+      "company": "交易所",
+      "location": "远程",
+      "salary": null,
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": null,
+      "salary_period": null,
+      "remote": true,
+      "work_mode": "远程",
+      "timezone": "要求：（GMT+8优先，可覆盖核心工作时间，可适应国际分布式团队协作）",
+      "employment_type": "全职",
+      "responsibilities": "核心岗位职责\n1.负责公司大数据平台整体架构的规划、设计、落地，主导数据采集、集成同步、存储建模、数据服务、数据治理全链路体系升级与优化，结合业务需求输出可落地的技术方案，保障平台高可用、高性能、可扩展运行。\n2.统筹大数据与AI能力的融合落地，基于大模型、多模态数据处理等技术方向，设计适配AI训练、推理场景的数据资产体系，支撑AI应用在智能客服、行业数智化解决方案等业务中的落地交付。\n3.主导核心技术攻关，解决PB级异构多模态数据治理、大规模分布式计算、高并发数据服务等场景下的技术难题，持续优化平台性能，控制算力与存储成本，提升整体数据资产价值。\n4.负责技术团队的能力规划设，推动团队技术能力持续迭代。\n5.跟进大数据、AI领域前沿技术动态，探索新技术在公司业务场景中的落地可能性，沉淀可复用的技术组件与行业解决方案，构建公司在数据基建领域的技术壁垒。\n岗位任职要求\n1.5年以上大数据平台架构设计与落地经验，至少2年以上AI相关项目实践经验，有大模型数据基建、多模态数据治理相关经验者优先。\n2.精通Hadoop、Spark、Hive、Flink、Kafka、Elasticsearch等主流大数据生态组件的原理与源码，具备PB级以上大规模集群的调优与运维经验，熟悉Doris、Druid等OLAP引擎的架构设计。\n3.熟练掌握Java/Scala/Python至少两门开发语言，具备扎实的系统设计功底，对分布式系统、高并发架构有深入理解，有AI数据平台、数据中台类项目从0到1搭建经验者优先。\n4.具备良好的跨团队协同能力，能够独立制定团队技术发展路线，推动技术规范落地。\n5.对数据价值有敏锐的判断力，能够结合业务场景完成数据资产的规划与治理，支撑AI应用与业务场景的深度融合。\n6.具备较强的问题攻关能力与责任心，大型互联网公司大数据架构相关工作经验者优先。",
+      "requirements": null,
+      "contact_channels": [
+        "taylor_tu2022@163.com",
+        "email:taylor_tu2022@163.com",
+        "telegram:@TaylorTu"
+      ],
+      "completeness_score": 77,
+      "completeness_grade": "C",
+      "missing_fields": [
+        "salary",
+        "requirements"
+      ],
+      "weak_fields": [],
+      "risk_flags": [],
+      "score_breakdown": {
+        "title": {
+          "earned": 10,
+          "max": 10,
+          "source": "title"
+        },
+        "company": {
+          "earned": 14,
+          "max": 14,
+          "source": "derived"
+        },
+        "location": {
+          "earned": 9,
+          "max": 9,
+          "source": "body"
+        },
+        "salary": {
+          "earned": 0,
+          "max": 14,
+          "source": "none"
+        },
+        "responsibilities": {
+          "earned": 11,
+          "max": 11,
+          "source": "body"
+        },
+        "requirements": {
+          "earned": 0,
+          "max": 9,
+          "source": "none"
+        },
+        "work_mode": {
+          "earned": 5,
+          "max": 5,
+          "source": "body"
+        },
+        "employment_type": {
+          "earned": 4,
+          "max": 4,
+          "source": "body"
+        },
+        "contact_channels": {
+          "earned": 15,
+          "max": 15,
+          "source": "body"
+        },
+        "credibility": {
+          "earned": 9,
+          "max": 9,
+          "source": null
+        }
+      },
+      "field_sources": {
+        "title": "title",
+        "company": "derived",
+        "location": "body",
+        "salary": "none",
+        "work_mode": "body",
+        "employment_type": "body",
+        "responsibilities": "body",
+        "requirements": "none",
+        "contact_channels": "body"
+      },
+      "comment_supplemented_fields": [],
+      "decision_value_score": 54,
+      "credibility_score": 9,
+      "state": "open",
+      "labels": [],
+      "created_at": "2026-12-23T08:40:04Z",
+      "updated_at": "2026-12-23T08:40:04Z",
+      "closed_at": null,
+      "rss_updated_at": "2026-12-23T08:40:04.000Z",
+      "summary": "注：最近发现有很多骗子来发布职位，给申请人造成了严重损失。为了保证申请人的安全，我们希望招聘方发布职位的时候提供必要的证明自己真实项目和身份的信息，比如公司网址，带有公司域名作为后缀的邮箱等。如果公司和职位描述比较模糊，只留了 telegram 和其它邮箱，**或者我们怀疑有诈骗倾向的**，我们会直接关闭职位，不做过多的解释。",
+      "author": "Taylor97111"
+    },
     {
       "id": 7203539417,
       "number": 1423,
