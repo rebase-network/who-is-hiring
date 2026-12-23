@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-22T09:51:03.736Z",
+  "generated_at": "2026-12-23T02:19:14.333Z",
   "totals": {
-    "all_jobs": 1290,
-    "open_jobs": 970,
-    "average_score_open": 85.38,
-    "average_decision_value_open": 65.06,
+    "all_jobs": 1291,
+    "open_jobs": 971,
+    "average_score_open": 85.36,
+    "average_decision_value_open": 65.04,
     "average_credibility_open": 8.25,
     "low_score_open": 44,
     "comment_supplemented_open": 20
@@ -12,23 +12,23 @@
   "grade_distribution_open": {
     "A": 448,
     "B": 294,
-    "C": 127,
+    "C": 128,
     "D": 57,
     "F": 44
   },
   "missing_field_counts_open": {
-    "employment_type": 215,
+    "employment_type": 216,
     "salary": 181,
     "company": 132,
-    "responsibilities": 107,
+    "responsibilities": 108,
     "work_mode": 79,
     "location": 68,
-    "requirements": 52,
+    "requirements": 53,
     "contact": 12,
     "title": 1
   },
   "weak_field_counts_open": {
-    "salary": 674,
+    "salary": 675,
     "contact": 302,
     "responsibilities": 83,
     "requirements": 42,
@@ -38,7 +38,7 @@
   "risk_flag_counts_open": {
     "company-missing": 132,
     "offplatform-contact-only-no-company": 38,
-    "high-salary-low-detail": 19,
+    "high-salary-low-detail": 20,
     "contact-missing": 12
   },
   "low_score_examples": [
@@ -451,11 +451,12 @@
     "llm_fallback_issues": 1,
     "per_issue": [
       {
-        "number": 1422,
-        "confidence_score": 88,
+        "number": 1423,
+        "confidence_score": 82,
         "low_confidence": false,
         "confidence_reasons": [
-          "missing-salary"
+          "missing-responsibilities",
+          "missing-requirements"
         ],
         "deterministic_conflicts": [],
         "route": "llm-fallback",
@@ -470,8 +471,8 @@
   },
   "low_score_label_loop": {
     "mode": "label-and-comment",
-    "issue_number": 1422,
-    "decision_reason": "score-above-threshold",
+    "issue_number": 1423,
+    "decision_reason": "observe-band",
     "reminder_band": null,
     "should_ensure_label": false,
     "should_add_label": false,

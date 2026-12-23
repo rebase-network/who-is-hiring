@@ -1,8 +1,119 @@
 {
-  "generated_at": "51026700724",
+  "generated_at": "51226795807",
   "repo": "rebase-network/who-is-hiring",
-  "count": 970,
+  "count": 971,
   "jobs": [
+    {
+      "id": 7203539417,
+      "number": 1423,
+      "url": "https://github.com/rebase-network/who-is-hiring/issues/1423",
+      "title": "东南亚上市游戏公司招聘产品（40-70K RMB）技术（40-70k RMB） 运营及管理职能薪资开放 支持香港，日本，菲律宾马尼拉办公",
+      "company": "东南亚上市游戏公司",
+      "location": "工作地点包括菲律宾·马尼拉、中国香港、日本（公司提供工签",
+      "salary": "40-70K RMB",
+      "salary_min": 40,
+      "salary_max": 70000,
+      "salary_currency": "CNY",
+      "salary_period": null,
+      "remote": true,
+      "work_mode": "线下",
+      "timezone": null,
+      "employment_type": null,
+      "responsibilities": null,
+      "requirements": null,
+      "contact_channels": [
+        "email:slash.zhang@kktalent.cn",
+        "telegram:@henghengjijiji",
+        "wechat:zy62546760"
+      ],
+      "completeness_score": 70,
+      "completeness_grade": "C",
+      "missing_fields": [
+        "responsibilities",
+        "requirements",
+        "employment_type"
+      ],
+      "weak_fields": [
+        "salary"
+      ],
+      "risk_flags": [
+        "high-salary-low-detail"
+      ],
+      "score_breakdown": {
+        "title": {
+          "earned": 10,
+          "max": 10,
+          "source": "title"
+        },
+        "company": {
+          "earned": 14,
+          "max": 14,
+          "source": "derived"
+        },
+        "location": {
+          "earned": 9,
+          "max": 9,
+          "source": "derived"
+        },
+        "salary": {
+          "earned": 10,
+          "max": 14,
+          "source": "derived"
+        },
+        "responsibilities": {
+          "earned": 0,
+          "max": 11,
+          "source": "none"
+        },
+        "requirements": {
+          "earned": 0,
+          "max": 9,
+          "source": "none"
+        },
+        "work_mode": {
+          "earned": 5,
+          "max": 5,
+          "source": "derived"
+        },
+        "employment_type": {
+          "earned": 0,
+          "max": 4,
+          "source": "none"
+        },
+        "contact_channels": {
+          "earned": 15,
+          "max": 15,
+          "source": "body"
+        },
+        "credibility": {
+          "earned": 7,
+          "max": 9,
+          "source": null
+        }
+      },
+      "field_sources": {
+        "title": "title",
+        "company": "derived",
+        "location": "derived",
+        "salary": "derived",
+        "work_mode": "derived",
+        "employment_type": "none",
+        "responsibilities": "none",
+        "requirements": "none",
+        "contact_channels": "body"
+      },
+      "comment_supplemented_fields": [],
+      "decision_value_score": 49,
+      "credibility_score": 7,
+      "state": "open",
+      "labels": [],
+      "created_at": "2026-12-23T02:18:44Z",
+      "updated_at": "2026-12-23T02:18:44Z",
+      "closed_at": null,
+      "rss_updated_at": "2026-12-23T02:18:44.000Z",
+      "summary": "公司/团队介绍\n总部位于菲律宾的上市数字娱乐科技集团，业务覆盖线上娱乐平台、游戏产品、用户增长、会员运营及线上线下娱乐场景协同。团队分布在菲律宾、中国香港、日本等地区，多数岗位需要普通话和英语协作。\n薪资福利待遇\n具体薪资、奖金、合同主体、签证及外派政策以面试沟通和正式 Offer 为准；完整 JD 可私信获取。\n地点\n工作地点包括菲律宾·马尼拉、中国香港、日本（公司提供工签），部分岗位支持多地选择或远程协作，最终以具体岗位沟通为准。\n联系方式：\nTelegram：@henghengjijiji    WeChat：zy62546760    Email：[slash.zhang@kktalent.cn]\n岗位\n日本\nSenior Java Developer / Java 高级开发工程师\nBackend Architect / Java 后端架构师\n中国香港\n算法工程师\n数值策划 / M",
+      "author": "poison6760"
+    },
     {
       "id": 7180830002,
       "number": 1422,
