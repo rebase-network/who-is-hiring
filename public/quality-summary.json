@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-25T04:13:04.793Z",
+  "generated_at": "2026-12-25T04:46:46.173Z",
   "totals": {
     "all_jobs": 1294,
-    "open_jobs": 972,
-    "average_score_open": 85.35,
-    "average_decision_value_open": 65.03,
+    "open_jobs": 971,
+    "average_score_open": 85.39,
+    "average_decision_value_open": 65.06,
     "average_credibility_open": 8.25,
-    "low_score_open": 43,
+    "low_score_open": 42,
     "comment_supplemented_open": 20
   },
   "grade_distribution_open": {
@@ -14,16 +14,16 @@
     "B": 294,
     "C": 129,
     "D": 58,
-    "F": 43
+    "F": 42
   },
   "missing_field_counts_open": {
     "employment_type": 217,
-    "salary": 182,
-    "company": 132,
-    "responsibilities": 107,
+    "salary": 181,
+    "company": 131,
+    "responsibilities": 106,
     "work_mode": 79,
     "location": 69,
-    "requirements": 53,
+    "requirements": 52,
     "contact": 12,
     "title": 1
   },
@@ -36,7 +36,7 @@
     "work_mode": 1
   },
   "risk_flag_counts_open": {
-    "company-missing": 132,
+    "company-missing": 131,
     "offplatform-contact-only-no-company": 39,
     "high-salary-low-detail": 19,
     "contact-missing": 12
@@ -97,23 +97,6 @@
       "risk_flags": [
         "company-missing",
         "offplatform-contact-only-no-company"
-      ],
-      "labels": []
-    },
-    {
-      "number": 1339,
-      "title": "[远程] Top5 交易所招产品经理 / 风控策略 / UI·UX 设计 / 数据分析 薪资面议",
-      "score": 48,
-      "grade": "F",
-      "missing_fields": [
-        "company",
-        "salary",
-        "responsibilities",
-        "requirements"
-      ],
-      "weak_fields": [],
-      "risk_flags": [
-        "company-missing"
       ],
       "labels": []
     },
@@ -445,6 +428,24 @@
         "offplatform-contact-only-no-company"
       ],
       "labels": []
+    },
+    {
+      "number": 977,
+      "title": "[远程] L2 Infra 公司诚聘后端工程师_薪资可谈",
+      "score": 43,
+      "grade": "F",
+      "missing_fields": [
+        "salary",
+        "responsibilities",
+        "requirements",
+        "employment_type",
+        "contact"
+      ],
+      "weak_fields": [],
+      "risk_flags": [
+        "contact-missing"
+      ],
+      "labels": []
     }
   ],
   "extraction_observability": {
@@ -455,11 +456,12 @@
     "llm_fallback_issues": 1,
     "per_issue": [
       {
-        "number": 1337,
-        "confidence_score": 64,
+        "number": 1339,
+        "confidence_score": 52,
         "low_confidence": true,
         "confidence_reasons": [
           "missing-company",
+          "missing-salary",
           "missing-responsibilities",
           "missing-requirements"
         ],
@@ -476,7 +478,7 @@
   },
   "low_score_label_loop": {
     "mode": "label-and-comment",
-    "issue_number": 1337,
+    "issue_number": 1339,
     "decision_reason": "issue-closed",
     "reminder_band": null,
     "should_ensure_label": false,
