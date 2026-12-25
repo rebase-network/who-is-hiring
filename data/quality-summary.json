@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T04:25:40.514Z",
+  "generated_at": "2026-12-25T04:13:04.793Z",
   "totals": {
     "all_jobs": 1294,
-    "open_jobs": 973,
-    "average_score_open": 85.32,
-    "average_decision_value_open": 65.02,
-    "average_credibility_open": 8.24,
-    "low_score_open": 44,
+    "open_jobs": 972,
+    "average_score_open": 85.35,
+    "average_decision_value_open": 65.03,
+    "average_credibility_open": 8.25,
+    "low_score_open": 43,
     "comment_supplemented_open": 20
   },
   "grade_distribution_open": {
@@ -14,21 +14,21 @@
     "B": 294,
     "C": 129,
     "D": 58,
-    "F": 44
+    "F": 43
   },
   "missing_field_counts_open": {
     "employment_type": 217,
     "salary": 182,
-    "company": 133,
-    "responsibilities": 108,
+    "company": 132,
+    "responsibilities": 107,
     "work_mode": 79,
     "location": 69,
-    "requirements": 54,
+    "requirements": 53,
     "contact": 12,
     "title": 1
   },
   "weak_field_counts_open": {
-    "salary": 676,
+    "salary": 675,
     "contact": 303,
     "responsibilities": 83,
     "requirements": 42,
@@ -36,9 +36,9 @@
     "work_mode": 1
   },
   "risk_flag_counts_open": {
-    "company-missing": 133,
+    "company-missing": 132,
     "offplatform-contact-only-no-company": 39,
-    "high-salary-low-detail": 20,
+    "high-salary-low-detail": 19,
     "contact-missing": 12
   },
   "low_score_examples": [
@@ -114,25 +114,6 @@
       "weak_fields": [],
       "risk_flags": [
         "company-missing"
-      ],
-      "labels": []
-    },
-    {
-      "number": 1337,
-      "title": "[远程] Top5 交易所招后端 / Web3 / 智能合约 / 交易系统 / AI Agent 25K-50K RMB/月",
-      "score": 56,
-      "grade": "F",
-      "missing_fields": [
-        "company",
-        "responsibilities",
-        "requirements"
-      ],
-      "weak_fields": [
-        "salary"
-      ],
-      "risk_flags": [
-        "company-missing",
-        "high-salary-low-detail"
       ],
       "labels": []
     },
@@ -441,6 +422,29 @@
       "labels": [
         "needs-info"
       ]
+    },
+    {
+      "number": 1050,
+      "title": "Looking For React.js + Blockchain Developers To Build Web3 Gaming Site",
+      "score": 39,
+      "grade": "F",
+      "missing_fields": [
+        "company",
+        "location",
+        "salary",
+        "work_mode",
+        "employment_type"
+      ],
+      "weak_fields": [
+        "responsibilities",
+        "requirements",
+        "contact"
+      ],
+      "risk_flags": [
+        "company-missing",
+        "offplatform-contact-only-no-company"
+      ],
+      "labels": []
     }
   ],
   "extraction_observability": {
@@ -451,18 +455,15 @@
     "llm_fallback_issues": 1,
     "per_issue": [
       {
-        "number": 1427,
-        "confidence_score": 42,
+        "number": 1337,
+        "confidence_score": 64,
         "low_confidence": true,
         "confidence_reasons": [
           "missing-company",
-          "missing-location",
-          "conflicting-salary-signals",
-          "weak-summary-signal"
+          "missing-responsibilities",
+          "missing-requirements"
         ],
-        "deterministic_conflicts": [
-          "salary-multi-currency:USD,USDT"
-        ],
+        "deterministic_conflicts": [],
         "route": "llm-fallback",
         "llm_result": "fallback",
         "llm_attempted": true,
@@ -475,11 +476,11 @@
   },
   "low_score_label_loop": {
     "mode": "label-and-comment",
-    "issue_number": 1427,
-    "decision_reason": "moderate-band-label-missing",
-    "reminder_band": "moderate",
-    "should_ensure_label": true,
-    "should_add_label": true,
+    "issue_number": 1337,
+    "decision_reason": "issue-closed",
+    "reminder_band": null,
+    "should_ensure_label": false,
+    "should_add_label": false,
     "should_remove_label": false,
     "should_schedule_reminder": false,
     "posted_reminder": false,

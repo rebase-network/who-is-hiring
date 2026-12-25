@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T04:25:38.244Z",
+  "generated_at": "2026-12-25T04:13:03.414Z",
   "repo": "rebase-network/who-is-hiring",
   "issue_number": 1427,
   "raw_source": {
@@ -122,6 +122,7 @@
     "created_at": "2026-12-24T04:25:11Z",
     "updated_at": "2026-12-24T04:25:11Z",
     "closed_at": null,
+    "rss_updated_at": "2026-12-24T04:25:11.000Z",
     "summary": "### **岗位职责**",
     "author": "PicoAng"
   },
@@ -323,25 +324,5 @@
     "decision_value_score": 58,
     "credibility_score": 2
   },
-  "extraction_trace": {
-    "number": 1427,
-    "confidence_score": 42,
-    "low_confidence": true,
-    "confidence_reasons": [
-      "missing-company",
-      "missing-location",
-      "conflicting-salary-signals",
-      "weak-summary-signal"
-    ],
-    "deterministic_conflicts": [
-      "salary-multi-currency:USD,USDT"
-    ],
-    "route": "llm-fallback",
-    "llm_result": "fallback",
-    "llm_attempted": true,
-    "llm_applied": false,
-    "llm_error": "llm-request-failed:fetch failed-batch-1/1",
-    "fallback_reason": "llm-request-failed:fetch failed-batch-1/1",
-    "merged_fields": []
-  }
+  "extraction_trace": null
 }
