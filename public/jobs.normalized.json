@@ -1,8 +1,115 @@
 {
-  "generated_at": "51726823180",
+  "generated_at": "51973052796",
   "repo": "rebase-network/who-is-hiring",
-  "count": 971,
+  "count": 972,
   "jobs": [
+    {
+      "id": 7293493037,
+      "number": 1429,
+      "url": "https://github.com/rebase-network/who-is-hiring/issues/1429",
+      "title": "[全球远程] OneBullEx 交易所诚聘 测试工程师/交易产品经理/资深风控运营/兼职交易员等 8 个岗位 薪水面议",
+      "company": "OneBullEx 交易所",
+      "location": "全球远程（Remote",
+      "salary": null,
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": null,
+      "salary_period": null,
+      "remote": true,
+      "work_mode": "是，全远程",
+      "timezone": "要求：GMT+8 优先，可覆盖核心工作时间，可适应国际分布式团队协作",
+      "employment_type": "以全职为主；交易员接受兼职；测试工程师全职或高水平兼职均可探讨",
+      "responsibilities": null,
+      "requirements": "熟悉接口测试、自动化测试（Python / TypeScript / Playwright / Pytest 等至少一种）及抓包、日志排查、数据库核对\n有独立交付线上产品模块的经历；能独立写需求、画流程和原型，梳理角色权限、订单状态、字段口径和失败分支\n加分：交易所、券商、跟单产品、支付或清结算产品经验\n熟悉充提币、代理返佣、对敲、刷量、羊毛党等风险手法；熟悉 KYC / AML / EDD，能做链上地址分析\n熟悉加密货币、美股、黄金、原油等 TradFi 永续合约交易，主观交易、量化或程序化策略均可；接受圈内圈外人选\n有创业公司或业务从 0 到 1 经验优先；有 CEX、Web3 或交易类产品增长经验优先\n熟悉 KOL、Affiliate、代理商、社区、内容、PR 等渠道；具备 AI、SEO / GEO 实战经验者优先\n有机构客户、量化团队、交易员、渠道或全球 Web3 生态资源；有商务团队管理经验",
+      "contact_channels": [
+        "email:jeff.w@onebullex.com",
+        "https://www.onebullex.com）是一家加密货币交易所（CEX），提供现货与合约交易。旗下",
+        "https://www.onebullex.com",
+        "telegram:@CryptoCEXRecruit"
+      ],
+      "completeness_score": 75,
+      "completeness_grade": "C",
+      "missing_fields": [
+        "salary",
+        "responsibilities"
+      ],
+      "weak_fields": [],
+      "risk_flags": [],
+      "score_breakdown": {
+        "title": {
+          "earned": 10,
+          "max": 10,
+          "source": "title"
+        },
+        "company": {
+          "earned": 14,
+          "max": 14,
+          "source": "derived"
+        },
+        "location": {
+          "earned": 9,
+          "max": 9,
+          "source": "body"
+        },
+        "salary": {
+          "earned": 0,
+          "max": 14,
+          "source": "body"
+        },
+        "responsibilities": {
+          "earned": 0,
+          "max": 11,
+          "source": "none"
+        },
+        "requirements": {
+          "earned": 9,
+          "max": 9,
+          "source": "derived"
+        },
+        "work_mode": {
+          "earned": 5,
+          "max": 5,
+          "source": "body"
+        },
+        "employment_type": {
+          "earned": 4,
+          "max": 4,
+          "source": "body"
+        },
+        "contact_channels": {
+          "earned": 15,
+          "max": 15,
+          "source": "body"
+        },
+        "credibility": {
+          "earned": 9,
+          "max": 9,
+          "source": null
+        }
+      },
+      "field_sources": {
+        "title": "title",
+        "company": "derived",
+        "location": "body",
+        "salary": "body",
+        "work_mode": "body",
+        "employment_type": "body",
+        "responsibilities": "none",
+        "requirements": "derived",
+        "contact_channels": "body"
+      },
+      "comment_supplemented_fields": [],
+      "decision_value_score": 52,
+      "credibility_score": 9,
+      "state": "open",
+      "labels": [],
+      "created_at": "2026-12-26T16:09:12Z",
+      "updated_at": "2026-12-26T16:09:12Z",
+      "closed_at": null,
+      "rss_updated_at": "2026-12-26T16:09:12.000Z",
+      "summary": "## 公司/团队介绍",
+      "author": "OnebullExHR"
+    },
     {
       "id": 7236567869,
       "number": 1427,
