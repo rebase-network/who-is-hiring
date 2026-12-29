@@ -1,8 +1,177 @@
 {
-  "generated_at": "51973052796",
+  "generated_at": "52477641261",
   "repo": "rebase-network/who-is-hiring",
-  "count": 1295,
+  "count": 1296,
   "jobs": [
+    {
+      "id": 7353444061,
+      "number": 1430,
+      "url": "https://github.com/rebase-network/who-is-hiring/issues/1430",
+      "title": "[HK]  Quant持牌机构 诚聘 DevOps 工程师（AWS / Kubernetes  薪水 40/60K/m  HKD/RMB/USD",
+      "state": "open",
+      "labels": [],
+      "created_at": "2026-12-29T08:00:46Z",
+      "updated_at": "2026-12-29T08:00:46Z",
+      "closed_at": null,
+      "author": "JTX-8",
+      "company": "Quant持牌机构",
+      "location": "Remote 香港（Base Hong Kong",
+      "salary": "40/60K/m HKD/RMB/USD",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "USD",
+      "salary_period": "month",
+      "remote": false,
+      "work_mode": "非远程",
+      "timezone": "流动性供给与 Delta 中性对冲。",
+      "employment_type": "全职 Full-Time",
+      "summary": "公司/团队介绍\n将人工智能深度融入去中心化交易协议，为机构与零售用户提供现货、高杠杆永续/交割合约及美式/欧式期权等结构化产品。团队远程优先，办公室覆盖香港、新加坡、加拿大、欧盟及北美，成员兼具投行、高频做市、量化对冲、FAANG 及区块链底层研发背景，依托全球低延迟交易设施与 AI 风控引擎，实现 7×24 小时跨时区流动性供给与 Delta 中性对冲。",
+      "responsibilities": [],
+      "requirements": [
+        "具备 3 年以上 Cloud-Native、DevOps 或 SRE 相关工作经验，有生产环境基础设施运维及稳定性保障经验。\n熟悉 AWS 核心服务，包括 EC2、EKS、RDS、VPC、IAM 等，具备实际项目应用经验。\n熟悉 Kubernetes，能够独立进行集群管理与维护，熟悉 Pod、Node、Ingress 等核心组件，并具备 Helm Chart 编写能力。\n熟悉 ArgoCD、GitOps 及 CI/CD 自动化部署流程，有相关平台建设或运维经验。\n熟悉 Linux 系统及计算机网络基础，包括 TCP、DNS、HTTPS、TLS 等。\n具备 Python、Go 或 Shell 至少一种脚本语言的开发能力，能够通过自动化工具提升运维效率。\n具备良好的生产故障处理能力，能够在突发情况下快速定位问题、控制影响范围并开展根因分析。\n具备良好的文档编写和团队协作能力，能够沉淀标准运维流程（SOP）并进行技术知识分享。\n熟悉 Service Mesh（Istio）或 API Gateway（APISIX）。\n熟悉 Prometheus 指标体系及 Grafana Dashboard 优化。\n熟悉 ELK、Loki 等日志系统或 OpenTelemetry。\n具备 GCP、Azure 等多云平台或大规模 Kubernetes 集群管理经验。\n有使用 AI 工具提升日常研发及运维效率的经验。"
+      ],
+      "compensation_notes": [
+        "40/60K/m HKD/RMB/USD"
+      ],
+      "contact_details": [
+        "justinxu268@gmail.com",
+        "email:justinxu268@gmail.com"
+      ],
+      "sections": [
+        {
+          "title": "General",
+          "paragraphs": [
+            "公司/团队介绍",
+            "将人工智能深度融入去中心化交易协议，为机构与零售用户提供现货、高杠杆永续/交割合约及美式/欧式期权等结构化产品。团队远程优先，办公室覆盖香港、新加坡、加拿大、欧盟及北美，成员兼具投行、高频做市、量化对冲、FAANG 及区块链底层研发背景，依托全球低延迟交易设施与 AI 风控引擎，实现 7×24 小时跨时区流动性供给与 Delta 中性对冲。",
+            "薪资福利待遇：",
+            "base 60K/月 +年终奖，优秀可谈。",
+            "地点",
+            "工作地点：Remote",
+            "联系方式：justinxu268@gmail.com",
+            "工作性质",
+            "是否全职：是",
+            "是否远程：否",
+            "时区要求：（GMT+8优先，可覆盖核心工作时间，可适应国际分布式团队协作）",
+            "DevOps 工程师（AWS / Kubernetes）",
+            "Job Type： Full-Time",
+            "工作地点： 香港（Base Hong Kong）",
+            "一、岗位职责",
+            "生产环境稳定性保障： 负责生产环境的日常运维与稳定性建设，及时响应监控告警、处理线上故障，开展故障复盘及根因分析，持续提升系统可靠性。",
+            "AWS 云基础设施管理： 设计、部署和管理多区域 AWS 云基础设施，保障云资源的安全性、可用性和弹性扩展能力。",
+            "Kubernetes 集群管理： 负责 AWS EKS 集群的日常运维、升级及优化，熟悉 Pod、Node、Ingress 等核心组件，保障容器化服务稳定运行。",
+            "CI/CD 与 GitOps 建设： 基于 Tekton、ArgoCD 建设和维护自动化部署流程，管理 Helm Charts，推动 GitOps 和基础设施即代码（IaC）实践。",
+            "网络与边缘基础设施管理： 负责 CloudFront、Cloudflare 等边缘网络及流量入口管理，保障全球网络连接的安全性、稳定性和访问性能。",
+            "数据库与中间件运维： 负责 RDS、DynamoDB、Redis 等数据库及中间件的日常维护、容量规划、性能优化和版本升级。",
+            "监控与可观测性建设： 使用 Prometheus、Grafana、PagerDuty 等工具搭建和优化监控、告警体系，及时发现潜在风险并推动问题解决。",
+            "二、任职要求",
+            "全日制 211/985/C9 计算机本科及以上学历；",
+            "具备 3 年以上 Cloud-Native、DevOps 或 SRE 相关工作经验，有生产环境基础设施运维及稳定性保障经验。",
+            "熟悉 AWS 核心服务，包括 EC2、EKS、RDS、VPC、IAM 等，具备实际项目应用经验。",
+            "熟悉 Kubernetes，能够独立进行集群管理与维护，熟悉 Pod、Node、Ingress 等核心组件，并具备 Helm Chart 编写能力。",
+            "熟悉 ArgoCD、GitOps 及 CI/CD 自动化部署流程，有相关平台建设或运维经验。",
+            "熟悉 Linux 系统及计算机网络基础，包括 TCP、DNS、HTTPS、TLS 等。",
+            "具备 Python、Go 或 Shell 至少一种脚本语言的开发能力，能够通过自动化工具提升运维效率。",
+            "具备良好的生产故障处理能力，能够在突发情况下快速定位问题、控制影响范围并开展根因分析。",
+            "具备良好的文档编写和团队协作能力，能够沉淀标准运维流程（SOP）并进行技术知识分享。",
+            "三、加分项（Bonus）",
+            "熟悉 Service Mesh（Istio）或 API Gateway（APISIX）。",
+            "熟悉 Prometheus 指标体系及 Grafana Dashboard 优化。",
+            "熟悉 ELK、Loki 等日志系统或 OpenTelemetry。",
+            "具备 GCP、Azure 等多云平台或大规模 Kubernetes 集群管理经验。",
+            "有使用 AI 工具提升日常研发及运维效率的经验。",
+            "四、核心技术栈",
+            "AWS、EKS、Kubernetes、Linux、ArgoCD、Tekton、GitOps、Helm、CloudFront、Cloudflare、RDS、DynamoDB、Redis、Prometheus、Grafana、PagerDuty、Python、Go、Shell。",
+            "工作环境",
+            "弹性工作，非常扁平，典型工程师文化氛围，稳定性高。"
+          ],
+          "bullets": []
+        }
+      ],
+      "narrative": [
+        "公司/团队介绍 将人工智能深度融入去中心化交易协议，为机构与零售用户提供现货、高杠杆永续/交割合约及美式/欧式期权等结构化产品。团队远程优先，办公室覆盖香港、新加坡、加拿大、欧盟及北美，成员兼具投行、高频做市、量化对冲、FAANG 及区块链底层研发背景，依托全球低延迟交易设施与 AI 风控引擎，实现 7×24 小时跨时区流动性供给与 Delta 中性对冲。",
+        "薪资福利待遇： base 60K/月 +年终奖，优秀可谈。",
+        "地点 工作地点：Remote 联系方式：justinxu268@gmail.com",
+        "工作性质 是否全职：是 是否远程：否 时区要求：（GMT+8优先，可覆盖核心工作时间，可适应国际分布式团队协作）",
+        "DevOps 工程师（AWS / Kubernetes） Job Type： Full-Time 工作地点： 香港（Base Hong Kong） 一、岗位职责 生产环境稳定性保障： 负责生产环境的日常运维与稳定性建设，及时响应监控告警、处理线上故障，开展故障复盘及根因分析，持续提升系统可靠性。 AWS 云基础设施管理： 设计、部署和管理多区域 AWS 云基础设施，保障云资源的安全性、可用性和弹性扩展能力。 Kubernetes 集群管理： 负责 AWS EKS 集群的日常运维、升级及优化，熟悉 Pod、Node、Ingress 等核心组件，保障容器化服务稳定运行。 CI/CD 与 GitOps 建设： 基于 Tekton、ArgoCD 建设和维护自动化部署流程，管理 Helm Charts，推动 GitOps 和基础设施即代码（IaC）实践。 网络与边缘基础设施管理： 负责 CloudFront、Cloudflare 等边缘网络及流量入口管理，保障全球网络连接的安全性、稳定性和访问性能。 数据库与中间件运维： 负责 RDS、DynamoDB、Redis 等数据库及中间件的日常维护、容量规划、性能优化和版本升级。 监控与可观测性建设： 使用 Prometheus、Grafana、PagerDuty 等工具搭建和优化监控、告警体系，及时发现潜在风险并推动问题解决。 二、任职要求 全日制 211/985/C9 计算机本科及以上学历； 具备 3 年以上 Cloud-Native、DevOps 或 SRE 相关工作经验，有生产环境基础设施运维及稳定性保障经验。 熟悉 AWS 核心服务，包括 EC2、EKS、RDS、VPC、IAM 等，具备实际项目应用经验。 熟悉 Kubernetes，能够独立进行集群管理与维护，熟悉 Pod、Node、Ingress 等核心组件，并具备 Helm Chart 编写能力。 熟悉 ArgoCD、GitOps 及 CI/CD 自动化部署流程，有相关平台建设或运维经验。 熟悉 Linux 系统及计算机网络基础，包括 TCP、DNS、HTTPS、TLS 等。 具备 Python、Go 或 Shell 至少一种脚本语言的开发能力，能够通过自动化工具提升运维效率。 具备良好的生产故障处理能力，能够在突发情况下快速定位问题、控制影响范围并开展根因分析。 具备良好的文档编写和团队协作能力，能够沉淀标准运维流程（SOP）并进行技术知识分享。 三、加分项（Bonus） 熟悉 Service Mesh（Istio）或 API Gateway（APISIX）。 熟悉 Prometheus 指标体系及 Grafana Dashboard 优化。 熟悉 ELK、Loki 等日志系统或 OpenTelemetry。 具备 GCP、Azure 等多云平台或大规模 Kubernetes 集群管理经验。 有使用 AI 工具提升日常研发及运维效率的经验。 四、核心技术栈 AWS、EKS、Kubernetes、Linux、ArgoCD、Tekton、GitOps、Helm、CloudFront、Cloudflare、RDS、DynamoDB、Redis、Prometheus、Grafana、PagerDuty、Python、Go、Shell。",
+        "工作环境 弹性工作，非常扁平，典型工程师文化氛围，稳定性高。"
+      ],
+      "raw_body": "公司/团队介绍\n将人工智能深度融入去中心化交易协议，为机构与零售用户提供现货、高杠杆永续/交割合约及美式/欧式期权等结构化产品。团队远程优先，办公室覆盖香港、新加坡、加拿大、欧盟及北美，成员兼具投行、高频做市、量化对冲、FAANG 及区块链底层研发背景，依托全球低延迟交易设施与 AI 风控引擎，实现 7×24 小时跨时区流动性供给与 Delta 中性对冲。\n\n薪资福利待遇：\nbase 60K/月 +年终奖，优秀可谈。\n\n地点\n工作地点：Remote\n联系方式：justinxu268@gmail.com\n\n工作性质\n是否全职：是\n是否远程：否\n时区要求：（GMT+8优先，可覆盖核心工作时间，可适应国际分布式团队协作）\n\nDevOps 工程师（AWS / Kubernetes）\nJob Type： Full-Time\n工作地点： 香港（Base Hong Kong）\n一、岗位职责\n生产环境稳定性保障： 负责生产环境的日常运维与稳定性建设，及时响应监控告警、处理线上故障，开展故障复盘及根因分析，持续提升系统可靠性。\nAWS 云基础设施管理： 设计、部署和管理多区域 AWS 云基础设施，保障云资源的安全性、可用性和弹性扩展能力。\nKubernetes 集群管理： 负责 AWS EKS 集群的日常运维、升级及优化，熟悉 Pod、Node、Ingress 等核心组件，保障容器化服务稳定运行。\nCI/CD 与 GitOps 建设： 基于 Tekton、ArgoCD 建设和维护自动化部署流程，管理 Helm Charts，推动 GitOps 和基础设施即代码（IaC）实践。\n网络与边缘基础设施管理： 负责 CloudFront、Cloudflare 等边缘网络及流量入口管理，保障全球网络连接的安全性、稳定性和访问性能。\n数据库与中间件运维： 负责 RDS、DynamoDB、Redis 等数据库及中间件的日常维护、容量规划、性能优化和版本升级。\n监控与可观测性建设： 使用 Prometheus、Grafana、PagerDuty 等工具搭建和优化监控、告警体系，及时发现潜在风险并推动问题解决。\n二、任职要求\n全日制 211/985/C9 计算机本科及以上学历；\n具备 3 年以上 Cloud-Native、DevOps 或 SRE 相关工作经验，有生产环境基础设施运维及稳定性保障经验。\n熟悉 AWS 核心服务，包括 EC2、EKS、RDS、VPC、IAM 等，具备实际项目应用经验。\n熟悉 Kubernetes，能够独立进行集群管理与维护，熟悉 Pod、Node、Ingress 等核心组件，并具备 Helm Chart 编写能力。\n熟悉 ArgoCD、GitOps 及 CI/CD 自动化部署流程，有相关平台建设或运维经验。\n熟悉 Linux 系统及计算机网络基础，包括 TCP、DNS、HTTPS、TLS 等。\n具备 Python、Go 或 Shell 至少一种脚本语言的开发能力，能够通过自动化工具提升运维效率。\n具备良好的生产故障处理能力，能够在突发情况下快速定位问题、控制影响范围并开展根因分析。\n具备良好的文档编写和团队协作能力，能够沉淀标准运维流程（SOP）并进行技术知识分享。\n三、加分项（Bonus）\n熟悉 Service Mesh（Istio）或 API Gateway（APISIX）。\n熟悉 Prometheus 指标体系及 Grafana Dashboard 优化。\n熟悉 ELK、Loki 等日志系统或 OpenTelemetry。\n具备 GCP、Azure 等多云平台或大规模 Kubernetes 集群管理经验。\n有使用 AI 工具提升日常研发及运维效率的经验。\n四、核心技术栈\nAWS、EKS、Kubernetes、Linux、ArgoCD、Tekton、GitOps、Helm、CloudFront、Cloudflare、RDS、DynamoDB、Redis、Prometheus、Grafana、PagerDuty、Python、Go、Shell。\n\n工作环境\n弹性工作，非常扁平，典型工程师文化氛围，稳定性高。",
+      "completeness_score": 87,
+      "completeness_grade": "B",
+      "missing_fields": [
+        "responsibilities"
+      ],
+      "weak_fields": [
+        "salary"
+      ],
+      "risk_flags": [],
+      "score_breakdown": {
+        "title": {
+          "earned": 10,
+          "max": 10,
+          "source": "title"
+        },
+        "company": {
+          "earned": 14,
+          "max": 14,
+          "source": "derived"
+        },
+        "location": {
+          "earned": 9,
+          "max": 9,
+          "source": "body"
+        },
+        "salary": {
+          "earned": 12,
+          "max": 14,
+          "source": "derived"
+        },
+        "responsibilities": {
+          "earned": 0,
+          "max": 11,
+          "source": "none"
+        },
+        "requirements": {
+          "earned": 9,
+          "max": 9,
+          "source": "derived"
+        },
+        "work_mode": {
+          "earned": 5,
+          "max": 5,
+          "source": "body"
+        },
+        "employment_type": {
+          "earned": 4,
+          "max": 4,
+          "source": "body"
+        },
+        "contact_channels": {
+          "earned": 15,
+          "max": 15,
+          "source": "body"
+        },
+        "credibility": {
+          "earned": 9,
+          "max": 9,
+          "source": null
+        }
+      },
+      "field_sources": {
+        "title": "title",
+        "company": "derived",
+        "location": "body",
+        "salary": "derived",
+        "work_mode": "body",
+        "employment_type": "body",
+        "responsibilities": "none",
+        "requirements": "derived",
+        "contact_channels": "body"
+      },
+      "comment_supplemented_fields": [],
+      "decision_value_score": 64,
+      "credibility_score": 9
+    },
     {
       "id": 7293493037,
       "number": 1429,

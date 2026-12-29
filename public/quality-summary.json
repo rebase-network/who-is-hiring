@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-26T16:09:38.693Z",
+  "generated_at": "2026-12-29T08:01:10.878Z",
   "totals": {
-    "all_jobs": 1295,
-    "open_jobs": 972,
+    "all_jobs": 1296,
+    "open_jobs": 973,
     "average_score_open": 85.38,
     "average_decision_value_open": 65.04,
     "average_credibility_open": 8.25,
@@ -11,7 +11,7 @@
   },
   "grade_distribution_open": {
     "A": 448,
-    "B": 294,
+    "B": 295,
     "C": 130,
     "D": 58,
     "F": 42
@@ -20,7 +20,7 @@
     "employment_type": 217,
     "salary": 182,
     "company": 131,
-    "responsibilities": 107,
+    "responsibilities": 108,
     "work_mode": 79,
     "location": 69,
     "requirements": 52,
@@ -28,7 +28,7 @@
     "title": 1
   },
   "weak_field_counts_open": {
-    "salary": 675,
+    "salary": 676,
     "contact": 303,
     "responsibilities": 83,
     "requirements": 42,
@@ -451,20 +451,23 @@
   "extraction_observability": {
     "low_confidence_threshold": 70,
     "total_issues": 1,
-    "low_confidence_issues": 0,
+    "low_confidence_issues": 1,
     "llm_enriched_issues": 0,
     "llm_fallback_issues": 1,
     "per_issue": [
       {
-        "number": 1429,
-        "confidence_score": 70,
-        "low_confidence": false,
+        "number": 1430,
+        "confidence_score": 58,
+        "low_confidence": true,
         "confidence_reasons": [
-          "missing-salary",
           "missing-responsibilities",
-          "weak-summary-signal"
+          "conflicting-salary-signals",
+          "conflicting-location-signals"
         ],
-        "deterministic_conflicts": [],
+        "deterministic_conflicts": [
+          "salary-multi-currency:HKD,CNY,USD",
+          "location-multiple-labeled-values"
+        ],
         "route": "llm-fallback",
         "llm_result": "fallback",
         "llm_attempted": true,
@@ -477,8 +480,8 @@
   },
   "low_score_label_loop": {
     "mode": "label-and-comment",
-    "issue_number": 1429,
-    "decision_reason": "observe-band",
+    "issue_number": 1430,
+    "decision_reason": "score-above-threshold",
     "reminder_band": null,
     "should_ensure_label": false,
     "should_add_label": false,
