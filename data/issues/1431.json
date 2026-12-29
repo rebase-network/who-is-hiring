@@ -1,0 +1,315 @@
+{
+  "generated_at": "2026-12-29T12:33:47.718Z",
+  "repo": "rebase-network/who-is-hiring",
+  "issue_number": 1431,
+  "raw_source": {
+    "number": 1431,
+    "url": "https://github.com/rebase-network/who-is-hiring/issues/1431",
+    "title": "[全国全职远程] 模幻数科·灵鹿 AI 网关运维工程师｜月薪 1 万元起｜报销 AI 会员",
+    "body": "**不限城市，无需坐班。月薪 1 万元起，具体可谈。工作用的 AI 会员团队报销。长期合作、贡献突出的伙伴，可谈股权、期权和项目分红。**\n\n我们是模幻数科的[灵鹿](https://linglulink.com/)团队，做多模型 API 聚合。国内外客户通过一个入口调用文本、图片和视频模型。\n\n我们想找一位全职运维，和开发、渠道同事一起管好线上服务。\n\n#### 平时做什么？\n\n客户在群里说“生成到一半卡住了”，你来接手。先回应客户，再查是网关超时、上游抖动，还是任务排队。服务恢复后，跟客户说清楚处理结果，再把这次踩过的坑补进监控和预案。\n\n- 管好国内外集群、数据库、缓存和存储。看云账单做容量规划，用隔离压测摸清并发上限。\n- 处理流式连接、限流、重试和上游故障切换，控制跨网带宽成本。\n- 审核 AI Agent 写的配置和脚本，上线前做好备份和回滚验证，保护客户数据和渠道信息。\n\n#### 希望你有\n\n- 本科及以上，至少 3 年生产运维经验。\n- 亲手维护过有真实流量的线上服务。\n- 有 New API、Sub2API、LiteLLM 等模型网关部署和运营经验更好。\n- 有成本意识，愿意主动发现问题、解决问题，能独立负责一块业务。\n\n#### 工作时间\n\n白天全职在线协作，跟进客户群。\n\n平台 7×24 小时运行，夜间需响应紧急告警、突发故障和关键变更。重要发布或集中攻坚期间可能加班及夜间值守。\n\n#### 怎么聊？\n\n先电话聊工作安排，再和负责人聊项目，最后和技术同事一起做架构与变更推演。\n\n不考算法题。\n\n投递时请附简历，用两三句话讲一次你亲手处理的线上故障或降本经历。客户和渠道名称请隐去。\n\n[通过电鸭投递简历](https://eleduck.com/posts/pqfyld)，请勿在评论区公开个人信息。\n",
+    "comments": [],
+    "labels": [],
+    "state": "open",
+    "created_at": "2026-12-29T12:33:24Z",
+    "updated_at": "2026-12-29T12:33:24Z",
+    "closed_at": null,
+    "author": "fuxiuht"
+  },
+  "normalized": {
+    "id": 7358559642,
+    "number": 1431,
+    "url": "https://github.com/rebase-network/who-is-hiring/issues/1431",
+    "title": "[全国全职远程] 模幻数科·灵鹿 AI 网关运维工程师｜月薪 1 万元起｜报销 AI 会员",
+    "company": null,
+    "location": "，无需坐班。月薪 1 万元起，具体可谈。工作用的 AI 会员团队报销。长期合作、贡献突出的伙伴，可谈股权、期权和项目分红。**",
+    "salary": "月薪 1 万元起｜报销 AI 会员",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": "CNY",
+    "salary_period": "month",
+    "remote": true,
+    "work_mode": "远程",
+    "timezone": null,
+    "employment_type": "全职",
+    "responsibilities": null,
+    "requirements": "本科及以上，至少 3 年生产运维经验。\n有 New API、Sub2API、LiteLLM 等模型网关部署和运营经验更好。\n有成本意识，愿意主动发现问题、解决问题，能独立负责一块业务。",
+    "contact_channels": [
+      "https://linglulink.com/",
+      "https://eleduck.com/posts/pqfyld"
+    ],
+    "completeness_score": 69,
+    "completeness_grade": "D",
+    "missing_fields": [
+      "company",
+      "responsibilities"
+    ],
+    "weak_fields": [
+      "salary"
+    ],
+    "risk_flags": [
+      "company-missing"
+    ],
+    "score_breakdown": {
+      "title": {
+        "earned": 10,
+        "max": 10,
+        "source": "title"
+      },
+      "company": {
+        "earned": 0,
+        "max": 14,
+        "source": "none"
+      },
+      "location": {
+        "earned": 9,
+        "max": 9,
+        "source": "derived"
+      },
+      "salary": {
+        "earned": 12,
+        "max": 14,
+        "source": "derived"
+      },
+      "responsibilities": {
+        "earned": 0,
+        "max": 11,
+        "source": "none"
+      },
+      "requirements": {
+        "earned": 9,
+        "max": 9,
+        "source": "derived"
+      },
+      "work_mode": {
+        "earned": 5,
+        "max": 5,
+        "source": "derived"
+      },
+      "employment_type": {
+        "earned": 4,
+        "max": 4,
+        "source": "derived"
+      },
+      "contact_channels": {
+        "earned": 15,
+        "max": 15,
+        "source": "body"
+      },
+      "credibility": {
+        "earned": 5,
+        "max": 9,
+        "source": null
+      }
+    },
+    "field_sources": {
+      "title": "title",
+      "company": "none",
+      "location": "derived",
+      "salary": "derived",
+      "work_mode": "derived",
+      "employment_type": "derived",
+      "responsibilities": "none",
+      "requirements": "derived",
+      "contact_channels": "body"
+    },
+    "comment_supplemented_fields": [],
+    "decision_value_score": 64,
+    "credibility_score": 5,
+    "state": "open",
+    "labels": [],
+    "created_at": "2026-12-29T12:33:24Z",
+    "updated_at": "2026-12-29T12:33:24Z",
+    "closed_at": null,
+    "summary": "**不限城市，无需坐班。月薪 1 万元起，具体可谈。工作用的 AI 会员团队报销。长期合作、贡献突出的伙伴，可谈股权、期权和项目分红。**",
+    "author": "fuxiuht"
+  },
+  "rich": {
+    "id": 7358559642,
+    "number": 1431,
+    "url": "https://github.com/rebase-network/who-is-hiring/issues/1431",
+    "title": "[全国全职远程] 模幻数科·灵鹿 AI 网关运维工程师｜月薪 1 万元起｜报销 AI 会员",
+    "state": "open",
+    "labels": [],
+    "created_at": "2026-12-29T12:33:24Z",
+    "updated_at": "2026-12-29T12:33:24Z",
+    "closed_at": null,
+    "author": "fuxiuht",
+    "company": null,
+    "location": "，无需坐班。月薪 1 万元起，具体可谈。工作用的 AI 会员团队报销。长期合作、贡献突出的伙伴，可谈股权、期权和项目分红。**",
+    "salary": "月薪 1 万元起｜报销 AI 会员",
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": "CNY",
+    "salary_period": "month",
+    "remote": true,
+    "work_mode": "远程",
+    "timezone": null,
+    "employment_type": "全职",
+    "summary": "**不限城市，无需坐班。月薪 1 万元起，具体可谈。工作用的 AI 会员团队报销。长期合作、贡献突出的伙伴，可谈股权、期权和项目分红。**",
+    "responsibilities": [],
+    "requirements": [
+      "本科及以上，至少 3 年生产运维经验。\n有 New API、Sub2API、LiteLLM 等模型网关部署和运营经验更好。\n有成本意识，愿意主动发现问题、解决问题，能独立负责一块业务。"
+    ],
+    "compensation_notes": [
+      "月薪 1 万元起｜报销 AI 会员"
+    ],
+    "contact_details": [
+      "https://linglulink.com/",
+      "https://eleduck.com/posts/pqfyld"
+    ],
+    "sections": [
+      {
+        "title": "General",
+        "paragraphs": [
+          "**不限城市，无需坐班。月薪 1 万元起，具体可谈。工作用的 AI 会员团队报销。长期合作、贡献突出的伙伴，可谈股权、期权和项目分红。**",
+          "我们是模幻数科的[灵鹿](https://linglulink.com/)团队，做多模型 API 聚合。国内外客户通过一个入口调用文本、图片和视频模型。",
+          "我们想找一位全职运维，和开发、渠道同事一起管好线上服务。",
+          "#### 平时做什么？",
+          "客户在群里说“生成到一半卡住了”，你来接手。先回应客户，再查是网关超时、上游抖动，还是任务排队。服务恢复后，跟客户说清楚处理结果，再把这次踩过的坑补进监控和预案。"
+        ],
+        "bullets": [
+          "管好国内外集群、数据库、缓存和存储。看云账单做容量规划，用隔离压测摸清并发上限。",
+          "处理流式连接、限流、重试和上游故障切换，控制跨网带宽成本。",
+          "审核 AI Agent 写的配置和脚本，上线前做好备份和回滚验证，保护客户数据和渠道信息。"
+        ]
+      },
+      {
+        "title": "希望你有",
+        "paragraphs": [],
+        "bullets": [
+          "本科及以上，至少 3 年生产运维经验。",
+          "亲手维护过有真实流量的线上服务。",
+          "有 New API、Sub2API、LiteLLM 等模型网关部署和运营经验更好。",
+          "有成本意识，愿意主动发现问题、解决问题，能独立负责一块业务。"
+        ]
+      },
+      {
+        "title": "工作时间",
+        "paragraphs": [
+          "白天全职在线协作，跟进客户群。",
+          "平台 7×24 小时运行，夜间需响应紧急告警、突发故障和关键变更。重要发布或集中攻坚期间可能加班及夜间值守。",
+          "#### 怎么聊？",
+          "先电话聊工作安排，再和负责人聊项目，最后和技术同事一起做架构与变更推演。",
+          "不考算法题。",
+          "投递时请附简历，用两三句话讲一次你亲手处理的线上故障或降本经历。客户和渠道名称请隐去。",
+          "[通过电鸭投递简历](https://eleduck.com/posts/pqfyld)，请勿在评论区公开个人信息。"
+        ],
+        "bullets": []
+      }
+    ],
+    "narrative": [
+      "**不限城市，无需坐班。月薪 1 万元起，具体可谈。工作用的 AI 会员团队报销。长期合作、贡献突出的伙伴，可谈股权、期权和项目分红。**",
+      "我们是模幻数科的[灵鹿](https://linglulink.com/)团队，做多模型 API 聚合。国内外客户通过一个入口调用文本、图片和视频模型。",
+      "我们想找一位全职运维，和开发、渠道同事一起管好线上服务。",
+      "#### 平时做什么？",
+      "客户在群里说“生成到一半卡住了”，你来接手。先回应客户，再查是网关超时、上游抖动，还是任务排队。服务恢复后，跟客户说清楚处理结果，再把这次踩过的坑补进监控和预案。",
+      "- 管好国内外集群、数据库、缓存和存储。看云账单做容量规划，用隔离压测摸清并发上限。 - 处理流式连接、限流、重试和上游故障切换，控制跨网带宽成本。 - 审核 AI Agent 写的配置和脚本，上线前做好备份和回滚验证，保护客户数据和渠道信息。",
+      "#### 希望你有",
+      "- 本科及以上，至少 3 年生产运维经验。 - 亲手维护过有真实流量的线上服务。 - 有 New API、Sub2API、LiteLLM 等模型网关部署和运营经验更好。 - 有成本意识，愿意主动发现问题、解决问题，能独立负责一块业务。",
+      "#### 工作时间",
+      "白天全职在线协作，跟进客户群。",
+      "平台 7×24 小时运行，夜间需响应紧急告警、突发故障和关键变更。重要发布或集中攻坚期间可能加班及夜间值守。",
+      "#### 怎么聊？",
+      "先电话聊工作安排，再和负责人聊项目，最后和技术同事一起做架构与变更推演。",
+      "不考算法题。",
+      "投递时请附简历，用两三句话讲一次你亲手处理的线上故障或降本经历。客户和渠道名称请隐去。",
+      "[通过电鸭投递简历](https://eleduck.com/posts/pqfyld)，请勿在评论区公开个人信息。"
+    ],
+    "raw_body": "**不限城市，无需坐班。月薪 1 万元起，具体可谈。工作用的 AI 会员团队报销。长期合作、贡献突出的伙伴，可谈股权、期权和项目分红。**\n\n我们是模幻数科的[灵鹿](https://linglulink.com/)团队，做多模型 API 聚合。国内外客户通过一个入口调用文本、图片和视频模型。\n\n我们想找一位全职运维，和开发、渠道同事一起管好线上服务。\n\n#### 平时做什么？\n\n客户在群里说“生成到一半卡住了”，你来接手。先回应客户，再查是网关超时、上游抖动，还是任务排队。服务恢复后，跟客户说清楚处理结果，再把这次踩过的坑补进监控和预案。\n\n- 管好国内外集群、数据库、缓存和存储。看云账单做容量规划，用隔离压测摸清并发上限。\n- 处理流式连接、限流、重试和上游故障切换，控制跨网带宽成本。\n- 审核 AI Agent 写的配置和脚本，上线前做好备份和回滚验证，保护客户数据和渠道信息。\n\n#### 希望你有\n\n- 本科及以上，至少 3 年生产运维经验。\n- 亲手维护过有真实流量的线上服务。\n- 有 New API、Sub2API、LiteLLM 等模型网关部署和运营经验更好。\n- 有成本意识，愿意主动发现问题、解决问题，能独立负责一块业务。\n\n#### 工作时间\n\n白天全职在线协作，跟进客户群。\n\n平台 7×24 小时运行，夜间需响应紧急告警、突发故障和关键变更。重要发布或集中攻坚期间可能加班及夜间值守。\n\n#### 怎么聊？\n\n先电话聊工作安排，再和负责人聊项目，最后和技术同事一起做架构与变更推演。\n\n不考算法题。\n\n投递时请附简历，用两三句话讲一次你亲手处理的线上故障或降本经历。客户和渠道名称请隐去。\n\n[通过电鸭投递简历](https://eleduck.com/posts/pqfyld)，请勿在评论区公开个人信息。\n",
+    "completeness_score": 69,
+    "completeness_grade": "D",
+    "missing_fields": [
+      "company",
+      "responsibilities"
+    ],
+    "weak_fields": [
+      "salary"
+    ],
+    "risk_flags": [
+      "company-missing"
+    ],
+    "score_breakdown": {
+      "title": {
+        "earned": 10,
+        "max": 10,
+        "source": "title"
+      },
+      "company": {
+        "earned": 0,
+        "max": 14,
+        "source": "none"
+      },
+      "location": {
+        "earned": 9,
+        "max": 9,
+        "source": "derived"
+      },
+      "salary": {
+        "earned": 12,
+        "max": 14,
+        "source": "derived"
+      },
+      "responsibilities": {
+        "earned": 0,
+        "max": 11,
+        "source": "none"
+      },
+      "requirements": {
+        "earned": 9,
+        "max": 9,
+        "source": "derived"
+      },
+      "work_mode": {
+        "earned": 5,
+        "max": 5,
+        "source": "derived"
+      },
+      "employment_type": {
+        "earned": 4,
+        "max": 4,
+        "source": "derived"
+      },
+      "contact_channels": {
+        "earned": 15,
+        "max": 15,
+        "source": "body"
+      },
+      "credibility": {
+        "earned": 5,
+        "max": 9,
+        "source": null
+      }
+    },
+    "field_sources": {
+      "title": "title",
+      "company": "none",
+      "location": "derived",
+      "salary": "derived",
+      "work_mode": "derived",
+      "employment_type": "derived",
+      "responsibilities": "none",
+      "requirements": "derived",
+      "contact_channels": "body"
+    },
+    "comment_supplemented_fields": [],
+    "decision_value_score": 64,
+    "credibility_score": 5
+  },
+  "extraction_trace": {
+    "number": 1431,
+    "confidence_score": 72,
+    "low_confidence": false,
+    "confidence_reasons": [
+      "missing-company",
+      "missing-responsibilities"
+    ],
+    "deterministic_conflicts": [],
+    "route": "llm-fallback",
+    "llm_result": "fallback",
+    "llm_attempted": true,
+    "llm_applied": false,
+    "llm_error": "llm-request-failed:fetch failed-batch-1/1",
+    "fallback_reason": "llm-request-failed:fetch failed-batch-1/1",
+    "merged_fields": []
+  }
+}

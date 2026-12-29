@@ -1,8 +1,117 @@
 {
-  "generated_at": "52477641261",
+  "generated_at": "52521477584",
   "repo": "rebase-network/who-is-hiring",
-  "count": 1296,
+  "count": 1297,
   "jobs": [
+    {
+      "id": 7358559642,
+      "number": 1431,
+      "url": "https://github.com/rebase-network/who-is-hiring/issues/1431",
+      "title": "[全国全职远程] 模幻数科·灵鹿 AI 网关运维工程师｜月薪 1 万元起｜报销 AI 会员",
+      "company": null,
+      "location": "，无需坐班。月薪 1 万元起，具体可谈。工作用的 AI 会员团队报销。长期合作、贡献突出的伙伴，可谈股权、期权和项目分红。**",
+      "salary": "月薪 1 万元起｜报销 AI 会员",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": "CNY",
+      "salary_period": "month",
+      "remote": true,
+      "work_mode": "远程",
+      "timezone": null,
+      "employment_type": "全职",
+      "responsibilities": null,
+      "requirements": "本科及以上，至少 3 年生产运维经验。\n有 New API、Sub2API、LiteLLM 等模型网关部署和运营经验更好。\n有成本意识，愿意主动发现问题、解决问题，能独立负责一块业务。",
+      "contact_channels": [
+        "https://linglulink.com/",
+        "https://eleduck.com/posts/pqfyld"
+      ],
+      "completeness_score": 69,
+      "completeness_grade": "D",
+      "missing_fields": [
+        "company",
+        "responsibilities"
+      ],
+      "weak_fields": [
+        "salary"
+      ],
+      "risk_flags": [
+        "company-missing"
+      ],
+      "score_breakdown": {
+        "title": {
+          "earned": 10,
+          "max": 10,
+          "source": "title"
+        },
+        "company": {
+          "earned": 0,
+          "max": 14,
+          "source": "none"
+        },
+        "location": {
+          "earned": 9,
+          "max": 9,
+          "source": "derived"
+        },
+        "salary": {
+          "earned": 12,
+          "max": 14,
+          "source": "derived"
+        },
+        "responsibilities": {
+          "earned": 0,
+          "max": 11,
+          "source": "none"
+        },
+        "requirements": {
+          "earned": 9,
+          "max": 9,
+          "source": "derived"
+        },
+        "work_mode": {
+          "earned": 5,
+          "max": 5,
+          "source": "derived"
+        },
+        "employment_type": {
+          "earned": 4,
+          "max": 4,
+          "source": "derived"
+        },
+        "contact_channels": {
+          "earned": 15,
+          "max": 15,
+          "source": "body"
+        },
+        "credibility": {
+          "earned": 5,
+          "max": 9,
+          "source": null
+        }
+      },
+      "field_sources": {
+        "title": "title",
+        "company": "none",
+        "location": "derived",
+        "salary": "derived",
+        "work_mode": "derived",
+        "employment_type": "derived",
+        "responsibilities": "none",
+        "requirements": "derived",
+        "contact_channels": "body"
+      },
+      "comment_supplemented_fields": [],
+      "decision_value_score": 64,
+      "credibility_score": 5,
+      "state": "open",
+      "labels": [],
+      "created_at": "2026-12-29T12:33:24Z",
+      "updated_at": "2026-12-29T12:33:24Z",
+      "closed_at": null,
+      "rss_updated_at": "2026-12-29T12:33:24.000Z",
+      "summary": "**不限城市，无需坐班。月薪 1 万元起，具体可谈。工作用的 AI 会员团队报销。长期合作、贡献突出的伙伴，可谈股权、期权和项目分红。**",
+      "author": "fuxiuht"
+    },
     {
       "id": 7353444061,
       "number": 1430,
