@@ -1,5 +1,5 @@
 {
-  "generated_at": "52521477584",
+  "generated_at": "52522112732",
   "repo": "rebase-network/who-is-hiring",
   "count": 974,
   "jobs": [
@@ -8,9 +8,9 @@
       "number": 1431,
       "url": "https://github.com/rebase-network/who-is-hiring/issues/1431",
       "title": "[全国全职远程] 模幻数科·灵鹿 AI 网关运维工程师｜月薪 1 万元起｜报销 AI 会员",
-      "company": null,
-      "location": "，无需坐班。月薪 1 万元起，具体可谈。工作用的 AI 会员团队报销。长期合作、贡献突出的伙伴，可谈股权、期权和项目分红。**",
-      "salary": "月薪 1 万元起｜报销 AI 会员",
+      "company": "上海模幻数科智能科技有限公司",
+      "location": "全国远程，无需坐班",
+      "salary": "10000 元/月起，具体可谈",
       "salary_min": null,
       "salary_max": null,
       "salary_currency": "CNY",
@@ -19,24 +19,19 @@
       "work_mode": "远程",
       "timezone": null,
       "employment_type": "全职",
-      "responsibilities": null,
-      "requirements": "本科及以上，至少 3 年生产运维经验。\n有 New API、Sub2API、LiteLLM 等模型网关部署和运营经验更好。\n有成本意识，愿意主动发现问题、解决问题，能独立负责一块业务。",
+      "responsibilities": "客户在群里说“生成到一半卡住了”，你来接手。先回应客户，再查是网关超时、上游抖动，还是任务排队。服务恢复后，跟客户说清楚处理结果，再把这次踩过的坑补进监控和预案。\n管好国内外集群、数据库、缓存和存储。看云账单做容量规划，用隔离压测摸清并发上限。\n处理流式连接、限流、重试和上游故障切换，控制跨网带宽成本。\n审核 AI Agent 写的配置和脚本，上线前做好备份和回滚验证，保护客户数据和渠道信息。",
+      "requirements": "本科及以上，至少 3 年生产运维经验。\n亲手维护过有真实流量的线上服务。\n有 New API、Sub2API、LiteLLM 等模型网关部署和运营经验更好。\n有成本意识，愿意主动发现问题、解决问题，能独立负责一块业务。\n白天全职在线协作，跟进客户群。\n平台 7×24 小时运行，夜间需响应紧急告警、突发故障和关键变更。重要发布或集中攻坚期间可能加班及夜间值守。\n先电话聊工作安排，再和负责人聊项目，最后和技术同事一起做架构与变更推演。\n不考算法题。\n投递时请附简历，用两三句话讲一次你亲手处理的线上故障或降本经历。客户和渠道名称请隐去。\n[通过电鸭投递简历](https://eleduck.com/posts/pqfyld)，请勿在评论区公开个人信息。",
       "contact_channels": [
-        "https://linglulink.com/",
-        "https://eleduck.com/posts/pqfyld"
+        "https://eleduck.com/posts/pqfyld",
+        "https://linglulink.com/"
       ],
-      "completeness_score": 69,
-      "completeness_grade": "D",
-      "missing_fields": [
-        "company",
-        "responsibilities"
-      ],
+      "completeness_score": 98,
+      "completeness_grade": "A",
+      "missing_fields": [],
       "weak_fields": [
         "salary"
       ],
-      "risk_flags": [
-        "company-missing"
-      ],
+      "risk_flags": [],
       "score_breakdown": {
         "title": {
           "earned": 10,
@@ -44,29 +39,29 @@
           "source": "title"
         },
         "company": {
-          "earned": 0,
+          "earned": 14,
           "max": 14,
-          "source": "none"
+          "source": "body"
         },
         "location": {
           "earned": 9,
           "max": 9,
-          "source": "derived"
+          "source": "body"
         },
         "salary": {
           "earned": 12,
           "max": 14,
-          "source": "derived"
+          "source": "body"
         },
         "responsibilities": {
-          "earned": 0,
+          "earned": 11,
           "max": 11,
-          "source": "none"
+          "source": "body"
         },
         "requirements": {
           "earned": 9,
           "max": 9,
-          "source": "derived"
+          "source": "body"
         },
         "work_mode": {
           "earned": 5,
@@ -84,31 +79,33 @@
           "source": "body"
         },
         "credibility": {
-          "earned": 5,
+          "earned": 9,
           "max": 9,
           "source": null
         }
       },
       "field_sources": {
         "title": "title",
-        "company": "none",
-        "location": "derived",
-        "salary": "derived",
+        "company": "body",
+        "location": "body",
+        "salary": "body",
         "work_mode": "derived",
         "employment_type": "derived",
-        "responsibilities": "none",
-        "requirements": "derived",
+        "responsibilities": "body",
+        "requirements": "body",
         "contact_channels": "body"
       },
       "comment_supplemented_fields": [],
-      "decision_value_score": 64,
-      "credibility_score": 5,
+      "decision_value_score": 75,
+      "credibility_score": 9,
       "state": "open",
-      "labels": [],
+      "labels": [
+        "needs-info"
+      ],
       "created_at": "2026-12-29T12:33:24Z",
-      "updated_at": "2026-12-29T12:33:24Z",
+      "updated_at": "2026-12-29T12:37:12Z",
       "closed_at": null,
-      "rss_updated_at": "2026-12-29T12:33:24.000Z",
+      "rss_updated_at": "2026-12-29T12:37:12.000Z",
       "summary": "**不限城市，无需坐班。月薪 1 万元起，具体可谈。工作用的 AI 会员团队报销。长期合作、贡献突出的伙伴，可谈股权、期权和项目分红。**",
       "author": "fuxiuht"
     },

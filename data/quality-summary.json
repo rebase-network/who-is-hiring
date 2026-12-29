@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-29T12:33:49.669Z",
+  "generated_at": "2026-12-29T12:37:39.586Z",
   "totals": {
     "all_jobs": 1297,
     "open_jobs": 974,
-    "average_score_open": 85.37,
-    "average_decision_value_open": 65.04,
+    "average_score_open": 85.4,
+    "average_decision_value_open": 65.05,
     "average_credibility_open": 8.25,
     "low_score_open": 42,
     "comment_supplemented_open": 20
   },
   "grade_distribution_open": {
-    "A": 448,
+    "A": 449,
     "B": 295,
     "C": 130,
-    "D": 59,
+    "D": 58,
     "F": 42
   },
   "missing_field_counts_open": {
     "employment_type": 217,
     "salary": 182,
-    "company": 132,
-    "responsibilities": 109,
+    "company": 131,
+    "responsibilities": 108,
     "work_mode": 79,
     "location": 69,
     "requirements": 52,
@@ -36,7 +36,7 @@
     "work_mode": 1
   },
   "risk_flag_counts_open": {
-    "company-missing": 132,
+    "company-missing": 131,
     "offplatform-contact-only-no-company": 39,
     "high-salary-low-detail": 19,
     "contact-missing": 12
@@ -457,12 +457,9 @@
     "per_issue": [
       {
         "number": 1431,
-        "confidence_score": 72,
+        "confidence_score": 100,
         "low_confidence": false,
-        "confidence_reasons": [
-          "missing-company",
-          "missing-responsibilities"
-        ],
+        "confidence_reasons": [],
         "deterministic_conflicts": [],
         "route": "llm-fallback",
         "llm_result": "fallback",
@@ -477,11 +474,11 @@
   "low_score_label_loop": {
     "mode": "label-and-comment",
     "issue_number": 1431,
-    "decision_reason": "moderate-band-label-missing",
-    "reminder_band": "moderate",
-    "should_ensure_label": true,
-    "should_add_label": true,
-    "should_remove_label": false,
+    "decision_reason": "score-recovered-remove-label",
+    "reminder_band": null,
+    "should_ensure_label": false,
+    "should_add_label": false,
+    "should_remove_label": true,
     "should_schedule_reminder": false,
     "posted_reminder": false,
     "threshold": 60,
