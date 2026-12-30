@@ -1,8 +1,116 @@
 {
-  "generated_at": "52746279327",
+  "generated_at": "52776624659",
   "repo": "rebase-network/who-is-hiring",
-  "count": 1298,
+  "count": 1299,
   "jobs": [
+    {
+      "id": 7388383278,
+      "number": 1434,
+      "url": "https://github.com/rebase-network/who-is-hiring/issues/1434",
+      "title": "AI 视频制作 / 剪辑师 （远程）",
+      "company": null,
+      "location": null,
+      "salary": null,
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": null,
+      "salary_period": null,
+      "remote": true,
+      "work_mode": "远程",
+      "timezone": null,
+      "employment_type": null,
+      "responsibilities": "负责 AI 视频及 AI 短剧相关内容的制作，包括创意构思、素材生成、视频剪辑、后期包装等。\n熟练运用 AI 视频工具进行视频生成、画面创作、人物及场景设计。\n负责视频剪辑、节奏把控、字幕、配音、音效及视觉效果处理。\n根据项目需求，独立完成从创意到成片的视频制作。\n持续探索和研究新的 AI 视频工具及制作流程，优化视频制作效率和内容质量。",
+      "requirements": "有视频剪辑或视频制作经验，具备良好的画面审美和剪辑节奏感。\n熟悉主流视频剪辑软件，如 Premiere、Final Cut、剪映等。\n熟悉或深度使用过主流 AI 视频工具，如可灵、即梦、Runway、Veo、Sora 等。\n对 AI 视频生成和 AIGC 内容创作有浓厚兴趣，愿意持续学习和尝试新工具。\n具备较强的执行力和独立解决问题的能力，能够独立完成视频制作任务。\n有良好的沟通能力和团队协作意识。\n请发简历到：",
+      "contact_channels": [
+        "email:lz.ld03302026@gmail.com"
+      ],
+      "completeness_score": 55,
+      "completeness_grade": "F",
+      "missing_fields": [
+        "company",
+        "location",
+        "salary",
+        "employment_type"
+      ],
+      "weak_fields": [],
+      "risk_flags": [
+        "company-missing"
+      ],
+      "score_breakdown": {
+        "title": {
+          "earned": 10,
+          "max": 10,
+          "source": "title"
+        },
+        "company": {
+          "earned": 0,
+          "max": 14,
+          "source": "none"
+        },
+        "location": {
+          "earned": 0,
+          "max": 9,
+          "source": "none"
+        },
+        "salary": {
+          "earned": 0,
+          "max": 14,
+          "source": "none"
+        },
+        "responsibilities": {
+          "earned": 11,
+          "max": 11,
+          "source": "body"
+        },
+        "requirements": {
+          "earned": 9,
+          "max": 9,
+          "source": "body"
+        },
+        "work_mode": {
+          "earned": 5,
+          "max": 5,
+          "source": "derived"
+        },
+        "employment_type": {
+          "earned": 0,
+          "max": 4,
+          "source": "none"
+        },
+        "contact_channels": {
+          "earned": 15,
+          "max": 15,
+          "source": "body"
+        },
+        "credibility": {
+          "earned": 5,
+          "max": 9,
+          "source": null
+        }
+      },
+      "field_sources": {
+        "title": "title",
+        "company": "none",
+        "location": "none",
+        "salary": "none",
+        "work_mode": "derived",
+        "employment_type": "none",
+        "responsibilities": "body",
+        "requirements": "body",
+        "contact_channels": "body"
+      },
+      "comment_supplemented_fields": [],
+      "decision_value_score": 50,
+      "credibility_score": 5,
+      "state": "open",
+      "labels": [],
+      "created_at": "2026-12-30T15:04:57Z",
+      "updated_at": "2026-12-30T15:04:57Z",
+      "closed_at": null,
+      "rss_updated_at": "2026-12-30T15:04:57.000Z",
+      "summary": "我们是一家专注于 AI 视频及 AI 短剧内容创作的公司，致力于通过 AIGC 技术探索视频内容生产的新模式。\n我们关注 AI 技术在视频创作领域的应用，不断探索 AI 视频生成、内容创意与影视制作的结合，希望通过技术与创意的融合，打造更高效、更具想象力的视频内容生产方式。\n我们期待热爱视频创作、对 AI 技术充满好奇的伙伴加入，一起探索 AI 视频内容创作的更多可能性。",
+      "author": "jame202602"
+    },
     {
       "id": 7384663237,
       "number": 1433,

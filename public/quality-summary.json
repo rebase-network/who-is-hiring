@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T12:05:37.482Z",
+  "generated_at": "2026-12-30T15:05:25.160Z",
   "totals": {
-    "all_jobs": 1298,
-    "open_jobs": 974,
-    "average_score_open": 85.41,
-    "average_decision_value_open": 65.06,
+    "all_jobs": 1299,
+    "open_jobs": 975,
+    "average_score_open": 85.38,
+    "average_decision_value_open": 65.05,
     "average_credibility_open": 8.25,
-    "low_score_open": 42,
+    "low_score_open": 43,
     "comment_supplemented_open": 20
   },
   "grade_distribution_open": {
@@ -14,15 +14,15 @@
     "B": 294,
     "C": 130,
     "D": 58,
-    "F": 42
+    "F": 43
   },
   "missing_field_counts_open": {
-    "employment_type": 217,
-    "salary": 182,
-    "company": 131,
+    "employment_type": 218,
+    "salary": 183,
+    "company": 132,
     "responsibilities": 107,
     "work_mode": 79,
-    "location": 69,
+    "location": 70,
     "requirements": 52,
     "contact": 12,
     "title": 1
@@ -36,12 +36,29 @@
     "work_mode": 1
   },
   "risk_flag_counts_open": {
-    "company-missing": 131,
+    "company-missing": 132,
     "offplatform-contact-only-no-company": 39,
     "high-salary-low-detail": 19,
     "contact-missing": 12
   },
   "low_score_examples": [
+    {
+      "number": 1434,
+      "title": "AI 视频制作 / 剪辑师 （远程）",
+      "score": 55,
+      "grade": "F",
+      "missing_fields": [
+        "company",
+        "location",
+        "salary",
+        "employment_type"
+      ],
+      "weak_fields": [],
+      "risk_flags": [
+        "company-missing"
+      ],
+      "labels": []
+    },
     {
       "number": 1404,
       "title": "AI 视频创作与剪辑师（远程）",
@@ -428,43 +445,25 @@
         "offplatform-contact-only-no-company"
       ],
       "labels": []
-    },
-    {
-      "number": 977,
-      "title": "[远程] L2 Infra 公司诚聘后端工程师_薪资可谈",
-      "score": 43,
-      "grade": "F",
-      "missing_fields": [
-        "salary",
-        "responsibilities",
-        "requirements",
-        "employment_type",
-        "contact"
-      ],
-      "weak_fields": [],
-      "risk_flags": [
-        "contact-missing"
-      ],
-      "labels": []
     }
   ],
   "extraction_observability": {
     "low_confidence_threshold": 70,
     "total_issues": 1,
-    "low_confidence_issues": 0,
+    "low_confidence_issues": 1,
     "llm_enriched_issues": 0,
     "llm_fallback_issues": 1,
     "per_issue": [
       {
-        "number": 1433,
-        "confidence_score": 86,
-        "low_confidence": false,
+        "number": 1434,
+        "confidence_score": 56,
+        "low_confidence": true,
         "confidence_reasons": [
-          "conflicting-location-signals"
+          "missing-company",
+          "missing-location",
+          "missing-salary"
         ],
-        "deterministic_conflicts": [
-          "location-multiple-labeled-values"
-        ],
+        "deterministic_conflicts": [],
         "route": "llm-fallback",
         "llm_result": "fallback",
         "llm_attempted": true,
@@ -477,11 +476,11 @@
   },
   "low_score_label_loop": {
     "mode": "label-and-comment",
-    "issue_number": 1433,
-    "decision_reason": "score-above-threshold",
-    "reminder_band": null,
-    "should_ensure_label": false,
-    "should_add_label": false,
+    "issue_number": 1434,
+    "decision_reason": "moderate-band-label-missing",
+    "reminder_band": "moderate",
+    "should_ensure_label": true,
+    "should_add_label": true,
     "should_remove_label": false,
     "should_schedule_reminder": false,
     "posted_reminder": false,
