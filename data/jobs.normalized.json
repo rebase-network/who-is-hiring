@@ -1,5 +1,5 @@
 {
-  "generated_at": "52826216724",
+  "generated_at": "52834244600",
   "repo": "rebase-network/who-is-hiring",
   "count": 1302,
   "jobs": [
@@ -8,8 +8,8 @@
       "number": 1437,
       "url": "https://github.com/rebase-network/who-is-hiring/issues/1437",
       "title": "[全国全职远程] 上海模幻数科 · 灵鹿 AI 招聘后端工程师（API 中转网关与垂类 Agent）｜月薪 1 万元以上",
-      "company": "AI",
-      "location": "全国远程",
+      "company": "上海模幻数科智能科技有限公司",
+      "location": "全国远程，无需坐班",
       "salary": "月薪 1 万元以上",
       "salary_min": null,
       "salary_max": null,
@@ -19,17 +19,15 @@
       "work_mode": "远程",
       "timezone": null,
       "employment_type": "全职",
-      "responsibilities": "后端工程师（API 中转网关与垂类 Agent）\n本岗位同时负责国内外模型接入、中转网关维护和垂类 Agent 开发。\n必须有 AI 中转站开发或维护经验，并亲自完成过上游 API 的接入与联调。** 仅在业务端调用过模型 API，或仅有本地演示环境的部署经验，不符合本岗位要求。\n接入国内外文本、图像和视频模型，处理不同供应商在鉴权、参数格式、流式输出、工具调用和异步任务查询上的差异，为开发者提供统一的调用接口。\n维护渠道路由、限流、重试和计费逻辑。例如，视频生成请求超时后，需核查上游是否已受理，再决定是否重试或切换渠道，避免重复生成和重复扣费。\n与一线用户梳理工作流程和验收标准，判断何时由模型推理、调用工具或请用户确认。将流程封装成可复用的 Agent，支持保存进度、失败恢复和结果校验。\n以商品视频为例，Agent 需确认商品卖点，生成分镜供用户审核，再逐镜生成并检查成片。用户只修改第三个镜头时，其余已确认的镜头应原样保留。\n用同一批真实任务对比 Agent 和一句话直接生成的效果。结合成品可用率、返工次数、耗时和成本，说明每个新增步骤解决了什么问题。\n对 AI 行业有敏锐的观察力和好奇心，主动试用新模型和同类产品。能结合用户反馈，判断新能力能省去哪一步，在哪些场景下仍不可靠。\n能独立审查 AI 生成的代码与方案，通过日志排查线上故障。有 Go 或 Python 开发经验，或曾自建并运营 New API、订阅转 API 等服务者优先。\n请附上游接入案例，说明遇到的问题及解决办法，欢迎附 Agent 作品。面试不设通用算法题。第一轮复盘中转站实践，第二轮讨论垂类 Agent 设计及效果验证。",
-      "requirements": null,
+      "responsibilities": "接入国内外文本、图像和视频模型，处理不同供应商在鉴权、参数格式、流式输出、工具调用和异步任务查询上的差异，为开发者提供统一的调用接口。\n维护渠道路由、限流、重试和计费逻辑。例如，视频生成请求超时后，需核查上游是否已受理，再决定是否重试或切换渠道，避免重复生成和重复扣费。\n与一线用户梳理工作流程和验收标准，判断何时由模型推理、调用工具或请用户确认。将流程封装成可复用的 Agent，支持保存进度、失败恢复和结果校验。\n以商品视频为例，Agent 需确认商品卖点，生成分镜供用户审核，再逐镜生成并检查成片。用户只修改第三个镜头时，其余已确认的镜头应原样保留。\n用同一批真实任务对比 Agent 和一句话直接生成的效果。结合成品可用率、返工次数、耗时和成本，说明每个新增步骤解决了什么问题。\n请附上游接入案例，说明遇到的问题及解决办法，欢迎附 Agent 作品。面试不设通用算法题。第一轮复盘中转站实践，第二轮讨论垂类 Agent 设计及效果验证。\n请将简历投至 **3464797861@qq.com**，主题写「后端工程师 + Rebase + 姓名」。案例请隐去客户、渠道、密钥等敏感信息。",
+      "requirements": "必须有 AI 中转站开发或维护经验，并亲自完成过上游 API 的接入与联调。** 仅在业务端调用过模型 API，或仅有本地演示环境的部署经验，不符合本岗位要求。\n全职远程，按北京时间协作。\n遇到线上告警、紧急故障或关键业务变更时，需随时响应。** 重要发布、集中交付或故障处理期间，可能需要加班至深夜或夜间值守。投递前请确认能接受这一安排。\n对 AI 行业有敏锐的观察力和好奇心，主动试用新模型和同类产品。能结合用户反馈，判断新能力能省去哪一步，在哪些场景下仍不可靠。\n能独立审查 AI 生成的代码与方案，通过日志排查线上故障。有 Go 或 Python 开发经验，或曾自建并运营 New API、订阅转 API 等服务者优先。",
       "contact_channels": [
         "email:3464797861@qq.com",
         "https://linglulink.com/"
       ],
-      "completeness_score": 89,
-      "completeness_grade": "B",
-      "missing_fields": [
-        "requirements"
-      ],
+      "completeness_score": 98,
+      "completeness_grade": "A",
+      "missing_fields": [],
       "weak_fields": [
         "salary"
       ],
@@ -43,17 +41,17 @@
         "company": {
           "earned": 14,
           "max": 14,
-          "source": "derived"
+          "source": "body"
         },
         "location": {
           "earned": 9,
           "max": 9,
-          "source": "derived"
+          "source": "body"
         },
         "salary": {
           "earned": 12,
           "max": 14,
-          "source": "derived"
+          "source": "body"
         },
         "responsibilities": {
           "earned": 11,
@@ -61,9 +59,9 @@
           "source": "body"
         },
         "requirements": {
-          "earned": 0,
+          "earned": 9,
           "max": 9,
-          "source": "none"
+          "source": "body"
         },
         "work_mode": {
           "earned": 5,
@@ -88,25 +86,25 @@
       },
       "field_sources": {
         "title": "title",
-        "company": "derived",
-        "location": "derived",
-        "salary": "derived",
+        "company": "body",
+        "location": "body",
+        "salary": "body",
         "work_mode": "derived",
         "employment_type": "derived",
         "responsibilities": "body",
-        "requirements": "none",
+        "requirements": "body",
         "contact_channels": "body"
       },
       "comment_supplemented_fields": [],
-      "decision_value_score": 66,
+      "decision_value_score": 75,
       "credibility_score": 9,
       "state": "open",
       "labels": [],
       "created_at": "2026-12-30T19:43:47Z",
-      "updated_at": "2026-12-30T19:43:47Z",
+      "updated_at": "2026-12-30T20:31:21Z",
       "closed_at": null,
-      "rss_updated_at": "2026-12-30T19:43:47.000Z",
-      "summary": "## 公司/团队介绍",
+      "rss_updated_at": "2026-12-30T20:31:21.000Z",
+      "summary": "**全职，纯线上远程办公。月薪 1 万元以上，按劳分配，多劳多得。** 团队提供股权及期权激励，报销工作所需的 AI 会员费用。",
       "author": "fuxiuht"
     },
     {
