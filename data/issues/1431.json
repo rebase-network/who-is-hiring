@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T11:31:55.053Z",
+  "generated_at": "2026-12-30T12:03:10.857Z",
   "repo": "rebase-network/who-is-hiring",
   "issue_number": 1431,
   "raw_source": {
@@ -116,6 +116,7 @@
     "created_at": "2026-12-29T12:33:24Z",
     "updated_at": "2026-12-30T11:31:27Z",
     "closed_at": null,
+    "rss_updated_at": "2026-12-30T11:31:27.000Z",
     "summary": "**不限城市，无需坐班。月薪 1 万元起，具体可谈。工作用的 AI 会员团队报销。长期合作、贡献突出的伙伴，可谈股权、期权和项目分红。**",
     "author": "fuxiuht"
   },
@@ -304,18 +305,5 @@
     "decision_value_score": 75,
     "credibility_score": 9
   },
-  "extraction_trace": {
-    "number": 1431,
-    "confidence_score": 100,
-    "low_confidence": false,
-    "confidence_reasons": [],
-    "deterministic_conflicts": [],
-    "route": "llm-fallback",
-    "llm_result": "fallback",
-    "llm_attempted": true,
-    "llm_applied": false,
-    "llm_error": "llm-request-failed:fetch failed-batch-1/1",
-    "fallback_reason": "llm-request-failed:fetch failed-batch-1/1",
-    "merged_fields": []
-  }
+  "extraction_trace": null
 }
