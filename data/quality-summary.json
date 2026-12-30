@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-30T18:30:18.673Z",
+  "generated_at": "2026-12-30T18:32:35.945Z",
   "totals": {
-    "all_jobs": 1300,
-    "open_jobs": 976,
+    "all_jobs": 1301,
+    "open_jobs": 977,
     "average_score_open": 85.38,
     "average_decision_value_open": 65.04,
     "average_credibility_open": 8.25,
@@ -11,14 +11,14 @@
   },
   "grade_distribution_open": {
     "A": 450,
-    "B": 295,
+    "B": 296,
     "C": 130,
     "D": 58,
     "F": 43
   },
   "missing_field_counts_open": {
     "employment_type": 218,
-    "salary": 184,
+    "salary": 185,
     "company": 132,
     "responsibilities": 107,
     "work_mode": 79,
@@ -455,7 +455,7 @@
     "llm_fallback_issues": 1,
     "per_issue": [
       {
-        "number": 1435,
+        "number": 1436,
         "confidence_score": 88,
         "low_confidence": false,
         "confidence_reasons": [
@@ -474,7 +474,7 @@
   },
   "low_score_label_loop": {
     "mode": "label-and-comment",
-    "issue_number": 1435,
+    "issue_number": 1436,
     "decision_reason": "score-above-threshold",
     "reminder_band": null,
     "should_ensure_label": false,
