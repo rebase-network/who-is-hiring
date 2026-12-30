@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-30T12:04:57.742Z",
+  "generated_at": "2026-12-30T12:05:37.482Z",
   "totals": {
     "all_jobs": 1298,
     "open_jobs": 974,
-    "average_score_open": 85.4,
-    "average_decision_value_open": 65.05,
+    "average_score_open": 85.41,
+    "average_decision_value_open": 65.06,
     "average_credibility_open": 8.25,
     "low_score_open": 42,
     "comment_supplemented_open": 20
   },
   "grade_distribution_open": {
-    "A": 449,
-    "B": 295,
+    "A": 450,
+    "B": 294,
     "C": 130,
     "D": 58,
     "F": 42
@@ -28,7 +28,7 @@
     "title": 1
   },
   "weak_field_counts_open": {
-    "salary": 677,
+    "salary": 676,
     "contact": 303,
     "responsibilities": 83,
     "requirements": 43,
@@ -451,20 +451,18 @@
   "extraction_observability": {
     "low_confidence_threshold": 70,
     "total_issues": 1,
-    "low_confidence_issues": 1,
+    "low_confidence_issues": 0,
     "llm_enriched_issues": 0,
     "llm_fallback_issues": 1,
     "per_issue": [
       {
         "number": 1433,
-        "confidence_score": 68,
-        "low_confidence": true,
+        "confidence_score": 86,
+        "low_confidence": false,
         "confidence_reasons": [
-          "conflicting-salary-signals",
           "conflicting-location-signals"
         ],
         "deterministic_conflicts": [
-          "salary-multi-currency:CNY,USD",
           "location-multiple-labeled-values"
         ],
         "route": "llm-fallback",
@@ -480,11 +478,11 @@
   "low_score_label_loop": {
     "mode": "label-and-comment",
     "issue_number": 1433,
-    "decision_reason": "score-recovered-remove-label",
+    "decision_reason": "score-above-threshold",
     "reminder_band": null,
     "should_ensure_label": false,
     "should_add_label": false,
-    "should_remove_label": true,
+    "should_remove_label": false,
     "should_schedule_reminder": false,
     "posted_reminder": false,
     "threshold": 60,
