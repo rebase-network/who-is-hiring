@@ -1,8 +1,112 @@
 {
-  "generated_at": "52776624659",
+  "generated_at": "52813421399",
   "repo": "rebase-network/who-is-hiring",
-  "count": 1299,
+  "count": 1300,
   "jobs": [
+    {
+      "id": 7392590238,
+      "number": 1435,
+      "url": "https://github.com/rebase-network/who-is-hiring/issues/1435",
+      "title": "[全国远程兼职] 海外 AI SaaS 团队诚聘 QA Test Engineer 测试工程师｜2500 RMB/月（接受实习生）",
+      "company": "海外 AI SaaS 团队",
+      "location": "不限城",
+      "salary": null,
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": null,
+      "salary_period": null,
+      "remote": true,
+      "work_mode": "是，100% 远程办公。",
+      "timezone": "要求：GMT+8（北京时间）。",
+      "employment_type": "否，长期兼职。",
+      "responsibilities": "负责 AI SaaS Web 产品的日常功能测试及质量验证。\n根据产品需求编写、维护及执行测试用例。\n识别、复现并记录产品缺陷，通过 Jira 提交 Bug Report。\n跟进缺陷修复，执行回归测试及版本验收。\n与产品及开发团队协作，持续改善产品质量与用户体验。",
+      "requirements": "计算机科学、软件工程、人工智能或相关专业背景优先。\n具备基础软件测试知识，了解功能测试、回归测试及缺陷管理流程。\n能够独立编写测试用例及清晰的 Bug Report。\n了解 Jira、Postman 等常用测试工具。\n能够阅读英文技术文档、操作英文产品界面及撰写基础英文测试报告。\n熟悉或愿意学习 AI 工具，并将其应用于日常测试工作。\n具备良好的责任心、沟通能力及自主学习能力。\n了解 Python、API 测试或自动化测试者优先，但非硬性要求。\n本岗位定位为初级测试工程师，欢迎在校大学生、研究生、应届毕业生及具备初级测试经验的候选人申请。\n工作环境\n国际化 AI SaaS 初创团队。\n全远程协作及灵活工作安排。\n参与真实 AI 产品的测试、迭代及质量保障工作。\n应聘方式",
+      "contact_channels": [
+        "TalentSelect@proton.me",
+        "email:TalentSelect@proton.me"
+      ],
+      "completeness_score": 86,
+      "completeness_grade": "B",
+      "missing_fields": [
+        "salary"
+      ],
+      "weak_fields": [],
+      "risk_flags": [],
+      "score_breakdown": {
+        "title": {
+          "earned": 10,
+          "max": 10,
+          "source": "title"
+        },
+        "company": {
+          "earned": 14,
+          "max": 14,
+          "source": "derived"
+        },
+        "location": {
+          "earned": 9,
+          "max": 9,
+          "source": "body"
+        },
+        "salary": {
+          "earned": 0,
+          "max": 14,
+          "source": "none"
+        },
+        "responsibilities": {
+          "earned": 11,
+          "max": 11,
+          "source": "body"
+        },
+        "requirements": {
+          "earned": 9,
+          "max": 9,
+          "source": "body"
+        },
+        "work_mode": {
+          "earned": 5,
+          "max": 5,
+          "source": "body"
+        },
+        "employment_type": {
+          "earned": 4,
+          "max": 4,
+          "source": "body"
+        },
+        "contact_channels": {
+          "earned": 15,
+          "max": 15,
+          "source": "body"
+        },
+        "credibility": {
+          "earned": 9,
+          "max": 9,
+          "source": null
+        }
+      },
+      "field_sources": {
+        "title": "title",
+        "company": "derived",
+        "location": "body",
+        "salary": "none",
+        "work_mode": "body",
+        "employment_type": "body",
+        "responsibilities": "body",
+        "requirements": "body",
+        "contact_channels": "body"
+      },
+      "comment_supplemented_fields": [],
+      "decision_value_score": 63,
+      "credibility_score": 9,
+      "state": "open",
+      "labels": [],
+      "created_at": "2026-12-30T18:29:51Z",
+      "updated_at": "2026-12-30T18:29:51Z",
+      "closed_at": null,
+      "rss_updated_at": "2026-12-30T18:29:51.000Z",
+      "summary": "公司/团队介绍\n我们是一家总部位于新加坡的 AI SaaS 初创团队，专注于面向全球 B2B 企业提供 AI 销售助手、智能 CRM、业务流程自动化及企业效率解决方案。",
+      "author": "SSU-HAN"
+    },
     {
       "id": 7388383278,
       "number": 1434,
