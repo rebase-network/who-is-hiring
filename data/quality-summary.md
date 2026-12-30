@@ -1,6 +1,6 @@
 # Quality Summary
 
-Generated: 2026-12-30T10:31:35.499Z
+Generated: 2026-12-30T11:31:56.506Z
 Open jobs: 973
 Average completeness score: 85.4
 Average decision value score: 65.05
@@ -43,14 +43,14 @@ Comment-supplemented open jobs: 20
 ## Extraction Observability
 - Low-confidence threshold: 70
 - Total issues: 1
-- Low-confidence issues: 1
+- Low-confidence issues: 0
 - LLM-enriched issues: 0
 - LLM-fallback issues: 1
 
 ## Low-score Label Loop
 - Mode: label-and-comment
-- Event issue: 1430
-- Decision: issue-closed
+- Event issue: 1431
+- Decision: score-above-threshold
 - Reminder band: n/a
 - Ensure label: false
 - Add label: false

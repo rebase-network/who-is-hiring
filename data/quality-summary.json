@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T10:31:35.499Z",
+  "generated_at": "2026-12-30T11:31:56.506Z",
   "totals": {
     "all_jobs": 1297,
     "open_jobs": 973,
@@ -451,23 +451,16 @@
   "extraction_observability": {
     "low_confidence_threshold": 70,
     "total_issues": 1,
-    "low_confidence_issues": 1,
+    "low_confidence_issues": 0,
     "llm_enriched_issues": 0,
     "llm_fallback_issues": 1,
     "per_issue": [
       {
-        "number": 1430,
-        "confidence_score": 58,
-        "low_confidence": true,
-        "confidence_reasons": [
-          "missing-responsibilities",
-          "conflicting-salary-signals",
-          "conflicting-location-signals"
-        ],
-        "deterministic_conflicts": [
-          "salary-multi-currency:HKD,CNY,USD",
-          "location-multiple-labeled-values"
-        ],
+        "number": 1431,
+        "confidence_score": 100,
+        "low_confidence": false,
+        "confidence_reasons": [],
+        "deterministic_conflicts": [],
         "route": "llm-fallback",
         "llm_result": "fallback",
         "llm_attempted": true,
@@ -480,8 +473,8 @@
   },
   "low_score_label_loop": {
     "mode": "label-and-comment",
-    "issue_number": 1430,
-    "decision_reason": "issue-closed",
+    "issue_number": 1431,
+    "decision_reason": "score-above-threshold",
     "reminder_band": null,
     "should_ensure_label": false,
     "should_add_label": false,
