@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T18:32:34.746Z",
+  "generated_at": "2026-12-30T19:44:12.261Z",
   "repo": "rebase-network/who-is-hiring",
   "issue_number": 1436,
   "raw_source": {
@@ -116,6 +116,7 @@
     "created_at": "2026-12-30T18:32:09Z",
     "updated_at": "2026-12-30T18:32:09Z",
     "closed_at": null,
+    "rss_updated_at": "2026-12-30T18:32:09.000Z",
     "summary": "公司/团队介绍\n我们是一家总部位于新加坡的AI SaaS初创团队，致力于为全球B2B企业提供AI销售助手、智能CRM、业务流程自动化及企业效率解决方案。\n目前产品已正式上线并拥有早期用户，主要面向澳大利亚、新加坡及其他海外市场。\n现寻找一位对AI产品、海外市场营销及用户增长感兴趣的伙伴，共同推动产品的市场拓展、品牌建设和用户增长。",
     "author": "SSU-HAN"
   },
@@ -320,20 +321,5 @@
     "decision_value_score": 63,
     "credibility_score": 9
   },
-  "extraction_trace": {
-    "number": 1436,
-    "confidence_score": 88,
-    "low_confidence": false,
-    "confidence_reasons": [
-      "missing-salary"
-    ],
-    "deterministic_conflicts": [],
-    "route": "llm-fallback",
-    "llm_result": "fallback",
-    "llm_attempted": true,
-    "llm_applied": false,
-    "llm_error": "llm-request-failed:fetch failed-batch-1/1",
-    "fallback_reason": "llm-request-failed:fetch failed-batch-1/1",
-    "merged_fields": []
-  }
+  "extraction_trace": null
 }
