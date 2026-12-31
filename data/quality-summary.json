@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31T01:55:43.949Z",
+  "generated_at": "2026-12-31T12:30:55.745Z",
   "totals": {
-    "all_jobs": 1303,
-    "open_jobs": 978,
-    "average_score_open": 85.39,
-    "average_decision_value_open": 65.05,
+    "all_jobs": 1304,
+    "open_jobs": 979,
+    "average_score_open": 85.34,
+    "average_decision_value_open": 65.02,
     "average_credibility_open": 8.25,
-    "low_score_open": 43,
+    "low_score_open": 44,
     "comment_supplemented_open": 20
   },
   "grade_distribution_open": {
@@ -14,17 +14,17 @@
     "B": 296,
     "C": 130,
     "D": 58,
-    "F": 43
+    "F": 44
   },
   "missing_field_counts_open": {
-    "employment_type": 218,
-    "salary": 185,
-    "company": 132,
+    "employment_type": 219,
+    "salary": 186,
+    "company": 133,
     "responsibilities": 107,
     "work_mode": 79,
-    "location": 70,
+    "location": 71,
     "requirements": 52,
-    "contact": 12,
+    "contact": 13,
     "title": 1
   },
   "weak_field_counts_open": {
@@ -36,12 +36,31 @@
     "work_mode": 1
   },
   "risk_flag_counts_open": {
-    "company-missing": 132,
+    "company-missing": 133,
     "offplatform-contact-only-no-company": 39,
     "high-salary-low-detail": 19,
-    "contact-missing": 12
+    "contact-missing": 13
   },
   "low_score_examples": [
+    {
+      "number": 1439,
+      "title": "招聘海外 DevOps Engineer（中文 / 全远程）",
+      "score": 36,
+      "grade": "F",
+      "missing_fields": [
+        "company",
+        "location",
+        "salary",
+        "employment_type",
+        "contact"
+      ],
+      "weak_fields": [],
+      "risk_flags": [
+        "company-missing",
+        "contact-missing"
+      ],
+      "labels": []
+    },
     {
       "number": 1434,
       "title": "AI 视频制作 / 剪辑师 （远程）",
@@ -422,43 +441,25 @@
       "labels": [
         "needs-info"
       ]
-    },
-    {
-      "number": 1050,
-      "title": "Looking For React.js + Blockchain Developers To Build Web3 Gaming Site",
-      "score": 39,
-      "grade": "F",
-      "missing_fields": [
-        "company",
-        "location",
-        "salary",
-        "work_mode",
-        "employment_type"
-      ],
-      "weak_fields": [
-        "responsibilities",
-        "requirements",
-        "contact"
-      ],
-      "risk_flags": [
-        "company-missing",
-        "offplatform-contact-only-no-company"
-      ],
-      "labels": []
     }
   ],
   "extraction_observability": {
     "low_confidence_threshold": 70,
     "total_issues": 1,
-    "low_confidence_issues": 0,
+    "low_confidence_issues": 1,
     "llm_enriched_issues": 0,
     "llm_fallback_issues": 1,
     "per_issue": [
       {
-        "number": 1438,
-        "confidence_score": 100,
-        "low_confidence": false,
-        "confidence_reasons": [],
+        "number": 1439,
+        "confidence_score": 44,
+        "low_confidence": true,
+        "confidence_reasons": [
+          "missing-company",
+          "missing-location",
+          "missing-salary",
+          "missing-contact"
+        ],
         "deterministic_conflicts": [],
         "route": "llm-fallback",
         "llm_result": "fallback",
@@ -472,11 +473,11 @@
   },
   "low_score_label_loop": {
     "mode": "label-and-comment",
-    "issue_number": 1438,
-    "decision_reason": "score-above-threshold",
-    "reminder_band": null,
-    "should_ensure_label": false,
-    "should_add_label": false,
+    "issue_number": 1439,
+    "decision_reason": "contact-missing-hard-rule",
+    "reminder_band": "strong",
+    "should_ensure_label": true,
+    "should_add_label": true,
     "should_remove_label": false,
     "should_schedule_reminder": false,
     "posted_reminder": false,
