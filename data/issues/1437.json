@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T20:32:02.907Z",
+  "generated_at": "2026-12-31T01:52:16.344Z",
   "repo": "rebase-network/who-is-hiring",
   "issue_number": 1437,
   "raw_source": {
@@ -115,6 +115,7 @@
     "created_at": "2026-12-30T19:43:47Z",
     "updated_at": "2026-12-30T20:31:21Z",
     "closed_at": null,
+    "rss_updated_at": "2026-12-30T20:31:21.000Z",
     "summary": "**全职，纯线上远程办公。月薪 1 万元以上，按劳分配，多劳多得。** 团队提供股权及期权激励，报销工作所需的 AI 会员费用。",
     "author": "fuxiuht"
   },
@@ -308,18 +309,5 @@
     "decision_value_score": 75,
     "credibility_score": 9
   },
-  "extraction_trace": {
-    "number": 1437,
-    "confidence_score": 100,
-    "low_confidence": false,
-    "confidence_reasons": [],
-    "deterministic_conflicts": [],
-    "route": "llm-fallback",
-    "llm_result": "fallback",
-    "llm_attempted": true,
-    "llm_applied": false,
-    "llm_error": "llm-request-failed:fetch failed-batch-1/1",
-    "fallback_reason": "llm-request-failed:fetch failed-batch-1/1",
-    "merged_fields": []
-  }
+  "extraction_trace": null
 }
