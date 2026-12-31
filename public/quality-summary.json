@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-31T12:30:55.745Z",
+  "generated_at": "2026-12-31T12:36:24.364Z",
   "totals": {
     "all_jobs": 1304,
     "open_jobs": 979,
-    "average_score_open": 85.34,
-    "average_decision_value_open": 65.02,
+    "average_score_open": 85.36,
+    "average_decision_value_open": 65.04,
     "average_credibility_open": 8.25,
     "low_score_open": 44,
     "comment_supplemented_open": 20
@@ -24,7 +24,7 @@
     "work_mode": 79,
     "location": 71,
     "requirements": 52,
-    "contact": 13,
+    "contact": 12,
     "title": 1
   },
   "weak_field_counts_open": {
@@ -39,27 +39,27 @@
     "company-missing": 133,
     "offplatform-contact-only-no-company": 39,
     "high-salary-low-detail": 19,
-    "contact-missing": 13
+    "contact-missing": 12
   },
   "low_score_examples": [
     {
       "number": 1439,
       "title": "招聘海外 DevOps Engineer（中文 / 全远程）",
-      "score": 36,
+      "score": 55,
       "grade": "F",
       "missing_fields": [
         "company",
         "location",
         "salary",
-        "employment_type",
-        "contact"
+        "employment_type"
       ],
       "weak_fields": [],
       "risk_flags": [
-        "company-missing",
-        "contact-missing"
+        "company-missing"
       ],
-      "labels": []
+      "labels": [
+        "needs-info"
+      ]
     },
     {
       "number": 1434,
@@ -452,13 +452,12 @@
     "per_issue": [
       {
         "number": 1439,
-        "confidence_score": 44,
+        "confidence_score": 56,
         "low_confidence": true,
         "confidence_reasons": [
           "missing-company",
           "missing-location",
-          "missing-salary",
-          "missing-contact"
+          "missing-salary"
         ],
         "deterministic_conflicts": [],
         "route": "llm-fallback",
@@ -474,13 +473,13 @@
   "low_score_label_loop": {
     "mode": "label-and-comment",
     "issue_number": 1439,
-    "decision_reason": "contact-missing-hard-rule",
-    "reminder_band": "strong",
+    "decision_reason": "moderate-band-reminder",
+    "reminder_band": "moderate",
     "should_ensure_label": true,
-    "should_add_label": true,
+    "should_add_label": false,
     "should_remove_label": false,
-    "should_schedule_reminder": false,
-    "posted_reminder": false,
+    "should_schedule_reminder": true,
+    "posted_reminder": true,
     "threshold": 60,
     "cooldown_hours": 72
   }

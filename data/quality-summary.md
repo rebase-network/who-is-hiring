@@ -1,9 +1,9 @@
 # Quality Summary
 
-Generated: 2026-12-31T12:30:55.745Z
+Generated: 2026-12-31T12:36:24.364Z
 Open jobs: 979
-Average completeness score: 85.34
-Average decision value score: 65.02
+Average completeness score: 85.36
+Average decision value score: 65.04
 Average credibility score: 8.25
 Low-score open jobs (< threshold): 44
 Comment-supplemented open jobs: 20
@@ -23,7 +23,7 @@ Comment-supplemented open jobs: 20
 - work_mode: 79
 - location: 71
 - requirements: 52
-- contact: 13
+- contact: 12
 - title: 1
 
 ## Weak Field Counts (open jobs)
@@ -38,7 +38,7 @@ Comment-supplemented open jobs: 20
 - company-missing: 133
 - offplatform-contact-only-no-company: 39
 - high-salary-low-detail: 19
-- contact-missing: 13
+- contact-missing: 12
 
 ## Extraction Observability
 - Low-confidence threshold: 70
@@ -50,12 +50,12 @@ Comment-supplemented open jobs: 20
 ## Low-score Label Loop
 - Mode: label-and-comment
 - Event issue: 1439
-- Decision: contact-missing-hard-rule
-- Reminder band: strong
+- Decision: moderate-band-reminder
+- Reminder band: moderate
 - Ensure label: true
-- Add label: true
+- Add label: false
 - Remove label: false
-- Schedule reminder: false
-- Posted reminder: false
+- Schedule reminder: true
+- Posted reminder: true
 - Threshold: 60
 - Cooldown hours: 72
